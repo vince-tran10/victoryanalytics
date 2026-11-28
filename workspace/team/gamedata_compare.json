@@ -39,38 +39,7 @@
   "note": "not in engine (beaten or not tracked)"
  },
  "jenner9": {
-  "label": "Spirit Jenner – Concert Venue",
-  "game_src": [
-   "Jenner (SPIRITJENNER #0)"
-  ],
-  "n_game": 6,
-  "n_guide": 6,
-  "rows": [
-   {
-    "mon": "Stoutland",
-    "diff": []
-   },
-   {
-    "mon": "Appletun",
-    "diff": []
-   },
-   {
-    "mon": "Noivern",
-    "diff": []
-   },
-   {
-    "mon": "Porygon-Z",
-    "diff": []
-   },
-   {
-    "mon": "Kommo-o",
-    "diff": []
-   },
-   {
-    "mon": "Klinklang",
-    "diff": []
-   }
-  ]
+  "note": "not in engine (beaten or not tracked)"
  },
  "amanda": {
   "note": "not in engine (beaten or not tracked)"
@@ -79,12 +48,89 @@
   "note": "not in engine (beaten or not tracked)"
  },
  "clown": {
-  "note": "not in engine (beaten or not tracked)"
+  "label": "Clown Caricature (boss) – Dark Crystal Cavern",
+  "game_src": [
+   "boss DARCHGIRATINA"
+  ],
+  "n_game": 1,
+  "n_guide": 3,
+  "rows": [
+   {
+    "mon": "Giratina",
+    "diff": [
+     "BOSS 3 shields (guide HP x1); phases: at 3 shield(s): a Vir us in  d e  ed ; at 2 shield(s): F u n t i m e s w i t h e v e r y o n e ' s b a d e n d i n , moves → Mind Blown/Shadow Ball/Nasty Plot/Present, boss stats {'Atk': 1, 'Def': 1, 'SpA': 1, 'SpD': 1, 'Spe': 1}; at 1 shield(s): Can you even beat a Pidgey? Likely not."
+    ]
+   }
+  ]
  },
  "flora": {
-  "note": "not in engine (beaten or not tracked)"
+  "label": "Botanist Flora (Rose Badge) – Bewitched Woods",
+  "game_src": [
+   "Flora (LEADER_FLORA #0)"
+  ],
+  "n_game": 6,
+  "n_guide": 6,
+  "rows": [
+   {
+    "mon": "Froslass",
+    "diff": []
+   },
+   {
+    "mon": "Roserade",
+    "diff": []
+   },
+   {
+    "mon": "Whimsicott",
+    "diff": []
+   },
+   {
+    "mon": "Ferrothorn",
+    "diff": []
+   },
+   {
+    "mon": "Breloom",
+    "diff": []
+   },
+   {
+    "mon": "Venusaur",
+    "diff": []
+   }
+  ]
  },
  "florin": {
-  "note": "not in engine (beaten or not tracked)"
+  "label": "Botanist Florin (Rose Badge) – Bewitched Woods",
+  "game_src": [
+   "Florin (LEADER_FLORIN #0)"
+  ],
+  "n_game": 6,
+  "n_guide": 6,
+  "rows": [
+   {
+    "mon": "Ludicolo",
+    "diff": []
+   },
+   {
+    "mon": "Cradily",
+    "diff": []
+   },
+   {
+    "mon": "Leafeon",
+    "diff": []
+   },
+   {
+    "mon": "Glalie",
+    "diff": []
+   },
+   {
+    "mon": "Breloom",
+    "diff": []
+   },
+   {
+    "mon": "Sceptile",
+    "diff": [
+     "types GRASS/DRAGON → GRASS"
+    ]
+   }
+  ]
  }
 }

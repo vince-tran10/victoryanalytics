@@ -99,18 +99,25 @@
  ],
  "clown": [
   {
-   "tip": "The first three forms hit hard: stall with Protect and Light Screen (guide)",
+   "tip": "Shield 3: stall Giratina / Pidgey / Blacephalon with Protect + Light Screen / Aurora Veil (guide)",
    "needs": [
-    "move:LIGHTSCREEN/REFLECT/AURORAVEIL"
+    "move:LIGHTSCREEN/REFLECT/AURORAVEIL/PROTECT"
    ],
    "src": "BIGJRA walkthrough"
   },
   {
-   "tip": "Let it die from Toxic damage: the last form (Porygon-Z, Wonder Guard) holds a Toxic Orb (guide)",
+   "tip": "Final form Porygon-Z has Wonder Guard + Toxic Orb: Toxic Orb self-poison still ticks, stall it out with Protect / recovery",
    "needs": [
-    "move:TOXIC/WILLOWISP/TOXICSPIKES"
+    "move:PROTECT"
    ],
-   "src": "BIGJRA walkthrough"
+   "src": "BIGJRA walkthrough + game check"
+  },
+  {
+   "tip": "Blacephalon (bar 2) gets +1 to every stat on the shield break: hit it with Ghost / Dark super-effective moves (Dark Crystal Cavern boosts them x1.5)",
+   "needs": [
+    "atk_type:GHOST/DARK"
+   ],
+   "src": "guide + field"
   }
  ],
  "flora": [

@@ -34,7 +34,7 @@ SHORT = {'aelita': 'Aelita', 'narcissa': 'Narcissa', 'danni': 'Danni & Layla', '
          'texen': 'Texen', 'guard1': 'Guard #1', 'guard2': 'Guard #2', 'tommen': 'Tommen', 'groudon': 'Groudon',
          'crawli': 'Crawli', 'neved': 'Neved', 'eli': 'Eli & Sharon', 'jenner': 'Jenner', 'geara': 'Geara & Zetta',
          'giratina': 'Giratina', 'amber': 'Amber', 'darkgardevoir': 'Dark Gardevoir', 'garbodor': 'Rift Garbodor',
-         'karrina': 'Karrina', 'spector': 'Spector (day)', 'spector2': 'Spector (night)', 'jenner9': 'Spirit Jenner', 'amanda': 'Amanda', 'erick': 'Erick'}
+         'karrina': 'Karrina', 'spector': 'Spector (day)', 'spector2': 'Spector (night)', 'jenner9': 'Spirit Jenner', 'amanda': 'Amanda', 'erick': 'Erick', 'clown': 'Clown Caricature', 'flora': 'Botanist Flora', 'florin': 'Botanist Florin'}
 
 
 def chips(types):

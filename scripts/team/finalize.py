@@ -128,6 +128,11 @@ if os.environ.get('TEAM'):
         xs = [c for c in d['cands'] if c['name'] == n and not c.get('ability_changed')] or [c for c in d['cands'] if c['name'] == n]
         pick.append(max(xs, key=lambda c: (c['src']['where'] != 'Overflow', c['solo_total'])))
     best = pick
+# 28 Nov: pad to 6 so swap search doesn't IndexError when the fight has <6 foes or the team wasn't 6
+while len(best) < 6:
+    _extra = next((c for c in sorted(d['cands'], key=lambda c: -c.get('solo_total', 0)) if c['name'] not in {x['name'] for x in best} and not c.get('gate')), None)
+    if not _extra: break
+    best.append(_extra)
 current = d['current']
 cands = d['cands']
 ready = [c for c in cands if not c['gate']]

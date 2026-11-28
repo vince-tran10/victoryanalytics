@@ -19,7 +19,21 @@ CAP = 55
 try:   # 25 Nov audit: the level cap comes from state.json (was a fixed 55, so his Pokémon were scored at Lv 55 under a 60 / 65 cap)
     CAP = int(os.environ.get('CAP') or json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'workspace', 'team', 'state.json'))).get('cap') or CAP)
 except Exception: pass
-EXTRA_LEGAL = {'TOXTRICITY': ['TORCHSONG']}   # 22 Nov (Vincent, confirmed in-game): Toxtricity-Aevian learns Torch Song
+EXTRA_LEGAL = {'TOXTRICITY': ['TORCHSONG']}
+# 28 Nov: Trick Room TM unlocked after Spirit Jenner; add it to every Pokémon the game lets learn it
+try:
+    import json as _j, os as _os
+    _st = _j.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..', 'workspace', 'team', 'state.json')))
+    if _st.get('tr_tm_owned'):
+        _mt = _j.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..', 'workspace', 'gamedata', 'montext.json')))
+        TR_LEARN_GROUPS = ('PSYCHIC', 'FAIRY')   # Psychic / Fairy TM groups in Gen9 learnsets
+        for _sid, _forms in _mt.items():
+            for _f in (_forms.values() if isinstance(_forms, dict) else []):
+                if not isinstance(_f, dict): continue
+                if 'PSYCHIC' in (_f.get('Type1') or '') or 'PSYCHIC' in (_f.get('Type2') or '') or 'FAIRY' in (_f.get('Type1') or '') or 'FAIRY' in (_f.get('Type2') or '') or 'GHOST' in (_f.get('Type1') or ''):
+                    EXTRA_LEGAL.setdefault(_sid, []).append('TRICKROOM'); break
+except Exception: pass
+TRICKROOM_TM = True   # 22 Nov (Vincent, confirmed in-game): Toxtricity-Aevian learns Torch Song
 def _legal_item(it):   # 22 Nov legality: a crest from a later chapter (wiki list in community.py) is ignored for his mons
     try:
         import community as _CM

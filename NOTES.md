@@ -870,3 +870,5 @@ python3 -I ../scripts/team/box_audit.py ../output/chapter8_report.html <new expo
 - 25 Nov: Tiers page back to S-D groups (best first in each); win-con role labels / filters removed from the page and sheet (kept internal).
 
 - 25 Nov (review feedback): Hype ranges + worst-case Hype 4 damage taken, required speed answer (singles), tiers 40/35/25, old core / flex views and checks removed, per-fight Protect text, Solrock-Idol name match. Jenner six now Glalie-A, Sylveon, Solrock (Fusion), Frosmoth (Stun Spore), Musharna-A, Toxtricity-A; 6/6 hard at Hype 4, 0 flags.
+
+- 28 Nov: Jenner cleared, Chapter 10 start. Locked Ch10 core honored (Toxtricity-A / Furret-Crest / Meowscarada / Arcanine-H / Talonflame / Ninetales-A); Trick Room TM unlocked (chapter tool, not default); tiers reweighted 40% kit / 35% community / 25% in-game; Clown Caricature singles plan published.

@@ -1,105 +1,106 @@
 {
  "core": [
   {
-   "name": "Toxtricity (Aevian Form)",
+   "name": "Golisopod (Aevian Form)",
    "tier": "S",
-   "sid": "TOXTRICITY",
-   "form": "2",
-   "blend": 0.74,
-   "meta": 0.67,
-   "game": 0.903,
+   "sid": "GOLISOPOD",
+   "form": "1",
+   "blend": 0.85,
+   "meta": 0.93,
+   "game": 0.98,
    "types": [
-    "FIRE",
-    "POISON"
+    "BUG",
+    "GROUND"
    ],
    "moves": [
-    "Torch Song",
-    "Boomburst",
-    "Sludge Bomb",
+    "Bone Rush",
+    "Pin Missile",
+    "Swords Dance",
     "Protect"
    ],
-   "ability": "PUNKROCK",
+   "ability": "SKILLLINK",
    "aevian": true,
-   "where": "Party",
+   "where": "Active",
    "chips": [
     [
      "tool",
-     "Punk Rock"
+     "Breaks Sash / shields"
     ],
     [
      "stat",
-     "Resists Fire / Fighting"
+     "Immune Electric"
+    ],
+    [
+     "stat",
+     "Resists Ground / Fighting"
     ]
    ]
   },
   {
-   "name": "Azumarill",
-   "tier": "S",
-   "sid": "AZUMARILL",
+   "name": "Chandelure",
+   "tier": "A",
+   "sid": "CHANDELURE",
    "form": "0",
-   "blend": 0.704,
-   "meta": 0.453,
-   "game": 0.974,
+   "blend": 0.657,
+   "meta": 0.294,
+   "game": 0.995,
    "types": [
-    "WATER",
-    "FAIRY"
+    "GHOST",
+    "FIRE"
    ],
    "moves": [
-    "Play Rough",
-    "Aqua Jet",
-    "Belly Drum",
-    "Superpower"
+    "Shadow Ball",
+    "Will-O-Wisp",
+    "Overheat",
+    "Protect"
    ],
-   "ability": "HUGEPOWER",
+   "ability": "FLASHFIRE",
    "aevian": false,
    "where": "Active",
    "chips": [
     [
      "tool",
-     "Priority"
+     "Burns"
     ],
     [
      "stat",
-     "Immune Dragon"
+     "Immune Fire / Fighting"
     ],
     [
      "stat",
-     "Resists Fire / Water"
+     "Resists Ice / Fairy"
     ]
    ]
   },
   {
-   "name": "Sylveon",
-   "tier": "A",
-   "sid": "SYLVEON",
+   "name": "Braviary",
+   "tier": "B",
+   "sid": "BRAVIARY",
    "form": "0",
-   "blend": 0.654,
-   "meta": 0.367,
-   "game": 0.94,
+   "blend": 0.597,
+   "meta": 0.238,
+   "game": 0.977,
    "types": [
-    "FAIRY"
+    "NORMAL",
+    "FLYING"
    ],
    "moves": [
-    "Hyper Voice",
-    "Shadow Ball",
-    "Wish",
+    "Crush Claw",
+    "Shadow Claw",
+    "Brave Bird",
     "Protect"
    ],
-   "ability": "PIXILATE",
+   "ability": "SHEERFORCE",
    "aevian": false,
-   "where": "Party",
+   "where": "Active",
    "chips": [
     [
-     "tool",
-     "Recovery"
+     "stat",
+     "Immune Ground / Ghost"
     ],
     [
      "stat",
-     "Immune Dragon"
-    ],
-    [
-     "stat",
-     "Resists Fighting / Dark"
+     "Resists Grass / Bug"
     ]
    ]
   }
@@ -107,702 +108,1052 @@
  "n": 3,
  "mode": "chapter",
  "rem": [
-  "Spirit Jenner"
+  "Clown Caricature (boss)",
+  "Botanist Flora (Rose Badge)",
+  "Botanist Florin (Rose Badge)"
  ],
  "checks": [
   {
-   "fight": "jenner9",
-   "title": "Spirit Jenner",
+   "fight": "clown",
+   "title": "Clown",
    "format": "Singles",
-   "field": "Concert Venue",
+   "field": "Dark Crystal Cavern",
    "foes": [
     {
-     "name": "Stoutland",
-     "sid": "STOUTLAND",
-     "form": "Normal Form",
-     "item": "Chople Berry",
-     "ability": "Scrappy",
+     "name": "Giratina",
+     "sid": "GIRATINA",
+     "form": "Altered Forme",
+     "item": "",
+     "ability": "Pressure",
      "moves": [
-      "Return",
-      "Work Up",
-      "Crunch",
-      "Psychic Fangs"
-     ],
-     "types": [
-      "NORMAL"
-     ],
-     "spe": 165
-    },
-    {
-     "name": "Appletun",
-     "sid": "APPLETUN",
-     "form": "Normal Form",
-     "item": "Appletunite",
-     "ability": "Thick Fat",
-     "moves": [
-      "Draco Meteor",
-      "Recover",
-      "Apple Acid",
-      "Body Press"
-     ],
-     "types": [
-      "GRASS",
-      "DRAGON"
-     ],
-     "spe": 50
-    },
-    {
-     "name": "Noivern",
-     "sid": "NOIVERN",
-     "form": "Normal Form",
-     "item": "Synthetic Seed",
-     "ability": "Infiltrator",
-     "moves": [
+      "Sludge Wave",
       "Dragon Pulse",
-      "Roost",
-      "Air Slash",
-      "Boomburst"
+      "Dark Pulse",
+      "Fire Blast"
      ],
      "types": [
-      "FLYING",
+      "GHOST",
       "DRAGON"
      ],
-     "spe": 219
-    },
-    {
-     "name": "Porygon-Z",
-     "sid": "PORYGONZ",
-     "form": "Normal Form",
-     "item": "Choice Scarf",
-     "ability": "Adaptability",
-     "moves": [
-      "Uproar",
-      "Shadow Ball",
-      "Trick",
-      "Psychic"
-     ],
-     "types": [
-      "NORMAL"
-     ],
-     "spe": 270
-    },
-    {
-     "name": "Kommo-o",
-     "sid": "KOMMOO",
-     "form": "Normal Form",
-     "item": "Kommonium Z",
-     "ability": "Soundproof",
-     "moves": [
-      "Clanging Scales",
-      "Aura Sphere",
-      "Boomburst",
-      "Flamethrower"
-     ],
-     "types": [
-      "DRAGON",
-      "FIGHTING"
-     ],
-     "spe": 166
-    },
-    {
-     "name": "Klinklang",
-     "sid": "KLINKLANG",
-     "form": "Normal Form",
-     "item": "Air Balloon",
-     "ability": "Plus",
-     "moves": [
-      "Gear Grind",
-      "Shift Gear",
-      "Substitute",
-      "Wild Charge"
-     ],
-     "types": [
-      "STEEL"
-     ],
-     "spe": 185
+     "spe": null
     }
    ],
    "factors": [
     {
-     "id": "jenner9:setup:Stoutland:0",
-     "fight": "jenner9",
-     "kind": "setup",
-     "foe": "Stoutland",
-     "text": "Stoutland: Work Up (+2 here)",
-     "how": "KO it before it boosts twice, or Haze / Clear Smog / Encore / Unaware / phazing",
+     "id": "clown:fieldexploit:Dark Crystal Cavern:0",
+     "fight": "clown",
+     "kind": "fieldexploit",
+     "foe": "Dark Crystal Cavern",
+     "text": "Dark Crystal Cavern boosts:  x",
+     "how": "Bring a Pokemon whose best hit is field-boosted",
      "need": 1,
-     "stage": 2,
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "outspeeds and one-shots it"
-      ]
+     "boosted": [],
+     "sound": false,
+     "cov": [],
+     "ok": false
+    }
+   ]
+  },
+  {
+   "fight": "flora",
+   "title": "Flora",
+   "format": "Singles",
+   "field": "Bewitched Woods",
+   "foes": [
+    {
+     "name": "Froslass",
+     "sid": "FROSLASS",
+     "form": "Aevian Form",
+     "item": "Coba Berry",
+     "ability": "Adaptability",
+     "moves": [
+      "Uproot",
+      "Surf",
+      "Soak",
+      "Giga Drain"
      ],
-     "ok": true
+     "types": [
+      "GRASS",
+      "WATER"
+     ],
+     "spe": 229
     },
     {
-     "id": "jenner9:heal:Appletun:1",
-     "fight": "jenner9",
+     "name": "Roserade",
+     "sid": "ROSERADE",
+     "form": "Normal Form",
+     "item": "Yache Berry",
+     "ability": "Technician",
+     "moves": [
+      "Weather Ball",
+      "Grass Whistle",
+      "Nature Power",
+      "Magical Leaf"
+     ],
+     "types": [
+      "GRASS",
+      "POISON"
+     ],
+     "spe": 201
+    },
+    {
+     "name": "Whimsicott",
+     "sid": "WHIMSICOTT",
+     "form": "Normal Form",
+     "item": "Magical Seed",
+     "ability": "Prankster",
+     "moves": [
+      "Grass Whistle",
+      "Cotton Guard",
+      "Uproot",
+      "Nature Power"
+     ],
+     "types": [
+      "GRASS",
+      "FAIRY"
+     ],
+     "spe": 187
+    },
+    {
+     "name": "Ferrothorn",
+     "sid": "FERROTHORN",
+     "form": "Normal Form",
+     "item": "Magical Seed",
+     "ability": "Iron Barbs",
+     "moves": [
+      "Gyro Ball",
+      "Power Whip",
+      "Protect",
+      "Leech Seed"
+     ],
+     "types": [
+      "GRASS",
+      "STEEL"
+     ],
+     "spe": 45
+    },
+    {
+     "name": "Breloom",
+     "sid": "BRELOOM",
+     "form": "Aevian Form",
+     "item": "Occa Berry",
+     "ability": "Tough Claws",
+     "moves": [
+      "Fake Out",
+      "Wake-Up Shock",
+      "Slash and Burn",
+      "Spore"
+     ],
+     "types": [
+      "GRASS",
+      "ELECTRIC"
+     ],
+     "spe": 114
+    },
+    {
+     "name": "Venusaur",
+     "sid": "VENUSAUR",
+     "form": "Normal Form",
+     "item": "Venusaurite",
+     "ability": "Chlorophyll",
+     "moves": [
+      "Uproot",
+      "Grass Whistle",
+      "Giga Drain",
+      "Nature Power"
+     ],
+     "types": [
+      "GRASS",
+      "POISON"
+     ],
+     "spe": 138
+    }
+   ],
+   "factors": [
+    {
+     "id": "flora:heal:Froslass:0",
+     "fight": "flora",
      "kind": "heal",
-     "foe": "Appletun",
-     "text": "Appletun heals (Recover)",
+     "foe": "Froslass",
+     "text": "Froslass heals (Giga Drain)",
      "how": "One-shot it, or Knock Off / Heal Block / Toxic",
      "need": 1,
      "cov": [
       [
-       "Sylveon",
+       "Golisopod-Aevian",
+       "one-shots it"
+      ],
+      [
+       "Chandelure",
+       "one-shots it"
+      ],
+      [
+       "Braviary",
        "one-shots it"
       ]
      ],
      "ok": true
     },
     {
-     "id": "jenner9:item:Appletun:2",
-     "fight": "jenner9",
-     "kind": "item",
-     "foe": "Appletun",
-     "text": "Appletun: Appletunite (Mega Evolves)",
-     "how": "Plan around it",
-     "need": 1,
-     "item": "Appletunite",
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "beats it (78%)"
-      ],
-      [
-       "Azumarill",
-       "beats it (67%)"
-      ],
-      [
-       "Sylveon",
-       "beats it (142%)"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:heal:Noivern:3",
-     "fight": "jenner9",
-     "kind": "heal",
-     "foe": "Noivern",
-     "text": "Noivern heals (Roost)",
-     "how": "One-shot it, or Knock Off / Heal Block / Toxic",
-     "need": 1,
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "one-shots it"
-      ],
-      [
-       "Azumarill",
-       "one-shots it"
-      ],
-      [
-       "Sylveon",
-       "one-shots it"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:item:Noivern:4",
-     "fight": "jenner9",
-     "kind": "item",
-     "foe": "Noivern",
-     "text": "Noivern: Synthetic Seed (field seed: boosts it on entry)",
-     "how": "Plan around it",
-     "need": 1,
-     "item": "Synthetic Seed",
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "beats it (143%)"
-      ],
-      [
-       "Azumarill",
-       "beats it (162%)"
-      ],
-      [
-       "Sylveon",
-       "beats it (260%)"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:ability:Porygon-Z:5",
-     "fight": "jenner9",
+     "id": "flora:ability:Froslass:1",
+     "fight": "flora",
      "kind": "ability",
-     "foe": "Porygon-Z",
-     "text": "Porygon-Z: Adaptability (STAB x2: hits very hard)",
+     "foe": "Froslass",
+     "text": "Froslass: Adaptability (STAB x2: hits very hard)",
      "how": "Plan around it",
      "need": 1,
      "ability": "ADAPTABILITY",
      "cov": [
       [
-       "Toxtricity-Aevian",
-       "still hits it for 151%"
+       "Golisopod-Aevian",
+       "still hits it for 216%"
       ],
       [
-       "Azumarill",
-       "still hits it for 143%"
+       "Chandelure",
+       "still hits it for 142%"
       ],
       [
-       "Sylveon",
-       "still hits it for 132%"
+       "Braviary",
+       "still hits it for 108%"
       ]
      ],
      "ok": true
     },
     {
-     "id": "jenner9:item:Porygon-Z:6",
-     "fight": "jenner9",
+     "id": "flora:item:Whimsicott:2",
+     "fight": "flora",
      "kind": "item",
-     "foe": "Porygon-Z",
-     "text": "Porygon-Z: Choice Scarf (Speed x1.5 (locked into one move))",
+     "foe": "Whimsicott",
+     "text": "Whimsicott: Magical Seed (field seed)",
      "how": "Plan around it",
      "need": 1,
-     "item": "Choice Scarf",
+     "item": "Magical Seed",
      "cov": [
       [
-       "Toxtricity-Aevian",
-       "beats it (151%)"
+       "Chandelure",
+       "beats it (234%)"
       ],
       [
-       "Azumarill",
-       "beats it (143%)"
-      ],
-      [
-       "Sylveon",
+       "Braviary",
        "beats it (132%)"
       ]
      ],
      "ok": true
     },
     {
-     "id": "jenner9:ability:Kommo-o:7",
-     "fight": "jenner9",
-     "kind": "ability",
-     "foe": "Kommo-o",
-     "text": "Kommo-o: Soundproof (immune to sound moves)",
-     "how": "Hit it with something its ability does not block",
-     "need": 1,
-     "ability": "SOUNDPROOF",
-     "cov": [
-      [
-       "Azumarill",
-       "still hits it for 199%"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:item:Kommo-o:8",
-     "fight": "jenner9",
+     "id": "flora:item:Ferrothorn:3",
+     "fight": "flora",
      "kind": "item",
-     "foe": "Kommo-o",
-     "text": "Kommo-o: Kommonium Z (Z-move: one huge hit, once)",
-     "how": "Protect / resist the Z-move; multi-hit or priority breaks Sash / Sturdy",
-     "need": 1,
-     "item": "Kommonium Z",
-     "cov": [
-      [
-       "Azumarill",
-       "beats it (199%)"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:setup:Klinklang:9",
-     "fight": "jenner9",
-     "kind": "setup",
-     "foe": "Klinklang",
-     "text": "Klinklang: Shift Gear (+1)",
-     "how": "KO it before it boosts twice, or Haze / Clear Smog / Encore / Unaware / phazing",
-     "need": 1,
-     "stage": 1,
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "outspeeds and one-shots it"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:ability:Klinklang:10",
-     "fight": "jenner9",
-     "kind": "ability",
-     "foe": "Klinklang",
-     "text": "Klinklang: Plus (raises the crowd Hype on entry)",
+     "foe": "Ferrothorn",
+     "text": "Ferrothorn: Magical Seed (field seed)",
      "how": "Plan around it",
      "need": 1,
-     "ability": "PLUS",
+     "item": "Magical Seed",
      "cov": [
       [
-       "Toxtricity-Aevian",
-       "still hits it for 306%"
+       "Golisopod-Aevian",
+       "beats it (66%)"
       ],
       [
-       "Azumarill",
-       "still hits it for 107%"
-      ],
-      [
-       "Sylveon",
-       "still hits it for 67%"
+       "Chandelure",
+       "beats it (311%)"
       ]
      ],
      "ok": true
     },
     {
-     "id": "jenner9:speed:Stoutland:11",
-     "fight": "jenner9",
-     "kind": "speed",
-     "foe": "Stoutland",
-     "text": "Stoutland: Speed 165",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "id": "flora:priority:Breloom:4",
+     "fight": "flora",
+     "kind": "priority",
+     "foe": "Breloom",
+     "text": "Breloom: priority Fake Out",
+     "how": "Bulk that takes it, or Psychic Terrain / Quick Guard",
      "need": 1,
-     "spe": 165,
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "outspeeds and one-shots it"
-      ],
-      [
-       "Azumarill",
-       "priority Aqua Jet"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:speed:Noivern:12",
-     "fight": "jenner9",
-     "kind": "speed",
-     "foe": "Noivern",
-     "text": "Noivern: Speed 219",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
-     "need": 1,
-     "spe": 219,
-     "cov": [
-      [
-       "Azumarill",
-       "priority Aqua Jet"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:speed:Porygon-Z:13",
-     "fight": "jenner9",
-     "kind": "speed",
-     "foe": "Porygon-Z",
-     "text": "Porygon-Z: Speed 270 (Choice Scarf)",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
-     "need": 1,
-     "spe": 270,
-     "cov": [
-      [
-       "Azumarill",
-       "priority Aqua Jet"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:speed:Kommo-o:14",
-     "fight": "jenner9",
-     "kind": "speed",
-     "foe": "Kommo-o",
-     "text": "Kommo-o: Speed 166",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
-     "need": 1,
-     "spe": 166,
-     "cov": [
-      [
-       "Azumarill",
-       "priority Aqua Jet"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:speed:Klinklang:15",
-     "fight": "jenner9",
-     "kind": "speed",
-     "foe": "Klinklang",
-     "text": "Klinklang: Speed 185",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
-     "need": 1,
-     "spe": 185,
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "outspeeds and one-shots it"
-      ],
-      [
-       "Azumarill",
-       "priority Aqua Jet"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:type:NORMAL:16",
-     "fight": "jenner9",
-     "kind": "type",
-     "foe": "NORMAL",
-     "text": "Normal attacks from 4",
-     "how": "Two of yours resist or are immune",
-     "need": 2,
-     "atype": "NORMAL",
+     "move": "FAKEOUT",
      "cov": [],
      "ok": false
     },
     {
-     "id": "jenner9:type:DRAGON:17",
-     "fight": "jenner9",
-     "kind": "type",
-     "foe": "DRAGON",
-     "text": "Dragon attacks from 3",
-     "how": "Two of yours resist or are immune",
-     "need": 2,
-     "atype": "DRAGON",
-     "cov": [
-      [
-       "Azumarill",
-       "immune"
-      ],
-      [
-       "Sylveon",
-       "immune"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:fieldexploit:Concert Venue:18",
-     "fight": "jenner9",
-     "kind": "fieldexploit",
-     "foe": "Concert Venue",
-     "text": "Concert Venue boosts: sound moves x1.5",
-     "how": "Bring a Pokemon whose best hit is field-boosted",
-     "need": 1,
-     "boosted": [],
-     "sound": true,
-     "cov": [
-      [
-       "Toxtricity-Aevian",
-       "Boomburst"
-      ],
-      [
-       "Sylveon",
-       "Hyper Voice"
-      ]
-     ],
-     "ok": true
-    },
-    {
-     "id": "jenner9:fieldnote:Concert Venue:19",
-     "fight": "jenner9",
-     "kind": "fieldnote",
-     "foe": "Concert Venue",
-     "text": "All Sleep Effects fail on Hype Stage 3+",
-     "how": "Plan around it",
+     "id": "flora:heal:Venusaur:5",
+     "fight": "flora",
+     "kind": "heal",
+     "foe": "Venusaur",
+     "text": "Venusaur heals (Giga Drain)",
+     "how": "One-shot it, or Knock Off / Heal Block / Toxic",
      "need": 1,
      "cov": [],
-     "ok": null
+     "ok": false
+    },
+    {
+     "id": "flora:item:Venusaur:6",
+     "fight": "flora",
+     "kind": "item",
+     "foe": "Venusaur",
+     "text": "Venusaur: Venusaurite (Mega Evolves)",
+     "how": "Plan around it",
+     "need": 1,
+     "item": "Venusaurite",
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "flora:speed:Froslass:7",
+     "fight": "flora",
+     "kind": "speed",
+     "foe": "Froslass",
+     "text": "Froslass: Speed 229",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 229,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "flora:speed:Roserade:8",
+     "fight": "flora",
+     "kind": "speed",
+     "foe": "Roserade",
+     "text": "Roserade: Speed 201",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 201,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "flora:speed:Whimsicott:9",
+     "fight": "flora",
+     "kind": "speed",
+     "foe": "Whimsicott",
+     "text": "Whimsicott: Speed 187",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 187,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "flora:type:GRASS:10",
+     "fight": "flora",
+     "kind": "type",
+     "foe": "GRASS",
+     "text": "Grass attacks from 6 (x1.5 on this field)",
+     "how": "Two of yours resist or are immune",
+     "need": 2,
+     "atype": "GRASS",
+     "cov": [
+      [
+       "Chandelure",
+       "resists"
+      ],
+      [
+       "Braviary",
+       "resists"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "flora:fieldexploit:Bewitched Woods:11",
+     "fight": "flora",
+     "kind": "fieldexploit",
+     "foe": "Bewitched Woods",
+     "text": "Bewitched Woods boosts: Dark, Fairy, Grass x1.3/1.5",
+     "how": "Bring a Pokemon whose best hit is field-boosted",
+     "need": 1,
+     "boosted": [
+      "DARK",
+      "FAIRY",
+      "GRASS"
+     ],
+     "sound": false,
+     "cov": [],
+     "ok": false
+    }
+   ]
+  },
+  {
+   "fight": "florin",
+   "title": "Florin",
+   "format": "Singles",
+   "field": "Bewitched Woods",
+   "foes": [
+    {
+     "name": "Ludicolo",
+     "sid": "LUDICOLO",
+     "form": "Normal Form",
+     "item": "Wise Glasses",
+     "ability": "Swift Swim",
+     "moves": [
+      "Rain Dance",
+      "Surf",
+      "Ice Beam",
+      "Giga Drain"
+     ],
+     "types": [
+      "WATER",
+      "GRASS"
+     ],
+     "spe": 152
+    },
+    {
+     "name": "Cradily",
+     "sid": "CRADILY",
+     "form": "Normal Form",
+     "item": "Magical Seed",
+     "ability": "Storm Drain",
+     "moves": [
+      "Rock Slide",
+      "Giga Drain",
+      "Leech Seed",
+      "Earth Power"
+     ],
+     "types": [
+      "ROCK",
+      "GRASS"
+     ],
+     "spe": 71
+    },
+    {
+     "name": "Leafeon",
+     "sid": "LEAFEON",
+     "form": "Normal Form",
+     "item": "Leafeon Crest",
+     "ability": "Chlorophyll",
+     "moves": [
+      "Leaf Blade",
+      "X-Scissor",
+      "Bite",
+      "Return"
+     ],
+     "types": [
+      "GRASS"
+     ],
+     "spe": 204
+    },
+    {
+     "name": "Glalie",
+     "sid": "GLALIE",
+     "form": "Aevian Form",
+     "item": "Magical Seed",
+     "ability": "Grassy Surge",
+     "moves": [
+      "Rock Slide",
+      "Grassy Glide",
+      "Wood Hammer",
+      "Helping Hand"
+     ],
+     "types": [
+      "GRASS",
+      "ROCK"
+     ],
+     "spe": 88
+    },
+    {
+     "name": "Breloom",
+     "sid": "BRELOOM",
+     "form": "Normal Form",
+     "item": "Focus Sash",
+     "ability": "Technician",
+     "moves": [
+      "Spore",
+      "Mach Punch",
+      "Rock Tomb",
+      "Bullet Seed"
+     ],
+     "types": [
+      "GRASS",
+      "FIGHTING"
+     ],
+     "spe": 169
+    },
+    {
+     "name": "Sceptile",
+     "sid": "SCEPTILE",
+     "form": "Normal Form",
+     "item": "Sceptilite",
+     "ability": "Overgrow",
+     "moves": [
+      "Giga Drain",
+      "Dragon Pulse",
+      "Grass Whistle",
+      "Focus Blast"
+     ],
+     "types": [
+      "GRASS"
+     ],
+     "spe": 254
+    }
+   ],
+   "factors": [
+    {
+     "id": "florin:heal:Ludicolo:0",
+     "fight": "florin",
+     "kind": "heal",
+     "foe": "Ludicolo",
+     "text": "Ludicolo heals (Giga Drain)",
+     "how": "One-shot it, or Knock Off / Heal Block / Toxic",
+     "need": 1,
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "one-shots it"
+      ],
+      [
+       "Chandelure",
+       "one-shots it"
+      ],
+      [
+       "Braviary",
+       "one-shots it"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:heal:Cradily:1",
+     "fight": "florin",
+     "kind": "heal",
+     "foe": "Cradily",
+     "text": "Cradily heals (Giga Drain)",
+     "how": "One-shot it, or Knock Off / Heal Block / Toxic",
+     "need": 1,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:item:Cradily:2",
+     "fight": "florin",
+     "kind": "item",
+     "foe": "Cradily",
+     "text": "Cradily: Magical Seed (field seed)",
+     "how": "Plan around it",
+     "need": 1,
+     "item": "Magical Seed",
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "beats it (97%)"
+      ],
+      [
+       "Chandelure",
+       "beats it (74%)"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:item:Glalie:3",
+     "fight": "florin",
+     "kind": "item",
+     "foe": "Glalie",
+     "text": "Glalie: Magical Seed (field seed)",
+     "how": "Plan around it",
+     "need": 1,
+     "item": "Magical Seed",
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "beats it (122%)"
+      ],
+      [
+       "Chandelure",
+       "beats it (88%)"
+      ],
+      [
+       "Braviary",
+       "beats it (61%)"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:priority:Breloom:4",
+     "fight": "florin",
+     "kind": "priority",
+     "foe": "Breloom",
+     "text": "Breloom: priority Mach Punch",
+     "how": "Bulk that takes it, or Psychic Terrain / Quick Guard",
+     "need": 1,
+     "move": "MACHPUNCH",
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "takes 45% from it"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:item:Breloom:5",
+     "fight": "florin",
+     "kind": "item",
+     "foe": "Breloom",
+     "text": "Breloom: Focus Sash (survives one hit from full HP)",
+     "how": "Protect / resist the Z-move; multi-hit or priority breaks Sash / Sturdy",
+     "need": 1,
+     "item": "Focus Sash",
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "multi-hit breaks it"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:heal:Sceptile:6",
+     "fight": "florin",
+     "kind": "heal",
+     "foe": "Sceptile",
+     "text": "Sceptile heals (Giga Drain)",
+     "how": "One-shot it, or Knock Off / Heal Block / Toxic",
+     "need": 1,
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "one-shots it"
+      ],
+      [
+       "Chandelure",
+       "one-shots it"
+      ],
+      [
+       "Braviary",
+       "one-shots it"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:item:Sceptile:7",
+     "fight": "florin",
+     "kind": "item",
+     "foe": "Sceptile",
+     "text": "Sceptile: Sceptilite (Mega Evolves)",
+     "how": "Plan around it",
+     "need": 1,
+     "item": "Sceptilite",
+     "cov": [
+      [
+       "Golisopod-Aevian",
+       "beats it (204%)"
+      ],
+      [
+       "Chandelure",
+       "beats it (122%)"
+      ],
+      [
+       "Braviary",
+       "beats it (204%)"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:speed:Ludicolo:8",
+     "fight": "florin",
+     "kind": "speed",
+     "foe": "Ludicolo",
+     "text": "Ludicolo: Speed 152",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 152,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:speed:Leafeon:9",
+     "fight": "florin",
+     "kind": "speed",
+     "foe": "Leafeon",
+     "text": "Leafeon: Speed 204",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 204,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:speed:Breloom:10",
+     "fight": "florin",
+     "kind": "speed",
+     "foe": "Breloom",
+     "text": "Breloom: Speed 169",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 169,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:speed:Sceptile:11",
+     "fight": "florin",
+     "kind": "speed",
+     "foe": "Sceptile",
+     "text": "Sceptile: Speed 254",
+     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "need": 1,
+     "spe": 254,
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:type:GRASS:12",
+     "fight": "florin",
+     "kind": "type",
+     "foe": "GRASS",
+     "text": "Grass attacks from 6 (x1.5 on this field)",
+     "how": "Two of yours resist or are immune",
+     "need": 2,
+     "atype": "GRASS",
+     "cov": [
+      [
+       "Chandelure",
+       "resists"
+      ],
+      [
+       "Braviary",
+       "resists"
+      ]
+     ],
+     "ok": true
+    },
+    {
+     "id": "florin:type:ROCK:13",
+     "fight": "florin",
+     "kind": "type",
+     "foe": "ROCK",
+     "text": "Rock attacks from 3",
+     "how": "Two of yours resist or are immune",
+     "need": 2,
+     "atype": "ROCK",
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:type:DARK:14",
+     "fight": "florin",
+     "kind": "type",
+     "foe": "DARK",
+     "text": "Dark attacks from 1 (x1.3 on this field)",
+     "how": "Two of yours resist or are immune",
+     "need": 2,
+     "atype": "DARK",
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:fieldexploit:Bewitched Woods:15",
+     "fight": "florin",
+     "kind": "fieldexploit",
+     "foe": "Bewitched Woods",
+     "text": "Bewitched Woods boosts: Dark, Fairy, Grass x1.3/1.5",
+     "how": "Bring a Pokemon whose best hit is field-boosted",
+     "need": 1,
+     "boosted": [
+      "DARK",
+      "FAIRY",
+      "GRASS"
+     ],
+     "sound": false,
+     "cov": [],
+     "ok": false
     }
    ]
   }
  ],
  "power": {
-  "Toxtricity (Aevian Form)": {
-   "wins": 5,
-   "ohko": 4,
-   "n": 6,
+  "Golisopod (Aevian Form)": {
+   "wins": 13,
+   "ohko": 8,
+   "n": 15,
    "beats": [
     [
-     "jenner9",
-     "Stoutland"
+     "clown",
+     "Giratina (bar 1)"
     ],
     [
-     "jenner9",
-     "Appletun"
+     "clown",
+     "Giratina (bar 2)"
     ],
     [
-     "jenner9",
-     "Noivern"
+     "flora",
+     "Froslass"
     ],
     [
-     "jenner9",
-     "Porygon-Z"
+     "flora",
+     "Roserade"
     ],
     [
-     "jenner9",
-     "Klinklang"
+     "flora",
+     "Whimsicott"
+    ],
+    [
+     "flora",
+     "Ferrothorn"
+    ],
+    [
+     "flora",
+     "Breloom"
+    ],
+    [
+     "florin",
+     "Ludicolo"
+    ],
+    [
+     "florin",
+     "Cradily"
+    ],
+    [
+     "florin",
+     "Leafeon"
+    ],
+    [
+     "florin",
+     "Glalie"
+    ],
+    [
+     "florin",
+     "Breloom"
+    ],
+    [
+     "florin",
+     "Sceptile"
     ]
    ],
-   "power": 6.0
+   "power": 15.0
   },
-  "Azumarill": {
-   "wins": 5,
-   "ohko": 4,
-   "n": 6,
+  "Chandelure": {
+   "wins": 13,
+   "ohko": 11,
+   "n": 15,
    "beats": [
     [
-     "jenner9",
-     "Appletun"
+     "clown",
+     "Giratina (bar 1)"
     ],
     [
-     "jenner9",
-     "Noivern"
+     "clown",
+     "Giratina (bar 2)"
     ],
     [
-     "jenner9",
-     "Porygon-Z"
+     "flora",
+     "Roserade"
     ],
     [
-     "jenner9",
-     "Kommo-o"
+     "flora",
+     "Whimsicott"
     ],
     [
-     "jenner9",
-     "Klinklang"
+     "flora",
+     "Ferrothorn"
+    ],
+    [
+     "flora",
+     "Breloom"
+    ],
+    [
+     "flora",
+     "Venusaur"
+    ],
+    [
+     "florin",
+     "Ludicolo"
+    ],
+    [
+     "florin",
+     "Cradily"
+    ],
+    [
+     "florin",
+     "Leafeon"
+    ],
+    [
+     "florin",
+     "Glalie"
+    ],
+    [
+     "florin",
+     "Breloom"
+    ],
+    [
+     "florin",
+     "Sceptile"
     ]
    ],
-   "power": 6.0
+   "power": 15.75
   },
-  "Sylveon": {
-   "wins": 3,
-   "ohko": 4,
-   "n": 6,
+  "Braviary": {
+   "wins": 13,
+   "ohko": 7,
+   "n": 15,
    "beats": [
     [
-     "jenner9",
-     "Appletun"
+     "clown",
+     "Giratina (bar 1)"
     ],
     [
-     "jenner9",
-     "Noivern"
+     "clown",
+     "Giratina (bar 2)"
     ],
     [
-     "jenner9",
-     "Porygon-Z"
+     "flora",
+     "Froslass"
+    ],
+    [
+     "flora",
+     "Roserade"
+    ],
+    [
+     "flora",
+     "Whimsicott"
+    ],
+    [
+     "flora",
+     "Ferrothorn"
+    ],
+    [
+     "flora",
+     "Venusaur"
+    ],
+    [
+     "florin",
+     "Ludicolo"
+    ],
+    [
+     "florin",
+     "Cradily"
+    ],
+    [
+     "florin",
+     "Leafeon"
+    ],
+    [
+     "florin",
+     "Glalie"
+    ],
+    [
+     "florin",
+     "Breloom"
+    ],
+    [
+     "florin",
+     "Sceptile"
     ]
    ],
-   "power": 4.0
+   "power": 14.75
   }
  },
- "left": [],
- "score": 17.9,
+ "left": [
+  "Clown Caricature (boss): Giratina (bars 3-4)"
+ ],
+ "score": 49.8,
  "parts": {
-  "strength": 16.0,
+  "strength": 45.5,
   "defense": 0,
-  "offense": 1.8,
+  "offense": 4.2,
   "synergy": 0,
   "aevian": 0,
   "shared": [],
   "triple": [],
-  "resisted": 11,
-  "covered": 6,
+  "resisted": 12,
+  "covered": 14,
   "uncovered": [],
   "why": []
  },
  "runners": [
   {
-   "out": "Sylveon",
-   "in": "Revavroom",
-   "delta": 0.0
+   "out": "Braviary",
+   "in": "Florges",
+   "delta": -0.5
   },
   {
-   "out": "Sylveon",
-   "in": "Chandelure",
-   "delta": -0.25
+   "out": "Braviary",
+   "in": "Gallade",
+   "delta": -0.5
   },
   {
-   "out": "Sylveon",
-   "in": "Ninetales (Alolan Form)",
-   "delta": -0.25
+   "out": "Braviary",
+   "in": "Clefable",
+   "delta": -0.75
   },
   {
-   "out": "Sylveon",
-   "in": "Rampardos",
-   "delta": -0.25
+   "out": "Braviary",
+   "in": "Flamigo",
+   "delta": -1.0
   }
  ],
- "pool": 50,
+ "pool": 35,
  "singles": {
-  "Fast cleaner": "Toxtricity (Aevian Form)",
-  "Bulky pivot": "Sylveon",
-  "Wallbreaker": "Toxtricity (Aevian Form)"
+  "Fast cleaner": null,
+  "Bulky pivot": null,
+  "Wallbreaker": "Golisopod (Aevian Form)"
  },
  "doubles": {
   "Fake Out / redirection": null,
-  "Spread or speed control": "Toxtricity (Aevian Form)",
-  "Bulky attacker": "Sylveon"
+  "Spread or speed control": null,
+  "Bulky attacker": "Golisopod (Aevian Form)"
  },
  "matrix": {
-  "Toxtricity (Aevian Form)": {
+  "Golisopod (Aevian Form)": {
    "NORMAL": 1.0,
-   "FIRE": 0.5,
+   "FIRE": 2.0,
    "WATER": 2.0,
-   "ELECTRIC": 1.0,
-   "GRASS": 0.25,
-   "ICE": 0.5,
+   "ELECTRIC": 0.0,
+   "GRASS": 1.0,
+   "ICE": 2.0,
    "FIGHTING": 0.5,
    "POISON": 0.5,
-   "GROUND": 4.0,
-   "FLYING": 1.0,
-   "PSYCHIC": 2.0,
-   "BUG": 0.25,
-   "ROCK": 2.0,
+   "GROUND": 0.5,
+   "FLYING": 2.0,
+   "PSYCHIC": 1.0,
+   "BUG": 1.0,
+   "ROCK": 1.0,
    "GHOST": 1.0,
    "DRAGON": 1.0,
    "DARK": 1.0,
-   "STEEL": 0.5,
-   "FAIRY": 0.25
-  },
-  "Azumarill": {
-   "NORMAL": 1.0,
-   "FIRE": 0.5,
-   "WATER": 0.5,
-   "ELECTRIC": 2.0,
-   "GRASS": 2.0,
-   "ICE": 0.5,
-   "FIGHTING": 0.5,
-   "POISON": 2.0,
-   "GROUND": 1.0,
-   "FLYING": 1.0,
-   "PSYCHIC": 1.0,
-   "BUG": 0.5,
-   "ROCK": 1.0,
-   "GHOST": 1.0,
-   "DRAGON": 0.0,
-   "DARK": 0.5,
    "STEEL": 1.0,
    "FAIRY": 1.0
   },
-  "Sylveon": {
+  "Chandelure": {
+   "NORMAL": 0.0,
+   "FIRE": 0,
+   "WATER": 2.0,
+   "ELECTRIC": 1.0,
+   "GRASS": 0.5,
+   "ICE": 0.5,
+   "FIGHTING": 0.0,
+   "POISON": 0.5,
+   "GROUND": 2.0,
+   "FLYING": 1.0,
+   "PSYCHIC": 1.0,
+   "BUG": 0.25,
+   "ROCK": 2.0,
+   "GHOST": 2.0,
+   "DRAGON": 1.0,
+   "DARK": 2.0,
+   "STEEL": 0.5,
+   "FAIRY": 0.5
+  },
+  "Braviary": {
    "NORMAL": 1.0,
    "FIRE": 1.0,
    "WATER": 1.0,
-   "ELECTRIC": 1.0,
-   "GRASS": 1.0,
-   "ICE": 1.0,
-   "FIGHTING": 0.5,
-   "POISON": 2.0,
-   "GROUND": 1.0,
+   "ELECTRIC": 2.0,
+   "GRASS": 0.5,
+   "ICE": 2.0,
+   "FIGHTING": 1.0,
+   "POISON": 1.0,
+   "GROUND": 0.0,
    "FLYING": 1.0,
    "PSYCHIC": 1.0,
    "BUG": 0.5,
-   "ROCK": 1.0,
-   "GHOST": 1.0,
-   "DRAGON": 0.0,
-   "DARK": 0.5,
-   "STEEL": 2.0,
+   "ROCK": 2.0,
+   "GHOST": 0.0,
+   "DRAGON": 1.0,
+   "DARK": 1.0,
+   "STEEL": 1.0,
    "FAIRY": 1.0
   }
  }

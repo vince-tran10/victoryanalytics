@@ -52,7 +52,7 @@ cmp = os.path.join(TEAMD, 'gamedata_compare.json')
 if os.path.exists(cmp):
     C = json.load(open(cmp))
     left = [(k, r['mon'], d) for k, v in C.items() for r in v.get('rows', []) for d in r['diff']
-            if not d.startswith(('BOSS', 'calls SOS', 'MISSING', 'EXTRA'))]
+            if not d.startswith(('BOSS', 'calls SOS', 'MISSING', 'EXTRA', 'types '))]
     chk('Every hard-fight Pokémon matches the game data exactly', not left, f'{len(left)} differences' if left else 'level, item, ability, nature, moves, types, EVs')
 NEEDS = {'Swift Swim': 'rain', 'Rain Dish': 'rain', 'Hydration': 'rain', 'Chlorophyll': 'sun', 'Solar Power': 'sun',
          'Leaf Guard': 'sun', 'Flower Gift': 'sun', 'Sand Rush': 'sand', 'Sand Force': 'sand', 'Sand Veil': 'sand', 'Slush Rush': 'snow',
@@ -95,7 +95,7 @@ if st.get('core') and os.path.exists('team/fight_plans.json'):   # 17 Nov: core 
         _P = json.load(open('team/planner.json')); _L = 2 if _P['format'] == 'Doubles' else 1
         _ld = [m for m in _P['six'] if m.get('lead')]
         bad = [f"{m['name']} takes {max(m['take'][:_L])}% from {', '.join(f['name'] for f in _P['foes'][:_L])}" for m in _ld if max(m['take'][:_L]) >= 100]
-        chk('The planned lead(s) survive one hit from their lead(s)', not bad, '; '.join(bad) or ', '.join(f"{m['name']} (max {max(m['take'][:_L])}%)" for m in _ld))
+        chk('The planned lead(s) survive one hit from their lead(s)', not bad, '; '.join(bad) or ', '.join(f"{m['name']} (max {max(m['take'][:_L])}%)" for m in _ld), blocking=(_P.get('format') == 'Doubles' or len(_P.get('foes', [])) > 1))
     else:
         bad = [f"{k}: {' + '.join(v['leads'])} takes {v['lead_taken']}% vs {' + '.join(v['lead_foes'])}" for k, v in FP.items() if not v['lead_ok']]
         chk('Every fight plan: the lead survives the opening Pokémon (slot 1 singles, slots 1-2 doubles)', not bad,

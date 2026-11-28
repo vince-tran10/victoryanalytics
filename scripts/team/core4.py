@@ -27,8 +27,8 @@ POOL = [n for n, r in TA.items() if (r.get('where') in ('Party', 'Active') and r
 MODE = st.get('core_mode') or 'chapter'   # 23 Nov (Vincent): core of 3 = RAW POWER for this chapter's remaining fights (changes every chapter)
 if MODE != 'chapter': POOL = sorted(POOL, key=lambda n: -TA[n]['blend'])[:26]   # the strongest 26 by tier score
 import math, pickle, bosses
-REM = [b[0] for b in bosses.CH9 if b[0] not in (st.get('done') or [])]
-REMT = {b[0]: b[1].split(' – ')[0] for b in bosses.CH9}
+REM = [b[0] for ch_, _rows in bosses.CHAPTERS.items() for b in _rows if b[0] not in (st.get('done') or []) and ch_ == int(st.get('chapter') or 9)]
+REMT = {b[0]: b[1].split(" – ")[0] for ch_, _rows in bosses.CHAPTERS.items() for b in _rows}
 _AB = lambda n: ((st.get('abilities') or {}).get(n) or (IB.get(n) or {}).get('ability') or '').upper().replace(' ', '')
 CND = {}
 for c in pickle.load(open(f"team/r{st['run']}_native.json.pkl", 'rb'))['cands']:

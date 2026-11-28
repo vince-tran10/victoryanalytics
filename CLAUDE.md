@@ -296,6 +296,8 @@ State (beaten fights, the six and its moves, box overrides, last export, file co
   second pass after the singles Protect swap; fallback = Protect. (7) make_report5 matches special export names (Solrock-Idol =
   Solrock Dominant Fusion) through tier_all owned_as.
 
+- **LOCKED CH10 CORE + TRICK ROOM TM (Vincent, 28 Nov, post-Jenner, Ch10 start):** state.locked_core = [Toxtricity-A, Furret (@ Furret Crest), Meowscarada, Arcanine-H, Talonflame, Ninetales-A]. planner honors it: the six for every Ch10 fight = the locked core (no counter-pick rebuild), only the plan / lead order rotate. state.plan_builds[fight][name] is NEVER overwritten for locked-core members. Trick Room TM is unlocked (state.tr_tm_owned = True): engine.EXTRA_LEGAL adds TRICKROOM to every Psychic / Fairy / Ghost final-form learner; use it per-fight only when a boss truly needs a TR sweeper (not on the default six). TIERS: 40%% kit value / 35%% community / 25%% in-game. Clown Caricature (boss, 3 shields: Giratina -> Pidgey -> Blacephalon -> Wonder Guard+Toxic Orb Porygon-Z): stall with Protect + Aurora Veil (Ninetales Light Clay), Dark Crystal Cavern boosts Dark / Ghost x1.5, final Porygon-Z dies to its own Toxic Orb poison. Six-foe-count guards (nF<6 iterables padded); boss single-foe lead check is a warning not blocking.
+
 ## Fight protocol (Vincent, 14 Nov — do this BEFORE recommending any team or lineup)
 **Guide tips (Vincent, 23 Nov): ALWAYS factored in.** Every walkthrough / community tip he sends goes into workspace/team/fight_tips.json
 (per fight: tip text + needs); planner.py scores them (+3 per tip met) and the Planner tab shows 'Guide tips: N of M covered' (collapsed)

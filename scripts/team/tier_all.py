@@ -201,7 +201,7 @@ def row(name, s, c, kind, crest=''):
     team = .6 * cp + .4 * len(kit) / len(KIT_CHECKS)
     # 25 Nov (Vincent: factor in the community rules: tier lists, mindsets, counters): 55% meta / community rating, 20% in-game across the
     # hard fights, 25% team value (hard counters + mindset kit)
-    blend = .4 * general + .35 * gp + .25 * team   # 25 Nov (Vincent, review): in-game matchups count more: 40 / 35 / 25
+    blend = .35 * general + .25 * gp + .40 * team   # 28 Nov (Vincent, pasted prompt v2): 40% kit value / 35% community / 25% in-game
     src = c['src'] if isinstance(c['src'], dict) else {}
     rows.append(dict(name=name, kind=kind, crest=crest, zoro_partner=c.get('zoro_partner'), sid=c['sid'], form=str(c.get('form', '0')), types=c['types'], base=c['base'], bst=bst,
                      fight=round(s, 3), fight_pct=round(fp, 3), meta=round(meta, 3), meta_label=lab, general=round(general, 3),

@@ -14,7 +14,7 @@ MV = json.load(open('gamedata/movetext.json'))
 FT_ALL = json.load(open('gamedata/fieldtext.json'))
 BYNAME = {v['name'].lower(): k for k, v in MV.items()}
 def mid(n): return BYNAME.get((n or '').lower()) or (n or '').upper().replace(' ', '').replace('-', '')
-B9 = {b[0]: b for b in bosses.CH9}
+B9 = {b[0]: b for ch_, _rows in bosses.CHAPTERS.items() for b in _rows}
 TITLE = {b[0]: b[1].split(' – ')[0] for b in bosses.CH9}
 
 SETUP = {'WORKUP': 1, 'HOWL': 1, 'SWORDSDANCE': 2, 'NASTYPLOT': 2, 'DRAGONDANCE': 1, 'SHIFTGEAR': 1, 'CALMMIND': 1, 'BULKUP': 1,
@@ -115,7 +115,7 @@ def brief(fk, speeds=None):
             'Bring a Pokemon whose best hit is field-boosted', boosted=boosted, sound=bool(sound))
         for n in field_notes(fe):
             add('fieldnote', field, n, 'Plan around it')
-    return dict(fight=fk, title=TITLE[fk], format=fmt, field=field, fe=fe, foes=[dict(name=f['name'], sid=f.get('species'), form=f.get('form'),
+    return dict(fight=fk, title=TITLE.get(fk, fk.title()), format=fmt, field=field, fe=fe, foes=[dict(name=f['name'], sid=f.get('species'), form=f.get('form'),
                 item=f.get('item'), ability=f.get('ability'), moves=f['moves'], types=f['types'], spe=f.get('spe')) for f in foes], factors=F, tb=tb)
 
 

@@ -206,7 +206,14 @@ def load_battles_walk(base):
                         trainer=t['trainer'], source=src))
     # Chapter 9 fights (Vincent's list, 14 Nov): straight from the game files, no walkthrough entry needed
     if _GD is not None:
-        for key, label, field, fmt, weight, notes in CH9:
+        # 28 Nov: add CH9 + (Ch10+ when the state is in that chapter) to the engine battles
+        import json as _j, os as _os
+        try: _ch = int(_j.load(open(_os.path.join(_os.path.dirname(_os.path.abspath(__file__)), '..', '..', 'workspace', 'team', 'state.json'))).get('chapter') or 9)
+        except Exception: _ch = 9
+        _all = list(CH9)
+        for _c, _rows in CHAPTERS.items():
+            if _c > 9 and _c <= _ch: _all += list(_rows)
+        for key, label, field, fmt, weight, notes in _all:
             if key in _GD.FIGHTS:
                 out.append(dict(key=key, label=label, field=field, format=fmt, weight=weight, notes=notes, mons=_GD.walk_mons(key),
                                 trainer=label, source='game'))

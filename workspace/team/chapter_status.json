@@ -1,22 +1,19 @@
 {
  "fights": 1,
- "foes": 6,
- "major": [],
- "minor": [
+ "foes": 3,
+ "major": [
   "Dark",
-  "Psychic",
   "Dragon",
-  "Grass",
-  "Fighting",
-  "Flying",
-  "Normal",
-  "Ghost",
   "Fire",
-  "Steel",
-  "Electric"
+  "Poison"
+ ],
+ "minor": [
+  "Ghost"
  ],
  "weak3": [],
- "nores": [],
+ "nores": [
+  "DRAGON"
+ ],
  "misses": [],
- "n_types": 11
+ "n_types": 5
 }

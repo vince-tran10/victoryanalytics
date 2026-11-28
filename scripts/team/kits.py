@@ -34,7 +34,7 @@ KIT = {
 }
 
 SHORT = {'darkgardevoir': 'Dark Gardevoir', 'garbodor': 'Garbodor', 'karrina': 'Karrina', 'spector': 'Spector day',
-         'spector2': 'Spector night', 'jenner9': 'Jenner', 'amanda': 'Amanda', 'erick': 'Erick'}
+         'spector2': 'Spector night', 'jenner9': 'Jenner', 'amanda': 'Amanda', 'erick': 'Erick', 'clown': 'Clown Caricature', 'flora': 'Flora', 'florin': 'Florin'}
 def disp(n):
     n = n.replace(' (Aevian Form Male)', '-Aevian').replace(' (Aevian Form)', '-Aevian').replace(' (West Aevian Form)', '-Aevian (West)')
     for a, b in ((' (Hisuian Form)', '-Hisui'), (' (Galarian Form)', '-Galar'), (' (Alolan Form)', '-Alola'), (' (Paldean Form)', '-Paldea')):

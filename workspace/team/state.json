@@ -4,45 +4,46 @@
  "export_label": "24 Nov 20:54",
  "active_start": 475,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 408,
- "run": 422,
- "final": 426,
+ "roster": 414,
+ "run": 428,
+ "final": 432,
  "done": [
   "aelita",
-  "narcissa1",
-  "narcissa2",
-  "narcissa",
-  "texen",
-  "guard1",
-  "guard2",
-  "tommen",
-  "groudon",
+  "amanda",
+  "amber",
   "crawli",
-  "neved",
-  "kyogre",
+  "darkgardevoir",
+  "eli",
+  "erick",
+  "factory",
+  "garbodor",
   "geara",
   "giratina",
-  "eli",
-  "factory",
+  "groudon",
+  "guard1",
+  "guard2",
   "holly",
-  "manaphy",
-  "amber",
-  "darkgardevoir",
-  "garbodor",
-  "amanda",
+  "jenner9",
   "karrina",
+  "kyogre",
+  "manaphy",
+  "narcissa",
+  "narcissa1",
+  "narcissa2",
+  "neved",
   "spector",
   "spector2",
-  "erick"
+  "texen",
+  "tommen"
  ],
- "fight": "jenner9",
+ "fight": "clown",
  "team": [
-  "Glalie (Aevian Form)",
-  "Sylveon",
-  "Solrock (Solrock Dominant Fusion)",
-  "Frosmoth",
-  "Musharna (Aevian Form)",
-  "Toxtricity (Aevian Form)"
+  "Toxtricity (Aevian Form)",
+  "Furret",
+  "Meowscarada",
+  "Arcanine (Hisuian Form)",
+  "Talonflame",
+  "Ninetales (Alolan Form)"
  ],
  "moves": {
   "Golisopod (Aevian Form)": [
@@ -143,8 +144,8 @@
   ],
   "Arcanine (Hisuian Form)": [
    "Flare Blitz",
-   "Extreme Speed",
    "Head Smash",
+   "Extreme Speed",
    "Protect"
   ],
   "Glalie (Aevian Form)": [
@@ -208,8 +209,8 @@
    "Superpower"
   ],
   "Lapras (Aevian Form)": [
-   "Rock Slide",
-   "Zen Headbutt",
+   "Stone Edge",
+   "Thunder Wave",
    "Dragon Dance",
    "Sing"
   ],
@@ -292,9 +293,9 @@
    "Protect"
   ],
   "Ninetales (Alolan Form)": [
-   "Aurora Veil",
-   "Moonblast",
    "Blizzard",
+   "Aurora Veil",
+   "Freeze-Dry",
    "Protect"
   ],
   "Alcremie": [
@@ -326,6 +327,24 @@
    "Quiver Dance",
    "Stun Spore",
    "Aurora Beam"
+  ],
+  "Furret": [
+   "Follow Me",
+   "Baton Pass",
+   "Helping Hand",
+   "Protect"
+  ],
+  "Meowscarada": [
+   "Flower Trick",
+   "Knock Off",
+   "Play Rough",
+   "Protect"
+  ],
+  "Talonflame": [
+   "Acrobatics",
+   "Flare Blitz",
+   "Tailwind",
+   "Protect"
   ]
  },
  "promote": "team/promote_1108.json",
@@ -406,7 +425,7 @@
   "Zoroark (Hisuian Form)": "ILLUSION",
   "Amoonguss": "Regenerator",
   "Slowking (Galarian Form)": "Regenerator",
-  "Toxtricity (Aevian Form)": "Punk Rock",
+  "Toxtricity (Aevian Form)": "PUNKROCK",
   "Vaporeon": "WATERABSORB",
   "Swampert": "TORRENT",
   "Arcanine (Hisuian Form)": "ROCKHEAD",
@@ -439,7 +458,10 @@
   "Palossand (Fiery Aevian Form)": "FLAMEBODY",
   "Rampardos": "MOLDBREAKER",
   "Solrock (Solrock Dominant Fusion)": "SOLARIDOL",
-  "Frosmoth": "ICESCALES"
+  "Frosmoth": "ICESCALES",
+  "Furret": "FRISK",
+  "Meowscarada": "PROTEAN",
+  "Talonflame": "GALEWINGS"
  },
  "crests_owned": [
   "Ariados Crest",
@@ -462,7 +484,7 @@
   "Zoroark Crest"
  ],
  "cap": 65,
- "chapter": 9,
+ "chapter": 10,
  "core": [
   "Toxtricity (Aevian Form)",
   "Amoonguss",
@@ -480,10 +502,8 @@
    "n": 6,
    "weak3": [],
    "nores": [],
-   "minor": [
-    "STEEL"
-   ],
-   "key": "jenner9"
+   "minor": [],
+   "key": "clown"
   }
  },
  "plan_swaps": {},
@@ -659,6 +679,62 @@
     ],
     "ability": "ICESCALES"
    }
+  },
+  "clown": {
+   "Toxtricity (Aevian Form)": {
+    "moves": [
+     "Torch Song",
+     "Boomburst",
+     "Sludge Bomb",
+     "Protect"
+    ],
+    "ability": "PUNKROCK"
+   },
+   "Furret": {
+    "moves": [
+     "Follow Me",
+     "Baton Pass",
+     "Helping Hand",
+     "Protect"
+    ],
+    "ability": "FRISK"
+   },
+   "Meowscarada": {
+    "moves": [
+     "Flower Trick",
+     "Knock Off",
+     "Play Rough",
+     "Protect"
+    ],
+    "ability": "PROTEAN"
+   },
+   "Arcanine (Hisuian Form)": {
+    "moves": [
+     "Flare Blitz",
+     "Head Smash",
+     "Extreme Speed",
+     "Protect"
+    ],
+    "ability": "ROCKHEAD"
+   },
+   "Talonflame": {
+    "moves": [
+     "Acrobatics",
+     "Flare Blitz",
+     "Tailwind",
+     "Protect"
+    ],
+    "ability": "GALEWINGS"
+   },
+   "Ninetales (Alolan Form)": {
+    "moves": [
+     "Blizzard",
+     "Aurora Veil",
+     "Freeze-Dry",
+     "Protect"
+    ],
+    "ability": "SNOWWARNING"
+   }
   }
  },
  "plan_pairs": {
@@ -676,7 +752,12 @@
   "Oranguru": "Sitrus Berry",
   "Amoonguss": "Sitrus Berry",
   "Slowking (Galarian Form)": "Poison Barb",
-  "Toxtricity (Aevian Form)": "Charcoal"
+  "Toxtricity (Aevian Form)": "Charcoal",
+  "Furret": "Furret Crest",
+  "Meowscarada": "Miracle Seed",
+  "Arcanine (Hisuian Form)": "Hard Stone",
+  "Talonflame": "Flying Gem",
+  "Ninetales (Alolan Form)": "Light Clay"
  },
  "link_hearts": [
   "Slowking"
@@ -800,10 +881,66 @@
    "Quiver Dance",
    "Giga Drain",
    "Protect"
+  ],
+  "Lapras (Aevian Form)": [
+   "Rock Slide",
+   "Zen Headbutt",
+   "Dragon Dance",
+   "Sing"
+  ],
+  "Toxtricity (Aevian Form)": [
+   "Torch Song",
+   "Boomburst",
+   "Sludge Bomb",
+   "Protect"
+  ],
+  "Furret": [
+   "Follow Me",
+   "Baton Pass",
+   "Helping Hand",
+   "Protect"
+  ],
+  "Meowscarada": [
+   "Flower Trick",
+   "Knock Off",
+   "Play Rough",
+   "Protect"
+  ],
+  "Arcanine (Hisuian Form)": [
+   "Flare Blitz",
+   "Head Smash",
+   "Extreme Speed",
+   "Protect"
+  ],
+  "Talonflame": [
+   "Acrobatics",
+   "Flare Blitz",
+   "Tailwind",
+   "Protect"
+  ],
+  "Ninetales (Alolan Form)": [
+   "Blizzard",
+   "Aurora Veil",
+   "Freeze-Dry",
+   "Protect"
   ]
  },
  "field_plan": {
   "erick": "Icy Field"
  },
- "pool_all": true
+ "pool_all": true,
+ "locked_core": [
+  "Toxtricity (Aevian Form)",
+  "Furret",
+  "Meowscarada",
+  "Arcanine (Hisuian Form)",
+  "Talonflame",
+  "Ninetales (Alolan Form)"
+ ],
+ "tier_fights": [
+  "clown",
+  "flora",
+  "florin"
+ ],
+ "tr_tm_owned": true
 }

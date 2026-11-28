@@ -16,7 +16,7 @@ STATE = 'team/state.json'
 st = json.load(open(STATE))
 FK = os.environ.get('PLAN_FIGHT') or st.get('fight')
 import bosses
-B9 = {b[0]: b for b in bosses.CH9}
+B9 = {b[0]: b for ch_, _rows in bosses.CHAPTERS.items() for b in _rows}
 FIELD = B9[FK][2] if FK in B9 else ''
 FE = GUIDE_TO_FE.get(FIELD)
 _FC = (G.load('fieldtext').get(FE or '', {}) or {}).get('fieldChange') or {}
@@ -153,7 +153,7 @@ for n in POOL:
     mu = {x['foe']: x for x in C[n]['matchups'][FK]}
     TAKE.append([min(150, mu[f]['deff']) if f in mu else 100 for f in FN]); DEAL.append([min(150, mu[f]['off']) if f in mu else 0 for f in FN])
     FAST.append([bool(mu[f]['faster']) if f in mu else False for f in FN]); NAMES.append(n)
-TAKE, DEAL, FAST = np.array(TAKE, float), np.array(DEAL, float), np.array(FAST)
+TAKE, DEAL, FAST = np.array(TAKE, float), np.array(DEAL, float), np.array(FAST, dtype=bool)
 _SEED = (FT or {}).get('seed') or {}
 SEED_ATK = {}
 for _j, _f in enumerate(FOES):   # 25 Nov audit (Jenner: Noivern Synthetic Seed = +1 Sp. Atk on entry): their field seed's attack stages
@@ -276,8 +276,8 @@ for fi, ms in enumerate(fmoves):
         if bp <= 0 and m not in ('NIGHTSHADE', 'SEISMICTOSS'): continue
         EM.append((fi, m, max(.6, min(1.5, (bp or 60) * fbm(m, (FOES[fi].get('ability') or '').upper().replace(' ', '')) / 100))))
 ABS_ = [build(n)[1] for n in NAMES]
-RM = np.array([[meff(m, TA[n]['types'], ABS_[i]) for (_, m, _) in EM] for i, n in enumerate(NAMES)])   # member x their move
-W = np.array([w for (_, _, w) in EM])
+RM = np.array([[meff(m, TA[n]['types'], ABS_[i]) for (_, m, _) in EM] for i, n in enumerate(NAMES)]).reshape(len(NAMES), -1) if EM else np.zeros((len(NAMES), 1))
+W = np.array([w for (_, _, w) in EM]) if EM else np.zeros(1)
 # offense: each member vs each foe: super effective with a build move, or a field-boosted (x1.5+) move that lands neutral or better
 OFF = np.zeros((len(NAMES), nF))
 for i, n in enumerate(NAMES):
@@ -291,7 +291,7 @@ for i, n in enumerate(NAMES):
             fb = fbm(m, ab_)
             best_ = max(best_, 2 if e >= 2 else 1.5 if (fb >= 1.5 and e >= 1) else 0)
         OFF[i, fi] = best_
-L = [0, 1] if FMT == 'Doubles' else [0]
+L = [i for i in ([0, 1] if FMT == 'Doubles' else [0]) if i < nF]
 LM = [k for k, (fi, _, _) in enumerate(EM) if fi in L]   # their leads' attacks
 SPR = [[mvid(m) for m in build(n)[2] if mvid(m) and (MV.get(mvid(m)) or {}).get('target') == 'AllNonUsers' and int((MV.get(mvid(m)) or {}).get('basedamage') or 0) > 0] for n in NAMES]
 def ally_hit(a, b):   # a's spread moves that also hit partner b (Earthquake, Surf, Discharge...)
@@ -490,7 +490,8 @@ def sc_on(i, j):   # member i's speed tool that works on foe j (name) or None
 SCM = np.array([[sc_on(i, j) is not None for j in range(nF)] for i in range(NP)])
 FASTF = ~FAST   # foe faster than member
 FLAGN = np.array([sum(move_why(n, mv_)[1] for mv_ in build(n)[2] if (mvid(mv_) or mv_.upper().replace(' ', '')) not in ICEBREAK) for n in NAMES], float)   # field-undoing moves get replaced (fbuild)   # moves that do nothing here
-ind = (2 * ((RM < 1) * W).sum(1) - 3 * ((RM > 1) * W).sum(1) + 1.5 * (OFF >= 2).sum(1) + .7 * (OFF > 0).sum(1)
+_W_ = W if W.shape == (RM.shape[1],) else np.ones(RM.shape[1])
+ind = (2 * ((RM < 1) * _W_).sum(1) - 3 * ((RM > 1) * _W_).sum(1) + 1.5 * (OFF >= 2).sum(1) + .7 * (OFF > 0).sum(1)
        + 1.5 * SAFE.sum(1) - 2 * DEAD.sum(1) + .6 * TIER + LQ.max(1).clip(-5, 99) * .5 + .8 * AEV - 4 * FLAGN)
 top = list(np.argsort(-ind)[:min(24, NP)])
 if BREAK:   # make sure the best Flash users are in the search
@@ -799,7 +800,23 @@ if COUNTER:   # 24 Nov (Vincent): the six = one dedicated hard counter per foe (
         LEAD_OK = bool(_pairs)
     if _besta is None: _rec(0, set(), 0.0, [])
     best = [int(i) for i in _besta]
-    for j, i in enumerate(best):
+    # 28 Nov (Vincent, Ch10 locked core): honor state.locked_core. Pad with other members by _q score to make six.
+    _LOCK = (json.load(open(STATE)).get('locked_core') or []) if os.path.exists(STATE) else []
+    _lock_ix = [NAMES.index(n) for n in _LOCK if n in NAMES]
+    if _lock_ix:
+        _extra = [i for i in best if i not in _lock_ix]
+        best = _lock_ix + _extra[:max(0, 6 - len(_lock_ix))]
+        # assign each locked mon to the foe it hits hardest (so the Builder matchup cards look right)
+        new_counters = []
+        if COUNTER:
+            _used = set()
+            for j, c in enumerate(COUNTERS):
+                _c = max([i for i in _lock_ix if i not in _used], key=lambda i: QM[i][j], default=None)
+                if _c is None: _c = NAMES.index(c['member'])
+                _used.add(_c); new_counters.append((_c, j))
+            best = [i for i, _ in new_counters] + [i for i in _lock_ix if i not in {x for x, _ in new_counters}]
+            best = best[:6]
+    for j, i in enumerate(best[:nF]):
         hk, hd = _hits(i, j)
         alts_ = [int(a) for a in np.argsort(-QM[:, j]) if a != i][:3]
         COUNTERS.append(dict(foe=FN[j], member=NAMES[i], deal=int(DEAL[i][j]), take=int(TAKE[i][j]), take_b=int(TAKE_B[i][j]), faster=bool(FAST[i][j]),
@@ -807,7 +824,7 @@ if COUNTER:   # 24 Nov (Vincent): the six = one dedicated hard counter per foe (
                              win=bool(hk < hd or (hk == hd and FAST[i][j])), setup=FSETM[j], hk=hk, hd=hd, move=_bestmv(i, j), plan=_plan2(i, j),
                              alts=[dict(name=NAMES[a], deal=int(DEAL[a][j]), take_b=int(TAKE_B[a][j]), faster=bool(FAST[a][j]),
                                         hard=_hard(a, j),
-                                        used_for=next((FN[k] for k, x in enumerate(best) if x == a), None)) for a in alts_]))
+                                        used_for=next((FN[k] for k, x in enumerate(best) if x == a and k < nF), None)) for a in alts_]))
 if BREAK and not os.environ.get('PLAN_SIX') and os.path.exists('team/planner_keep.json'):   # 23 Nov: also try the keep plan's six with Flash
     _k = [m['name'] for m in json.load(open('team/planner_keep.json'))['six']]
     if all(x in NAMES for x in _k):
@@ -965,6 +982,15 @@ def _stat(b_, ev, mult=1.0, hp=False):
     return int((v + 60 + 10) if hp else int((v + 5) * mult))
 for i in best:
     n = NAMES[i]; ms, ab, mn = build(n); base_ = TA[n]['base']; why_ = []
+    _pb_locked = ((st.get('plan_builds') or {}).get(FK) or {}).get(n)
+    if _pb_locked and isinstance(_pb_locked, dict) and _pb_locked.get('moves'):   # 28 Nov: honor the locked chapter core; skip FBUILD swaps
+        _mvs = list(_pb_locked['moves']); _ab_s = _pb_locked.get('ability') or ab
+        _phys = sum((MV.get(_mid(x)) or {}).get('category') == 'physical' for x in _mvs) >= sum((MV.get(_mid(x)) or {}).get('category') == 'special' for x in _mvs)
+        _key = 'Atk' if _phys else 'SpA'; _nat = 'Adamant' if _phys else 'Modest'
+        _evs = (st.get('ev_overrides') or {}).get(n) or f'4 HP / 252 {_key} / 252 Spe'
+        _it = (st.get('items') or {}).get(n) or (IB.get(n) or {}).get('item') or ''
+        FBUILD[n] = dict(moves=_mvs, evs=_evs, nature=_nat, item=_it, why=['Locked by plan_builds (Ch10 core)'], ability=None)
+        continue
     mn = list((st.get('base_moves') or {}).get(n) or (st.get('moves') or {}).get(n) or (IB.get(n) or {}).get('moves') or mn)   # 24 Nov: from the BASE build, not another fight's
     ms = {_mid(x) for x in mn}
     atk_ = [_mid(x) for x in mn if int((MV.get(_mid(x)) or {}).get('basedamage') or 0) > 0]
@@ -1155,7 +1181,7 @@ if COUNTER and FMT == 'Singles' and FBUILD:
     if FTH and not any(sc_on(i, j) for i in best for j in FTH):
         _cands = []
         for i in best:
-            n = NAMES[i]; mn = list(FBUILD[n]['moves']); j0 = best.index(i)
+            n = NAMES[i]; mn = list(FBUILD[n]['moves']); j0 = min(best.index(i), nF - 1)
             def _epf(x, f, n=n):
                 d_ = MV.get(x) or {}; b_ = int(d_.get('basedamage') or 0)
                 return b_ * (1.5 if atm(x, build(n)[1]) in TA[n]['types'] else 1) * meff(x, f['types'], (f.get('ability') or '').upper().replace(' ', ''), build(n)[1]) if b_ else 0
@@ -1433,7 +1459,10 @@ if APPLY and st.get('mode') == 'planner':   # the planner's six IS the team (lea
     if out.get('break_field'):
         st.setdefault('moves', {})[out['break_field']['user']] = out['break_field']['moves']
     _fb = out.get('fbuild') or {}
+    LOCK_SET = set((st.get('locked_core') or []))
     for n, fb in _fb.items():
+        if n in LOCK_SET and ((st.get('plan_builds') or {}).get(FK) or {}).get(n):
+            continue   # 28 Nov: never overwrite a locked-core build
         bm = (st.get('base_moves') or {}).get(n) or (st.get('moves') or {}).get(n) or (IB.get(n) or {}).get('moves')
         st.setdefault('plan_builds', {}).setdefault(FK, {}).pop(n, None)
         if fb['moves'] != bm:

@@ -1,1617 +1,1541 @@
 {
- "chapter": 9,
+ "chapter": 10,
  "strength": {
-  "Gholdengo": {
-   "blend": 0.98,
-   "tier": "S"
-  },
-  "Annihilape": {
-   "blend": 0.976,
-   "tier": "S"
-  },
   "Golisopod (Aevian Form)": {
-   "blend": 0.883,
-   "tier": "S"
-  },
-  "Veluza (Aevian Form)": {
-   "blend": 0.858,
+   "blend": 0.85,
    "tier": "S"
   },
   "Slowking (Galarian Form)": {
-   "blend": 0.854,
-   "tier": "S"
-  },
-  "Amoonguss": {
-   "blend": 0.776,
-   "tier": "S"
-  },
-  "Glalie (Aevian Form)": {
-   "blend": 0.759,
-   "tier": "S"
-  },
-  "Ceruledge": {
-   "blend": 0.738,
+   "blend": 0.804,
    "tier": "S"
   },
   "Musharna (Aevian Form)": {
-   "blend": 0.734,
+   "blend": 0.751,
    "tier": "S"
   },
-  "Muk (Alolan Form)": {
+  "Toxtricity (Aevian Form)": {
    "blend": 0.721,
    "tier": "S"
   },
-  "Lapras (Aevian Form)": {
-   "blend": 0.7,
-   "tier": "A"
-  },
-  "Whiscash": {
-   "blend": 0.684,
-   "tier": "A"
-  },
-  "Alomomola": {
-   "blend": 0.683,
-   "tier": "A"
-  },
-  "Arcanine (Hisuian Form)": {
-   "blend": 0.671,
-   "tier": "A"
+  "Glalie (Aevian Form)": {
+   "blend": 0.72,
+   "tier": "S"
   },
   "Clefable": {
-   "blend": 0.664,
+   "blend": 0.702,
+   "tier": "S"
+  },
+  "Veluza (Aevian Form)": {
+   "blend": 0.678,
+   "tier": "A"
+  },
+  "Sylveon": {
+   "blend": 0.676,
+   "tier": "A"
+  },
+  "Leavanny (Aevian Form)": {
+   "blend": 0.668,
+   "tier": "A"
+  },
+  "Chandelure": {
+   "blend": 0.657,
    "tier": "A"
   },
   "Drapion (Aevian Form)": {
    "blend": 0.649,
    "tier": "A"
   },
-  "Slowbro": {
-   "blend": 0.635,
+  "Ampharos (Aevian Form)": {
+   "blend": 0.645,
    "tier": "A"
   },
-  "Swampert": {
-   "blend": 0.629,
-   "tier": "A"
-  },
-  "Froslass (Aevian Form)": {
-   "blend": 0.621,
-   "tier": "A"
-  },
-  "Slowking": {
-   "blend": 0.616,
-   "tier": "A"
-  },
-  "Gastrodon (West Aevian Form)": {
-   "blend": 0.6,
-   "tier": "A"
-  },
-  "Ninetales (Alolan Form)": {
-   "blend": 0.597,
-   "tier": "A"
-  },
-  "Toxtricity (Aevian Form)": {
-   "blend": 0.592,
-   "tier": "A"
-  },
-  "Donphan": {
-   "blend": 0.591,
+  "Muk (Alolan Form)": {
+   "blend": 0.643,
    "tier": "A"
   },
   "Palossand (Fiery Aevian Form)": {
-   "blend": 0.589,
+   "blend": 0.63,
    "tier": "A"
-  },
-  "Armarouge": {
-   "blend": 0.584,
-   "tier": "A"
-  },
-  "Mandibuzz": {
-   "blend": 0.575,
-   "tier": "B"
-  },
-  "Zoroark (Hisuian Form)": {
-   "blend": 0.567,
-   "tier": "B"
-  },
-  "Palossand (Rocky Aevian Form)": {
-   "blend": 0.566,
-   "tier": "B"
-  },
-  "Gallade": {
-   "blend": 0.561,
-   "tier": "B"
-  },
-  "Gastrodon": {
-   "blend": 0.552,
-   "tier": "B"
-  },
-  "Azumarill": {
-   "blend": 0.546,
-   "tier": "B"
-  },
-  "Magnezone": {
-   "blend": 0.541,
-   "tier": "B"
-  },
-  "Ampharos (Aevian Form)": {
-   "blend": 0.541,
-   "tier": "B"
-  },
-  "Gothitelle": {
-   "blend": 0.538,
-   "tier": "B"
-  },
-  "Palossand (Icy Aevian Form)": {
-   "blend": 0.53,
-   "tier": "B"
-  },
-  "Furret": {
-   "blend": 0.53,
-   "tier": "B"
-  },
-  "Mamoswine": {
-   "blend": 0.529,
-   "tier": "B"
-  },
-  "Zoroark": {
-   "blend": 0.529,
-   "tier": "B"
-  },
-  "Chandelure": {
-   "blend": 0.519,
-   "tier": "B"
-  },
-  "Flamigo": {
-   "blend": 0.519,
-   "tier": "B"
   },
   "Revavroom": {
-   "blend": 0.51,
-   "tier": "B"
+   "blend": 0.628,
+   "tier": "A"
   },
-  "Lokix": {
-   "blend": 0.507,
-   "tier": "B"
-  },
-  "Venusaur": {
-   "blend": 0.503,
-   "tier": "B"
-  },
-  "Talonflame": {
-   "blend": 0.502,
-   "tier": "B"
-  },
-  "Vaporeon": {
-   "blend": 0.5,
-   "tier": "B"
-  },
-  "Porygon-Z": {
-   "blend": 0.494,
-   "tier": "B"
-  },
-  "Phione": {
-   "blend": 0.49,
-   "tier": "B"
-  },
-  "Tsareena": {
-   "blend": 0.489,
-   "tier": "B"
-  },
-  "Clodsire": {
-   "blend": 0.488,
-   "tier": "B"
-  },
-  "Braviary": {
-   "blend": 0.485,
-   "tier": "B"
-  },
-  "Shuckle": {
-   "blend": 0.483,
-   "tier": "B"
-  },
-  "Arcanine": {
-   "blend": 0.481,
-   "tier": "B"
-  },
-  "Crawdaunt": {
-   "blend": 0.481,
-   "tier": "B"
-  },
-  "Parasect (Aevian Form)": {
-   "blend": 0.479,
-   "tier": "B"
-  },
-  "Ariados": {
-   "blend": 0.479,
-   "tier": "B"
+  "Flamigo": {
+   "blend": 0.625,
+   "tier": "A"
   },
   "Noivern": {
-   "blend": 0.478,
-   "tier": "B"
+   "blend": 0.62,
+   "tier": "A"
   },
-  "Roserade (Aevian Form)": {
-   "blend": 0.477,
-   "tier": "B"
-  },
-  "Copperajah": {
-   "blend": 0.474,
-   "tier": "B"
+  "Magnezone": {
+   "blend": 0.618,
+   "tier": "A"
   },
   "Meowscarada": {
-   "blend": 0.473,
-   "tier": "B"
-  },
-  "Empoleon": {
-   "blend": 0.464,
-   "tier": "B"
-  },
-  "Sylveon": {
-   "blend": 0.458,
-   "tier": "B"
-  },
-  "Leavanny (Aevian Form)": {
-   "blend": 0.458,
-   "tier": "B"
-  },
-  "Rhyperior": {
-   "blend": 0.456,
-   "tier": "B"
+   "blend": 0.618,
+   "tier": "A"
   },
   "Scrafty": {
-   "blend": 0.454,
+   "blend": 0.616,
+   "tier": "A"
+  },
+  "Zoroark": {
+   "blend": 0.615,
    "tier": "B"
   },
-  "Ninetales": {
-   "blend": 0.454,
-   "tier": "B"
-  },
-  "Quagsire": {
-   "blend": 0.451,
-   "tier": "B"
-  },
-  "Vikavolt": {
-   "blend": 0.45,
-   "tier": "B"
-  },
-  "Dudunsparce": {
-   "blend": 0.45,
-   "tier": "B"
-  },
-  "Golurk": {
-   "blend": 0.45,
-   "tier": "B"
-  },
-  "Nidoking": {
-   "blend": 0.448,
-   "tier": "B"
-  },
-  "Malamar": {
-   "blend": 0.437,
-   "tier": "B"
-  },
-  "Mismagius (Aevian Form)": {
-   "blend": 0.435,
-   "tier": "B"
-  },
-  "Rampardos": {
-   "blend": 0.432,
-   "tier": "B"
-  },
-  "Clawitzer": {
-   "blend": 0.431,
-   "tier": "B"
-  },
-  "Yanmega": {
-   "blend": 0.431,
-   "tier": "B"
-  },
-  "Decidueye": {
-   "blend": 0.43,
-   "tier": "B"
-  },
-  "Reuniclus": {
-   "blend": 0.43,
-   "tier": "B"
-  },
-  "Toxtricity": {
-   "blend": 0.43,
-   "tier": "B"
-  },
-  "Dragalge": {
-   "blend": 0.427,
-   "tier": "B"
-  },
-  "Overqwil": {
-   "blend": 0.427,
-   "tier": "B"
-  },
-  "Hariyama": {
-   "blend": 0.425,
-   "tier": "B"
-  },
-  "Typhlosion": {
-   "blend": 0.425,
+  "Ribombee": {
+   "blend": 0.613,
    "tier": "B"
   },
   "Florges": {
-   "blend": 0.425,
+   "blend": 0.609,
    "tier": "B"
   },
-  "Solrock (Solrock Dominant Fusion)": {
-   "blend": 0.424,
+  "Gallade": {
+   "blend": 0.606,
    "tier": "B"
   },
-  "Ludicolo": {
-   "blend": 0.421,
+  "Yanmega": {
+   "blend": 0.606,
    "tier": "B"
   },
-  "Unfezant (Aevian Form Male)": {
-   "blend": 0.421,
+  "Silvally": {
+   "blend": 0.604,
    "tier": "B"
   },
-  "Crabominable": {
-   "blend": 0.418,
+  "Copperajah": {
+   "blend": 0.6,
    "tier": "B"
   },
-  "Oranguru": {
-   "blend": 0.418,
+  "Braviary": {
+   "blend": 0.598,
    "tier": "B"
   },
-  "Pangoro": {
-   "blend": 0.414,
+  "Noctowl": {
+   "blend": 0.594,
    "tier": "B"
   },
-  "Palossand": {
-   "blend": 0.414,
+  "Arcanine": {
+   "blend": 0.591,
    "tier": "B"
   },
-  "Escavalier": {
-   "blend": 0.414,
+  "Azumarill": {
+   "blend": 0.591,
    "tier": "B"
   },
-  "Flareon": {
-   "blend": 0.413,
+  "Vikavolt": {
+   "blend": 0.58,
+   "tier": "B"
+  },
+  "Palossand (Icy Aevian Form)": {
+   "blend": 0.579,
    "tier": "B"
   },
   "Crobat": {
-   "blend": 0.409,
-   "tier": "C"
-  },
-  "Emboar": {
-   "blend": 0.408,
-   "tier": "C"
-  },
-  "Silvally": {
-   "blend": 0.408,
-   "tier": "C"
-  },
-  "Lickilicky": {
-   "blend": 0.404,
-   "tier": "C"
-  },
-  "Lunatone (Lunatone Dominant Fusion)": {
-   "blend": 0.403,
-   "tier": "C"
-  },
-  "Wyrdeer": {
-   "blend": 0.402,
-   "tier": "C"
-  },
-  "Drednaw": {
-   "blend": 0.402,
-   "tier": "C"
-  },
-  "Mabosstiff": {
-   "blend": 0.4,
-   "tier": "C"
-  },
-  "Bellibolt": {
-   "blend": 0.4,
-   "tier": "C"
-  },
-  "Diggersby": {
-   "blend": 0.394,
-   "tier": "C"
-  },
-  "Kingler": {
-   "blend": 0.393,
-   "tier": "C"
-  },
-  "Nidoqueen": {
-   "blend": 0.393,
-   "tier": "C"
-  },
-  "Grapploct": {
-   "blend": 0.391,
-   "tier": "C"
-  },
-  "Walrein": {
-   "blend": 0.391,
-   "tier": "C"
-  },
-  "Tatsugiri": {
-   "blend": 0.39,
-   "tier": "C"
-  },
-  "Eelektross": {
-   "blend": 0.386,
-   "tier": "C"
-  },
-  "Runerigus": {
-   "blend": 0.385,
-   "tier": "C"
-  },
-  "Heatmor": {
-   "blend": 0.382,
-   "tier": "C"
-  },
-  "Camerupt": {
-   "blend": 0.382,
-   "tier": "C"
-  },
-  "Mantine": {
-   "blend": 0.382,
-   "tier": "C"
-  },
-  "Musharna": {
-   "blend": 0.381,
-   "tier": "C"
-  },
-  "Barbaracle": {
-   "blend": 0.378,
-   "tier": "C"
-  },
-  "Blissey": {
-   "blend": 0.378,
-   "tier": "C"
-  },
-  "Beartic": {
-   "blend": 0.377,
-   "tier": "C"
-  },
-  "Tangrowth": {
-   "blend": 0.376,
-   "tier": "C"
-  },
-  "Toxicroak": {
-   "blend": 0.375,
-   "tier": "C"
-  },
-  "Tyrantrum": {
-   "blend": 0.375,
-   "tier": "C"
-  },
-  "Kilowattrel": {
-   "blend": 0.371,
-   "tier": "C"
-  },
-  "Cradily": {
-   "blend": 0.37,
-   "tier": "C"
-  },
-  "Veluza": {
-   "blend": 0.369,
-   "tier": "C"
-  },
-  "Jellicent": {
-   "blend": 0.369,
-   "tier": "C"
-  },
-  "Arctozolt": {
-   "blend": 0.367,
-   "tier": "C"
-  },
-  "Ribombee": {
-   "blend": 0.367,
-   "tier": "C"
-  },
-  "Centiskorch": {
-   "blend": 0.366,
-   "tier": "C"
-  },
-  "Sandaconda": {
-   "blend": 0.366,
-   "tier": "C"
-  },
-  "Electivire": {
-   "blend": 0.365,
-   "tier": "C"
-  },
-  "Omastar": {
-   "blend": 0.363,
-   "tier": "C"
-  },
-  "Throh": {
-   "blend": 0.361,
-   "tier": "C"
-  },
-  "Cursola": {
-   "blend": 0.361,
-   "tier": "C"
-  },
-  "Hitmonchan": {
-   "blend": 0.359,
-   "tier": "C"
-  },
-  "Ampharos": {
-   "blend": 0.359,
-   "tier": "C"
-  },
-  "Umbreon": {
-   "blend": 0.359,
-   "tier": "C"
-  },
-  "Oinkologne": {
-   "blend": 0.358,
-   "tier": "C"
-  },
-  "Espeon": {
-   "blend": 0.357,
-   "tier": "C"
-  },
-  "Drampa": {
-   "blend": 0.354,
-   "tier": "C"
-  },
-  "Dodrio": {
-   "blend": 0.354,
-   "tier": "C"
-  },
-  "Mudsdale": {
-   "blend": 0.354,
-   "tier": "C"
-  },
-  "Jolteon": {
-   "blend": 0.353,
-   "tier": "C"
-  },
-  "Cetitan": {
-   "blend": 0.352,
-   "tier": "C"
-  },
-  "Cofagrigus": {
-   "blend": 0.352,
-   "tier": "C"
-  },
-  "Marowak (Alolan Form)": {
-   "blend": 0.35,
-   "tier": "C"
-  },
-  "Aromatisse": {
-   "blend": 0.348,
-   "tier": "C"
-  },
-  "Passimian": {
-   "blend": 0.347,
-   "tier": "C"
-  },
-  "Appletun": {
-   "blend": 0.347,
-   "tier": "C"
-  },
-  "Feraligatr": {
-   "blend": 0.347,
-   "tier": "C"
-  },
-  "Bruxish": {
-   "blend": 0.347,
-   "tier": "C"
-  },
-  "Pyroar": {
-   "blend": 0.344,
-   "tier": "C"
-  },
-  "Glaceon": {
-   "blend": 0.344,
-   "tier": "C"
-  },
-  "Pidgeot": {
-   "blend": 0.344,
-   "tier": "C"
-  },
-  "Hitmontop": {
-   "blend": 0.343,
-   "tier": "C"
-  },
-  "Arboliva": {
-   "blend": 0.343,
-   "tier": "C"
-  },
-  "Exeggutor": {
-   "blend": 0.342,
-   "tier": "C"
-  },
-  "Scovillain": {
-   "blend": 0.339,
-   "tier": "C"
-  },
-  "Breloom": {
-   "blend": 0.335,
-   "tier": "C"
-  },
-  "Squawkabilly (White Plumage)": {
-   "blend": 0.334,
-   "tier": "C"
-  },
-  "Grumpig": {
-   "blend": 0.334,
-   "tier": "C"
-  },
-  "Klinklang": {
-   "blend": 0.332,
-   "tier": "C"
-  },
-  "Dubwool": {
-   "blend": 0.332,
-   "tier": "C"
-  },
-  "Comfey": {
-   "blend": 0.331,
-   "tier": "C"
+   "blend": 0.578,
+   "tier": "B"
+  },
+  "Ninetales": {
+   "blend": 0.577,
+   "tier": "B"
+  },
+  "Heracross": {
+   "blend": 0.575,
+   "tier": "B"
   },
   "Simisear": {
-   "blend": 0.33,
-   "tier": "C"
+   "blend": 0.572,
+   "tier": "B"
   },
-  "Boltund": {
-   "blend": 0.33,
-   "tier": "C"
+  "Dragalge": {
+   "blend": 0.565,
+   "tier": "B"
   },
-  "Barraskewda": {
-   "blend": 0.329,
-   "tier": "C"
+  "Roserade (Aevian Form)": {
+   "blend": 0.565,
+   "tier": "B"
   },
-  "Drapion": {
-   "blend": 0.328,
-   "tier": "C"
+  "Emboar": {
+   "blend": 0.557,
+   "tier": "B"
   },
-  "Crustle": {
-   "blend": 0.327,
-   "tier": "C"
+  "Ninetales (Alolan Form)": {
+   "blend": 0.556,
+   "tier": "B"
   },
-  "Raichu": {
-   "blend": 0.327,
-   "tier": "C"
+  "Arcanine (Hisuian Form)": {
+   "blend": 0.552,
+   "tier": "B"
   },
-  "Stoutland": {
-   "blend": 0.325,
-   "tier": "C"
+  "Flareon": {
+   "blend": 0.551,
+   "tier": "B"
+  },
+  "Dudunsparce": {
+   "blend": 0.55,
+   "tier": "B"
+  },
+  "Centiskorch": {
+   "blend": 0.549,
+   "tier": "B"
+  },
+  "Lapras (Aevian Form)": {
+   "blend": 0.543,
+   "tier": "B"
+  },
+  "Hariyama": {
+   "blend": 0.541,
+   "tier": "B"
+  },
+  "Typhlosion": {
+   "blend": 0.54,
+   "tier": "B"
+  },
+  "Marowak (Alolan Form)": {
+   "blend": 0.54,
+   "tier": "B"
+  },
+  "Vanilluxe": {
+   "blend": 0.539,
+   "tier": "B"
+  },
+  "Shiinotic": {
+   "blend": 0.537,
+   "tier": "B"
+  },
+  "Crabominable": {
+   "blend": 0.536,
+   "tier": "B"
   },
   "Bombirdier": {
-   "blend": 0.324,
-   "tier": "C"
+   "blend": 0.535,
+   "tier": "B"
   },
-  "Slaking": {
-   "blend": 0.324,
-   "tier": "C"
+  "Dodrio": {
+   "blend": 0.531,
+   "tier": "B"
   },
-  "Mismagius": {
-   "blend": 0.323,
-   "tier": "C"
+  "Pidgeot": {
+   "blend": 0.527,
+   "tier": "B"
   },
-  "Marowak": {
-   "blend": 0.323,
-   "tier": "C"
+  "Frosmoth": {
+   "blend": 0.521,
+   "tier": "B"
   },
-  "Perrserker": {
-   "blend": 0.319,
-   "tier": "C"
+  "Venusaur": {
+   "blend": 0.518,
+   "tier": "B"
   },
-  "Sunflora": {
-   "blend": 0.317,
-   "tier": "C"
+  "Mabosstiff": {
+   "blend": 0.517,
+   "tier": "B"
   },
-  "Toedscruel": {
-   "blend": 0.317,
-   "tier": "C"
+  "Torterra": {
+   "blend": 0.516,
+   "tier": "B"
   },
-  "Starmie": {
-   "blend": 0.316,
-   "tier": "C"
+  "Kilowattrel": {
+   "blend": 0.516,
+   "tier": "B"
   },
-  "Lucario": {
-   "blend": 0.315,
-   "tier": "C"
-  },
-  "Arctovish": {
-   "blend": 0.315,
-   "tier": "C"
-  },
-  "Seaking": {
-   "blend": 0.312,
-   "tier": "C"
-  },
-  "Skuntank": {
-   "blend": 0.311,
-   "tier": "C"
-  },
-  "Druddigon": {
-   "blend": 0.311,
-   "tier": "C"
-  },
-  "Golem": {
-   "blend": 0.311,
-   "tier": "C"
-  },
-  "Meganium": {
-   "blend": 0.31,
-   "tier": "C"
-  },
-  "Aurorus": {
-   "blend": 0.31,
-   "tier": "C"
-  },
-  "Basculin (Blue-Striped)": {
-   "blend": 0.309,
-   "tier": "C"
-  },
-  "Drifblim": {
-   "blend": 0.308,
-   "tier": "C"
-  },
-  "Tropius": {
-   "blend": 0.308,
+  "Mismagius (Aevian Form)": {
+   "blend": 0.515,
    "tier": "C"
   },
   "Vileplume": {
-   "blend": 0.308,
+   "blend": 0.513,
    "tier": "C"
   },
-  "Roserade": {
-   "blend": 0.307,
+  "Drampa": {
+   "blend": 0.512,
    "tier": "C"
   },
-  "Golduck": {
-   "blend": 0.307,
-   "tier": "C"
-  },
-  "Muk": {
-   "blend": 0.306,
-   "tier": "C"
-  },
-  "Chimecho": {
-   "blend": 0.306,
-   "tier": "C"
-  },
-  "Cinccino": {
-   "blend": 0.303,
+  "Whiscash": {
+   "blend": 0.51,
    "tier": "C"
   },
   "Orbeetle": {
-   "blend": 0.301,
+   "blend": 0.509,
    "tier": "C"
   },
-  "Stunfisk (Galarian Form)": {
-   "blend": 0.301,
+  "Gastrodon (West Aevian Form)": {
+   "blend": 0.509,
    "tier": "C"
   },
-  "Sudowoodo": {
-   "blend": 0.301,
+  "Unfezant (Aevian Form Male)": {
+   "blend": 0.509,
    "tier": "C"
   },
-  "Pawmot": {
-   "blend": 0.3,
+  "Decidueye": {
+   "blend": 0.508,
    "tier": "C"
   },
-  "Swanna": {
-   "blend": 0.3,
+  "Gothitelle": {
+   "blend": 0.508,
+   "tier": "C"
+  },
+  "Tsareena": {
+   "blend": 0.507,
+   "tier": "C"
+  },
+  "Rapidash": {
+   "blend": 0.506,
+   "tier": "C"
+  },
+  "Scovillain": {
+   "blend": 0.504,
+   "tier": "C"
+  },
+  "Tropius": {
+   "blend": 0.504,
+   "tier": "C"
+  },
+  "Wyrdeer": {
+   "blend": 0.503,
+   "tier": "C"
+  },
+  "Pyroar": {
+   "blend": 0.501,
+   "tier": "C"
+  },
+  "Musharna": {
+   "blend": 0.5,
+   "tier": "C"
+  },
+  "Sirfetch'd": {
+   "blend": 0.498,
+   "tier": "C"
+  },
+  "Passimian": {
+   "blend": 0.497,
+   "tier": "C"
+  },
+  "Heatmor": {
+   "blend": 0.492,
+   "tier": "C"
+  },
+  "Roserade": {
+   "blend": 0.491,
+   "tier": "C"
+  },
+  "Drifblim": {
+   "blend": 0.489,
+   "tier": "C"
+  },
+  "Klinklang": {
+   "blend": 0.487,
+   "tier": "C"
+  },
+  "Grapploct": {
+   "blend": 0.486,
+   "tier": "C"
+  },
+  "Malamar": {
+   "blend": 0.486,
    "tier": "C"
   },
   "Alcremie": {
-   "blend": 0.299,
+   "blend": 0.486,
    "tier": "C"
   },
-  "Heliolisk": {
-   "blend": 0.299,
+  "Squawkabilly (White Plumage)": {
+   "blend": 0.485,
    "tier": "C"
   },
-  "Magcargo": {
-   "blend": 0.295,
+  "Houndoom": {
+   "blend": 0.484,
    "tier": "C"
   },
-  "Pincurchin": {
-   "blend": 0.294,
+  "Sunflora": {
+   "blend": 0.483,
    "tier": "C"
   },
-  "Machamp": {
-   "blend": 0.293,
+  "Butterfree": {
+   "blend": 0.482,
    "tier": "C"
   },
-  "Electrode (Hisuian Form)": {
-   "blend": 0.293,
+  "Pangoro": {
+   "blend": 0.481,
    "tier": "C"
   },
-  "Zebstrika": {
-   "blend": 0.293,
+  "Camerupt": {
+   "blend": 0.479,
    "tier": "C"
   },
-  "Seismitoad": {
-   "blend": 0.293,
-   "tier": "C"
-  },
-  "Tentacruel": {
-   "blend": 0.291,
-   "tier": "C"
-  },
-  "Lurantis": {
-   "blend": 0.29,
-   "tier": "C"
-  },
-  "Dusknoir": {
-   "blend": 0.289,
-   "tier": "C"
-  },
-  "Vanilluxe": {
-   "blend": 0.289,
-   "tier": "C"
-  },
-  "Abomasnow": {
-   "blend": 0.284,
+  "Fearow": {
+   "blend": 0.479,
    "tier": "C"
   },
   "Bellossom": {
-   "blend": 0.282,
+   "blend": 0.478,
    "tier": "C"
   },
-  "Probopass": {
-   "blend": 0.282,
+  "Cursola": {
+   "blend": 0.478,
    "tier": "C"
   },
-  "Hitmonlee": {
-   "blend": 0.281,
+  "Ariados": {
+   "blend": 0.474,
    "tier": "C"
   },
-  "Slurpuff": {
-   "blend": 0.281,
+  "Oinkologne": {
+   "blend": 0.473,
    "tier": "C"
   },
-  "Raticate (Alolan Form)": {
-   "blend": 0.279,
+  "Perrserker": {
+   "blend": 0.471,
+   "tier": "C"
+  },
+  "Lokix": {
+   "blend": 0.47,
+   "tier": "C"
+  },
+  "Mandibuzz": {
+   "blend": 0.469,
+   "tier": "C"
+  },
+  "Cetitan": {
+   "blend": 0.467,
+   "tier": "C"
+  },
+  "Crawdaunt": {
+   "blend": 0.467,
+   "tier": "C"
+  },
+  "Glaceon": {
+   "blend": 0.465,
+   "tier": "C"
+  },
+  "Beartic": {
+   "blend": 0.461,
+   "tier": "C"
+  },
+  "Exeggutor": {
+   "blend": 0.461,
+   "tier": "C"
+  },
+  "Oranguru": {
+   "blend": 0.461,
+   "tier": "C"
+  },
+  "Reuniclus": {
+   "blend": 0.46,
+   "tier": "C"
+  },
+  "Venomoth": {
+   "blend": 0.46,
+   "tier": "C"
+  },
+  "Nidoking": {
+   "blend": 0.46,
+   "tier": "C"
+  },
+  "Arboliva": {
+   "blend": 0.46,
+   "tier": "C"
+  },
+  "Cryogonal": {
+   "blend": 0.459,
+   "tier": "C"
+  },
+  "Zoroark (Hisuian Form)": {
+   "blend": 0.459,
+   "tier": "C"
+  },
+  "Clawitzer": {
+   "blend": 0.456,
+   "tier": "C"
+  },
+  "Pinsir": {
+   "blend": 0.456,
+   "tier": "C"
+  },
+  "Mamoswine": {
+   "blend": 0.454,
+   "tier": "C"
+  },
+  "Tauros (Paldean Combat Breed)": {
+   "blend": 0.452,
+   "tier": "C"
+  },
+  "Mismagius": {
+   "blend": 0.452,
+   "tier": "C"
+  },
+  "Electrode (Hisuian Form)": {
+   "blend": 0.449,
+   "tier": "C"
+  },
+  "Slowking": {
+   "blend": 0.448,
+   "tier": "C"
+  },
+  "Appletun": {
+   "blend": 0.444,
+   "tier": "C"
+  },
+  "Sceptile": {
+   "blend": 0.444,
+   "tier": "C"
+  },
+  "Scolipede": {
+   "blend": 0.444,
+   "tier": "C"
+  },
+  "Espeon": {
+   "blend": 0.444,
+   "tier": "C"
+  },
+  "Slowbro": {
+   "blend": 0.444,
+   "tier": "C"
+  },
+  "Swanna": {
+   "blend": 0.441,
    "tier": "C"
   },
   "Brambleghast": {
-   "blend": 0.279,
+   "blend": 0.441,
    "tier": "C"
   },
-  "Golisopod": {
-   "blend": 0.278,
+  "Overqwil": {
+   "blend": 0.44,
    "tier": "C"
-  },
-  "Slowbro (Galarian Form)": {
-   "blend": 0.277,
-   "tier": "C"
-  },
-  "Carnivine": {
-   "blend": 0.275,
-   "tier": "C"
-  },
-  "Bronzong": {
-   "blend": 0.272,
-   "tier": "C"
-  },
-  "Greedent": {
-   "blend": 0.271,
-   "tier": "C"
-  },
-  "Leafeon": {
-   "blend": 0.269,
-   "tier": "D"
-  },
-  "Lapras": {
-   "blend": 0.269,
-   "tier": "D"
-  },
-  "Stunfisk": {
-   "blend": 0.267,
-   "tier": "D"
-  },
-  "Victreebel": {
-   "blend": 0.265,
-   "tier": "D"
-  },
-  "Gogoat": {
-   "blend": 0.265,
-   "tier": "D"
-  },
-  "Sirfetch'd": {
-   "blend": 0.261,
-   "tier": "D"
-  },
-  "Klawf": {
-   "blend": 0.261,
-   "tier": "D"
-  },
-  "Audino": {
-   "blend": 0.257,
-   "tier": "D"
-  },
-  "Forretress": {
-   "blend": 0.256,
-   "tier": "D"
-  },
-  "Garbodor": {
-   "blend": 0.255,
-   "tier": "D"
-  },
-  "Frosmoth": {
-   "blend": 0.254,
-   "tier": "D"
-  },
-  "Zangoose": {
-   "blend": 0.254,
-   "tier": "D"
-  },
-  "Octillery": {
-   "blend": 0.254,
-   "tier": "D"
-  },
-  "Heracross": {
-   "blend": 0.253,
-   "tier": "D"
-  },
-  "Swellow": {
-   "blend": 0.253,
-   "tier": "D"
-  },
-  "Dachsbun": {
-   "blend": 0.252,
-   "tier": "D"
-  },
-  "Steelix": {
-   "blend": 0.252,
-   "tier": "D"
-  },
-  "Houndoom": {
-   "blend": 0.251,
-   "tier": "D"
-  },
-  "Medicham": {
-   "blend": 0.25,
-   "tier": "D"
-  },
-  "Tauros": {
-   "blend": 0.25,
-   "tier": "D"
-  },
-  "Oricorio (Pom-Pom Style)": {
-   "blend": 0.25,
-   "tier": "D"
-  },
-  "Claydol": {
-   "blend": 0.245,
-   "tier": "D"
-  },
-  "Meowstic": {
-   "blend": 0.243,
-   "tier": "D"
-  },
-  "Floatzel": {
-   "blend": 0.243,
-   "tier": "D"
-  },
-  "Turtonator": {
-   "blend": 0.241,
-   "tier": "D"
-  },
-  "Armaldo": {
-   "blend": 0.238,
-   "tier": "D"
-  },
-  "Shiinotic": {
-   "blend": 0.235,
-   "tier": "D"
-  },
-  "Tauros (Paldean Combat Breed)": {
-   "blend": 0.235,
-   "tier": "D"
-  },
-  "Beheeyem": {
-   "blend": 0.235,
-   "tier": "D"
-  },
-  "Mawile": {
-   "blend": 0.234,
-   "tier": "D"
-  },
-  "Wigglytuff": {
-   "blend": 0.233,
-   "tier": "D"
-  },
-  "Mr. Mime": {
-   "blend": 0.232,
-   "tier": "D"
-  },
-  "Eiscue": {
-   "blend": 0.232,
-   "tier": "D"
-  },
-  "Hypno": {
-   "blend": 0.232,
-   "tier": "D"
-  },
-  "Qwilfish": {
-   "blend": 0.231,
-   "tier": "D"
-  },
-  "Toucannon": {
-   "blend": 0.231,
-   "tier": "D"
-  },
-  "Exploud": {
-   "blend": 0.229,
-   "tier": "D"
-  },
-  "Avalugg (Hisuian Form)": {
-   "blend": 0.229,
-   "tier": "D"
-  },
-  "Fearow": {
-   "blend": 0.228,
-   "tier": "D"
-  },
-  "Grafaiai": {
-   "blend": 0.227,
-   "tier": "D"
-  },
-  "Ambipom": {
-   "blend": 0.226,
-   "tier": "D"
-  },
-  "Coalossal": {
-   "blend": 0.223,
-   "tier": "D"
-  },
-  "Pinsir": {
-   "blend": 0.222,
-   "tier": "D"
-  },
-  "Swalot": {
-   "blend": 0.222,
-   "tier": "D"
-  },
-  "Manectric": {
-   "blend": 0.22,
-   "tier": "D"
-  },
-  "Sandslash (Alolan Form)": {
-   "blend": 0.219,
-   "tier": "D"
-  },
-  "Sceptile": {
-   "blend": 0.217,
-   "tier": "D"
-  },
-  "Carbink": {
-   "blend": 0.217,
-   "tier": "D"
-  },
-  "Altaria": {
-   "blend": 0.216,
-   "tier": "D"
-  },
-  "Venomoth": {
-   "blend": 0.215,
-   "tier": "D"
-  },
-  "Corsola": {
-   "blend": 0.215,
-   "tier": "D"
-  },
-  "Luxray": {
-   "blend": 0.214,
-   "tier": "D"
-  },
-  "Scolipede": {
-   "blend": 0.214,
-   "tier": "D"
-  },
-  "Jumpluff": {
-   "blend": 0.214,
-   "tier": "D"
-  },
-  "Oricorio": {
-   "blend": 0.211,
-   "tier": "D"
-  },
-  "Simipour": {
-   "blend": 0.211,
-   "tier": "D"
-  },
-  "Absol": {
-   "blend": 0.21,
-   "tier": "D"
-  },
-  "Rapidash": {
-   "blend": 0.21,
-   "tier": "D"
-  },
-  "Wormadam (Sandy Cloak)": {
-   "blend": 0.21,
-   "tier": "D"
-  },
-  "Furfrou": {
-   "blend": 0.209,
-   "tier": "D"
-  },
-  "Cryogonal": {
-   "blend": 0.209,
-   "tier": "D"
-  },
-  "Sandslash": {
-   "blend": 0.208,
-   "tier": "D"
-  },
-  "Avalugg": {
-   "blend": 0.207,
-   "tier": "D"
-  },
-  "Obstagoon": {
-   "blend": 0.205,
-   "tier": "D"
-  },
-  "Leavanny": {
-   "blend": 0.205,
-   "tier": "D"
-  },
-  "Xatu": {
-   "blend": 0.204,
-   "tier": "D"
-  },
-  "Seviper": {
-   "blend": 0.201,
-   "tier": "D"
-  },
-  "Bastiodon": {
-   "blend": 0.201,
-   "tier": "D"
-  },
-  "Sawsbuck": {
-   "blend": 0.2,
-   "tier": "D"
-  },
-  "Eldegoss": {
-   "blend": 0.198,
-   "tier": "D"
-  },
-  "Shiftry": {
-   "blend": 0.198,
-   "tier": "D"
-  },
-  "Persian (Alolan Form)": {
-   "blend": 0.196,
-   "tier": "D"
-  },
-  "Minun": {
-   "blend": 0.196,
-   "tier": "D"
-  },
-  "Volbeat": {
-   "blend": 0.195,
-   "tier": "D"
-  },
-  "Weezing": {
-   "blend": 0.194,
-   "tier": "D"
-  },
-  "Noctowl": {
-   "blend": 0.193,
-   "tier": "D"
-  },
-  "Cramorant": {
-   "blend": 0.193,
-   "tier": "D"
-  },
-  "Linoone": {
-   "blend": 0.191,
-   "tier": "D"
-  },
-  "Kangaskhan": {
-   "blend": 0.191,
-   "tier": "D"
-  },
-  "Lumineon": {
-   "blend": 0.188,
-   "tier": "D"
-  },
-  "Oricorio (Sensu Style)": {
-   "blend": 0.187,
-   "tier": "D"
-  },
-  "Thievul": {
-   "blend": 0.185,
-   "tier": "D"
-  },
-  "Mightyena": {
-   "blend": 0.184,
-   "tier": "D"
-  },
-  "Vespiquen": {
-   "blend": 0.184,
-   "tier": "D"
-  },
-  "Kabutops": {
-   "blend": 0.184,
-   "tier": "D"
-  },
-  "Kecleon": {
-   "blend": 0.177,
-   "tier": "D"
-  },
-  "Maractus": {
-   "blend": 0.177,
-   "tier": "D"
-  },
-  "Minior": {
-   "blend": 0.176,
-   "tier": "D"
-  },
-  "Arbok": {
-   "blend": 0.174,
-   "tier": "D"
-  },
-  "Jynx": {
-   "blend": 0.174,
-   "tier": "D"
-  },
-  "Dugtrio (Alolan Form)": {
-   "blend": 0.173,
-   "tier": "D"
-  },
-  "Stonjourner": {
-   "blend": 0.173,
-   "tier": "D"
-  },
-  "Butterfree": {
-   "blend": 0.172,
-   "tier": "D"
-  },
-  "Gumshoos": {
-   "blend": 0.171,
-   "tier": "D"
-  },
-  "Plusle": {
-   "blend": 0.168,
-   "tier": "D"
-  },
-  "Salazzle": {
-   "blend": 0.164,
-   "tier": "D"
-  },
-  "Unfezant": {
-   "blend": 0.164,
-   "tier": "D"
-  },
-  "Wormadam": {
-   "blend": 0.163,
-   "tier": "D"
-  },
-  "Electrode": {
-   "blend": 0.163,
-   "tier": "D"
-  },
-  "Chatot": {
-   "blend": 0.162,
-   "tier": "D"
-  },
-  "Wormadam (Trash Cloak)": {
-   "blend": 0.16,
-   "tier": "D"
-  },
-  "Morpeko": {
-   "blend": 0.16,
-   "tier": "D"
-  },
-  "Sharpedo": {
-   "blend": 0.159,
-   "tier": "D"
-  },
-  "Ditto": {
-   "blend": 0.159,
-   "tier": "D"
-  },
-  "Raticate": {
-   "blend": 0.158,
-   "tier": "D"
-  },
-  "Simisage": {
-   "blend": 0.157,
-   "tier": "D"
-  },
-  "Glalie": {
-   "blend": 0.152,
-   "tier": "D"
-  },
-  "Watchog": {
-   "blend": 0.151,
-   "tier": "D"
-  },
-  "Castform": {
-   "blend": 0.148,
-   "tier": "D"
-  },
-  "Vivillon": {
-   "blend": 0.146,
-   "tier": "D"
-  },
-  "Bibarel": {
-   "blend": 0.146,
-   "tier": "D"
-  },
-  "Swoobat": {
-   "blend": 0.145,
-   "tier": "D"
-  },
-  "Cacturne": {
-   "blend": 0.144,
-   "tier": "D"
-  },
-  "Cherrim": {
-   "blend": 0.144,
-   "tier": "D"
-  },
-  "Beedrill": {
-   "blend": 0.144,
-   "tier": "D"
-  },
-  "Oricorio (Pa'u Style)": {
-   "blend": 0.144,
-   "tier": "D"
-  },
-  "Banette": {
-   "blend": 0.143,
-   "tier": "D"
-  },
-  "Liepard": {
-   "blend": 0.142,
-   "tier": "D"
-  },
-  "Illumise": {
-   "blend": 0.142,
-   "tier": "D"
-  },
-  "Wailord": {
-   "blend": 0.142,
-   "tier": "D"
-  },
-  "Parasect": {
-   "blend": 0.14,
-   "tier": "D"
-  },
-  "Dewgong": {
-   "blend": 0.139,
-   "tier": "D"
-  },
-  "Masquerain": {
-   "blend": 0.139,
-   "tier": "D"
-  },
-  "Wugtrio": {
-   "blend": 0.137,
-   "tier": "D"
-  },
-  "Spidops": {
-   "blend": 0.134,
-   "tier": "D"
-  },
-  "Purugly": {
-   "blend": 0.13,
-   "tier": "D"
-  },
-  "Lopunny": {
-   "blend": 0.13,
-   "tier": "D"
-  },
-  "Kricketune": {
-   "blend": 0.126,
-   "tier": "D"
-  },
-  "Mothim": {
-   "blend": 0.126,
-   "tier": "D"
-  },
-  "Emolga": {
-   "blend": 0.125,
-   "tier": "D"
-  },
-  "Dedenne": {
-   "blend": 0.124,
-   "tier": "D"
-  },
-  "Farfetch'd": {
-   "blend": 0.124,
-   "tier": "D"
-  },
-  "Persian": {
-   "blend": 0.12,
-   "tier": "D"
-  },
-  "Dugtrio": {
-   "blend": 0.119,
-   "tier": "D"
-  },
-  "Shedinja": {
-   "blend": 0.117,
-   "tier": "D"
-  },
-  "Dustox": {
-   "blend": 0.116,
-   "tier": "D"
-  },
-  "Spinda": {
-   "blend": 0.116,
-   "tier": "D"
-  },
-  "Beautifly": {
-   "blend": 0.115,
-   "tier": "D"
-  },
-  "Togedemaru": {
-   "blend": 0.115,
-   "tier": "D"
-  },
-  "Salandit": {
-   "blend": 0.111,
-   "tier": "D"
-  },
-  "Ledian": {
-   "blend": 0.109,
-   "tier": "D"
-  },
-  "Pyukumuku": {
-   "blend": 0.109,
-   "tier": "D"
-  },
-  "Delcatty": {
-   "blend": 0.108,
-   "tier": "D"
-  },
-  "Pachirisu": {
-   "blend": 0.108,
-   "tier": "D"
-  },
-  "Delibird": {
-   "blend": 0.103,
-   "tier": "D"
-  },
-  "Luvdisc": {
-   "blend": 0.103,
-   "tier": "D"
-  },
-  "Wishiwashi": {
-   "blend": 0.097,
-   "tier": "D"
-  },
-  "Combee": {
-   "blend": 0.095,
-   "tier": "D"
-  },
-  "Unown": {
-   "blend": 0.095,
-   "tier": "D"
-  },
-  "Porygon2": {
-   "blend": 0.528,
-   "tier": "B"
   },
   "Ursaring": {
-   "blend": 0.429,
-   "tier": "B"
-  },
-  "Rhydon": {
-   "blend": 0.415,
-   "tier": "B"
-  },
-  "Golem (Alolan Form)": {
-   "blend": 0.347,
+   "blend": 0.44,
    "tier": "C"
   },
-  "Alakazam": {
-   "blend": 0.324,
+  "Alomomola": {
+   "blend": 0.439,
    "tier": "C"
   },
-  "Primeape": {
-   "blend": 0.323,
+  "Wormadam": {
+   "blend": 0.438,
+   "tier": "C"
+  },
+  "Hitmonchan": {
+   "blend": 0.437,
+   "tier": "C"
+  },
+  "Lickilicky": {
+   "blend": 0.436,
+   "tier": "C"
+  },
+  "Hitmonlee": {
+   "blend": 0.435,
+   "tier": "C"
+  },
+  "Mawile": {
+   "blend": 0.434,
+   "tier": "C"
+  },
+  "Farfetch'd": {
+   "blend": 0.433,
+   "tier": "C"
+  },
+  "Pawmot": {
+   "blend": 0.433,
+   "tier": "C"
+  },
+  "Clodsire": {
+   "blend": 0.432,
+   "tier": "C"
+  },
+  "Forretress": {
+   "blend": 0.431,
    "tier": "C"
   },
   "Magmar": {
-   "blend": 0.323,
+   "blend": 0.43,
    "tier": "C"
   },
-  "Paras (Aevian Form)": {
-   "blend": 0.302,
+  "Vivillon": {
+   "blend": 0.425,
    "tier": "C"
   },
-  "Boldore": {
-   "blend": 0.184,
-   "tier": "D"
+  "Froslass (Aevian Form)": {
+   "blend": 0.425,
+   "tier": "C"
   },
-  "Spritzee": {
-   "blend": 0.177,
-   "tier": "D"
+  "Swellow": {
+   "blend": 0.424,
+   "tier": "C"
+  },
+  "Tatsugiri": {
+   "blend": 0.422,
+   "tier": "C"
+  },
+  "Diggersby": {
+   "blend": 0.422,
+   "tier": "C"
+  },
+  "Oricorio (Pom-Pom Style)": {
+   "blend": 0.42,
+   "tier": "C"
+  },
+  "Amoonguss": {
+   "blend": 0.419,
+   "tier": "C"
+  },
+  "Lunatone (Lunatone Dominant Fusion)": {
+   "blend": 0.417,
+   "tier": "C"
+  },
+  "Abomasnow": {
+   "blend": 0.415,
+   "tier": "C"
+  },
+  "Carnivine": {
+   "blend": 0.413,
+   "tier": "C"
+  },
+  "Vaporeon": {
+   "blend": 0.413,
+   "tier": "C"
+  },
+  "Oricorio": {
+   "blend": 0.409,
+   "tier": "C"
+  },
+  "Oricorio (Sensu Style)": {
+   "blend": 0.408,
+   "tier": "C"
+  },
+  "Stoutland": {
+   "blend": 0.407,
+   "tier": "C"
+  },
+  "Arctozolt": {
+   "blend": 0.407,
+   "tier": "C"
+  },
+  "Magcargo": {
+   "blend": 0.406,
+   "tier": "C"
+  },
+  "Leavanny": {
+   "blend": 0.405,
+   "tier": "C"
+  },
+  "Shedinja": {
+   "blend": 0.405,
+   "tier": "C"
+  },
+  "Aurorus": {
+   "blend": 0.403,
+   "tier": "C"
+  },
+  "Tangrowth": {
+   "blend": 0.401,
+   "tier": "C"
+  },
+  "Raticate (Alolan Form)": {
+   "blend": 0.399,
+   "tier": "C"
+  },
+  "Gastrodon": {
+   "blend": 0.398,
+   "tier": "C"
+  },
+  "Leafeon": {
+   "blend": 0.397,
+   "tier": "C"
+  },
+  "Donphan": {
+   "blend": 0.397,
+   "tier": "C"
+  },
+  "Palossand (Rocky Aevian Form)": {
+   "blend": 0.395,
+   "tier": "C"
+  },
+  "Xatu": {
+   "blend": 0.394,
+   "tier": "C"
+  },
+  "Toxicroak": {
+   "blend": 0.393,
+   "tier": "C"
+  },
+  "Rampardos": {
+   "blend": 0.393,
+   "tier": "C"
+  },
+  "Solrock (Solrock Dominant Fusion)": {
+   "blend": 0.393,
+   "tier": "C"
+  },
+  "Breloom": {
+   "blend": 0.393,
+   "tier": "C"
   },
   "Floette": {
-   "blend": 0.173,
-   "tier": "D"
+   "blend": 0.393,
+   "tier": "C"
   },
-  "Phantump": {
-   "blend": 0.151,
-   "tier": "D"
+  "Arbok": {
+   "blend": 0.391,
+   "tier": "C"
   },
-  "Onix": {
-   "blend": 0.147,
-   "tier": "D"
+  "Slowbro (Galarian Form)": {
+   "blend": 0.391,
+   "tier": "C"
   },
-  "Clamperl": {
-   "blend": 0.143,
-   "tier": "D"
+  "Volbeat": {
+   "blend": 0.384,
+   "tier": "C"
   },
-  "Gimmighoul": {
-   "blend": 0.133,
-   "tier": "D"
+  "Golurk": {
+   "blend": 0.384,
+   "tier": "C"
   },
-  "Swirlix": {
-   "blend": 0.131,
-   "tier": "D"
+  "Mantine": {
+   "blend": 0.379,
+   "tier": "C"
   },
-  "Pumpkaboo": {
-   "blend": 0.121,
-   "tier": "D"
+  "Parasect": {
+   "blend": 0.379,
+   "tier": "C"
   },
-  "Shelmet": {
-   "blend": 0.106,
-   "tier": "D"
+  "Muk": {
+   "blend": 0.376,
+   "tier": "C"
   },
-  "Charcadet": {
-   "blend": 0.098,
-   "tier": "D"
+  "Lurantis": {
+   "blend": 0.372,
+   "tier": "C"
   },
-  "Dusclops": {
+  "Empoleon": {
+   "blend": 0.371,
+   "tier": "C"
+  },
+  "Cramorant": {
+   "blend": 0.367,
+   "tier": "C"
+  },
+  "Victreebel": {
+   "blend": 0.364,
+   "tier": "C"
+  },
+  "Lucario": {
+   "blend": 0.363,
+   "tier": "C"
+  },
+  "Chimecho": {
+   "blend": 0.363,
+   "tier": "C"
+  },
+  "Dachsbun": {
+   "blend": 0.361,
+   "tier": "C"
+  },
+  "Beheeyem": {
+   "blend": 0.359,
+   "tier": "C"
+  },
+  "Quagsire": {
+   "blend": 0.359,
+   "tier": "C"
+  },
+  "Cofagrigus": {
+   "blend": 0.358,
+   "tier": "C"
+  },
+  "Vespiquen": {
+   "blend": 0.357,
+   "tier": "C"
+  },
+  "Thievul": {
+   "blend": 0.357,
+   "tier": "C"
+  },
+  "Jolteon": {
+   "blend": 0.356,
+   "tier": "C"
+  },
+  "Grafaiai": {
+   "blend": 0.355,
+   "tier": "C"
+  },
+  "Blissey": {
+   "blend": 0.355,
+   "tier": "C"
+  },
+  "Bruxish": {
+   "blend": 0.354,
+   "tier": "C"
+  },
+  "Altaria": {
+   "blend": 0.353,
+   "tier": "C"
+  },
+  "Eelektross": {
+   "blend": 0.353,
+   "tier": "C"
+  },
+  "Zebstrika": {
+   "blend": 0.353,
+   "tier": "C"
+  },
+  "Swoobat": {
+   "blend": 0.352,
+   "tier": "C"
+  },
+  "Drapion": {
+   "blend": 0.349,
+   "tier": "C"
+  },
+  "Tyrantrum": {
+   "blend": 0.348,
+   "tier": "C"
+  },
+  "Tentacruel": {
+   "blend": 0.348,
+   "tier": "C"
+  },
+  "Ledian": {
+   "blend": 0.348,
+   "tier": "C"
+  },
+  "Druddigon": {
+   "blend": 0.347,
+   "tier": "C"
+  },
+  "Nidoqueen": {
+   "blend": 0.346,
+   "tier": "C"
+  },
+  "Starmie": {
+   "blend": 0.345,
+   "tier": "C"
+  },
+  "Cinccino": {
+   "blend": 0.341,
+   "tier": "C"
+  },
+  "Simisage": {
+   "blend": 0.341,
+   "tier": "C"
+  },
+  "Skuntank": {
+   "blend": 0.34,
+   "tier": "C"
+  },
+  "Armaldo": {
+   "blend": 0.34,
+   "tier": "C"
+  },
+  "Chatot": {
+   "blend": 0.339,
+   "tier": "C"
+  },
+  "Primeape": {
+   "blend": 0.338,
+   "tier": "C"
+  },
+  "Spritzee": {
+   "blend": 0.338,
+   "tier": "C"
+  },
+  "Cradily": {
+   "blend": 0.338,
+   "tier": "C"
+  },
+  "Swampert": {
+   "blend": 0.338,
+   "tier": "C"
+  },
+  "Comfey": {
+   "blend": 0.336,
+   "tier": "C"
+  },
+  "Jellicent": {
+   "blend": 0.335,
+   "tier": "C"
+  },
+  "Palossand": {
+   "blend": 0.334,
+   "tier": "C"
+  },
+  "Sandslash (Alolan Form)": {
    "blend": 0.333,
    "tier": "C"
   },
+  "Toedscruel": {
+   "blend": 0.329,
+   "tier": "D"
+  },
+  "Grumpig": {
+   "blend": 0.328,
+   "tier": "D"
+  },
+  "Shiftry": {
+   "blend": 0.326,
+   "tier": "D"
+  },
+  "Swalot": {
+   "blend": 0.324,
+   "tier": "D"
+  },
+  "Umbreon": {
+   "blend": 0.323,
+   "tier": "D"
+  },
+  "Ampharos": {
+   "blend": 0.321,
+   "tier": "D"
+  },
+  "Electrode": {
+   "blend": 0.321,
+   "tier": "D"
+  },
+  "Jumpluff": {
+   "blend": 0.32,
+   "tier": "D"
+  },
   "Electabuzz": {
-   "blend": 0.287,
-   "tier": "C"
-  },
-  "Graveler": {
-   "blend": 0.253,
+   "blend": 0.32,
    "tier": "D"
   },
-  "Machoke": {
-   "blend": 0.244,
+  "Shuckle": {
+   "blend": 0.32,
    "tier": "D"
   },
-  "Porygon": {
-   "blend": 0.231,
+  "Mr. Mime": {
+   "blend": 0.318,
    "tier": "D"
   },
-  "Graveler (Alolan Form)": {
-   "blend": 0.176,
+  "Boltund": {
+   "blend": 0.318,
+   "tier": "D"
+  },
+  "Drednaw": {
+   "blend": 0.317,
+   "tier": "D"
+  },
+  "Plusle": {
+   "blend": 0.316,
+   "tier": "D"
+  },
+  "Dubwool": {
+   "blend": 0.315,
+   "tier": "D"
+  },
+  "Crustle": {
+   "blend": 0.314,
+   "tier": "D"
+  },
+  "Probopass": {
+   "blend": 0.313,
+   "tier": "D"
+  },
+  "Sharpedo": {
+   "blend": 0.313,
+   "tier": "D"
+  },
+  "Hitmontop": {
+   "blend": 0.311,
+   "tier": "D"
+  },
+  "Avalugg (Hisuian Form)": {
+   "blend": 0.311,
+   "tier": "D"
+  },
+  "Feraligatr": {
+   "blend": 0.31,
+   "tier": "D"
+  },
+  "Eiscue": {
+   "blend": 0.309,
+   "tier": "D"
+  },
+  "Walrein": {
+   "blend": 0.309,
+   "tier": "D"
+  },
+  "Maractus": {
+   "blend": 0.309,
+   "tier": "D"
+  },
+  "Avalugg": {
+   "blend": 0.306,
+   "tier": "D"
+  },
+  "Barbaracle": {
+   "blend": 0.306,
+   "tier": "D"
+  },
+  "Absol": {
+   "blend": 0.305,
+   "tier": "D"
+  },
+  "Sandaconda": {
+   "blend": 0.303,
+   "tier": "D"
+  },
+  "Jynx": {
+   "blend": 0.303,
    "tier": "D"
   },
   "Kadabra": {
+   "blend": 0.298,
+   "tier": "D"
+  },
+  "Runerigus": {
+   "blend": 0.296,
+   "tier": "D"
+  },
+  "Beautifly": {
+   "blend": 0.296,
+   "tier": "D"
+  },
+  "Meowstic": {
+   "blend": 0.294,
+   "tier": "D"
+  },
+  "Mudsdale": {
+   "blend": 0.294,
+   "tier": "D"
+  },
+  "Heliolisk": {
+   "blend": 0.294,
+   "tier": "D"
+  },
+  "Raichu": {
+   "blend": 0.293,
+   "tier": "D"
+  },
+  "Luxray": {
+   "blend": 0.292,
+   "tier": "D"
+  },
+  "Rhydon": {
+   "blend": 0.292,
+   "tier": "D"
+  },
+  "Bellibolt": {
+   "blend": 0.292,
+   "tier": "D"
+  },
+  "Veluza": {
+   "blend": 0.286,
+   "tier": "D"
+  },
+  "Kingler": {
+   "blend": 0.285,
+   "tier": "D"
+  },
+  "Dusclops": {
+   "blend": 0.284,
+   "tier": "D"
+  },
+  "Gogoat": {
+   "blend": 0.282,
+   "tier": "D"
+  },
+  "Ludicolo": {
+   "blend": 0.282,
+   "tier": "D"
+  },
+  "Simipour": {
+   "blend": 0.282,
+   "tier": "D"
+  },
+  "Manectric": {
+   "blend": 0.281,
+   "tier": "D"
+  },
+  "Sandslash": {
+   "blend": 0.281,
+   "tier": "D"
+  },
+  "Garbodor": {
+   "blend": 0.28,
+   "tier": "D"
+  },
+  "Kricketune": {
+   "blend": 0.28,
+   "tier": "D"
+  },
+  "Barraskewda": {
+   "blend": 0.28,
+   "tier": "D"
+  },
+  "Delibird": {
+   "blend": 0.279,
+   "tier": "D"
+  },
+  "Medicham": {
+   "blend": 0.277,
+   "tier": "D"
+  },
+  "Hypno": {
+   "blend": 0.277,
+   "tier": "D"
+  },
+  "Talonflame": {
+   "blend": 0.277,
+   "tier": "D"
+  },
+  "Turtonator": {
+   "blend": 0.276,
+   "tier": "D"
+  },
+  "Mightyena": {
+   "blend": 0.275,
+   "tier": "D"
+  },
+  "Phantump": {
+   "blend": 0.275,
+   "tier": "D"
+  },
+  "Salazzle": {
+   "blend": 0.268,
+   "tier": "D"
+  },
+  "Oricorio (Pa'u Style)": {
+   "blend": 0.268,
+   "tier": "D"
+  },
+  "Minun": {
+   "blend": 0.268,
+   "tier": "D"
+  },
+  "Seviper": {
+   "blend": 0.265,
+   "tier": "D"
+  },
+  "Sawsbuck": {
+   "blend": 0.262,
+   "tier": "D"
+  },
+  "Audino": {
+   "blend": 0.26,
+   "tier": "D"
+  },
+  "Golisopod": {
+   "blend": 0.26,
+   "tier": "D"
+  },
+  "Omastar": {
+   "blend": 0.26,
+   "tier": "D"
+  },
+  "Gumshoos": {
+   "blend": 0.259,
+   "tier": "D"
+  },
+  "Tauros": {
+   "blend": 0.259,
+   "tier": "D"
+  },
+  "Zangoose": {
+   "blend": 0.258,
+   "tier": "D"
+  },
+  "Slaking": {
+   "blend": 0.258,
+   "tier": "D"
+  },
+  "Liepard": {
+   "blend": 0.258,
+   "tier": "D"
+  },
+  "Emolga": {
+   "blend": 0.258,
+   "tier": "D"
+  },
+  "Toucannon": {
+   "blend": 0.256,
+   "tier": "D"
+  },
+  "Pincurchin": {
+   "blend": 0.256,
+   "tier": "D"
+  },
+  "Exploud": {
+   "blend": 0.252,
+   "tier": "D"
+  },
+  "Aerodactyl": {
+   "blend": 0.252,
+   "tier": "D"
+  },
+  "Phione": {
+   "blend": 0.252,
+   "tier": "D"
+  },
+  "Obstagoon": {
+   "blend": 0.251,
+   "tier": "D"
+  },
+  "Greedent": {
+   "blend": 0.25,
+   "tier": "D"
+  },
+  "Kangaskhan": {
+   "blend": 0.248,
+   "tier": "D"
+  },
+  "Basculin (Blue-Striped)": {
+   "blend": 0.248,
+   "tier": "D"
+  },
+  "Dugtrio (Alolan Form)": {
+   "blend": 0.247,
+   "tier": "D"
+  },
+  "Stunfisk (Galarian Form)": {
+   "blend": 0.246,
+   "tier": "D"
+  },
+  "Archeops": {
+   "blend": 0.244,
+   "tier": "D"
+  },
+  "Wigglytuff": {
+   "blend": 0.242,
+   "tier": "D"
+  },
+  "Throh": {
+   "blend": 0.242,
+   "tier": "D"
+  },
+  "Arctovish": {
+   "blend": 0.242,
+   "tier": "D"
+  },
+  "Salandit": {
+   "blend": 0.239,
+   "tier": "D"
+  },
+  "Meganium": {
+   "blend": 0.237,
+   "tier": "D"
+  },
+  "Linoone": {
+   "blend": 0.236,
+   "tier": "D"
+  },
+  "Sudowoodo": {
+   "blend": 0.236,
+   "tier": "D"
+  },
+  "Graveler": {
+   "blend": 0.235,
+   "tier": "D"
+  },
+  "Wormadam (Sandy Cloak)": {
+   "blend": 0.235,
+   "tier": "D"
+  },
+  "Bronzong": {
+   "blend": 0.233,
+   "tier": "D"
+  },
+  "Furret": {
+   "blend": 0.232,
+   "tier": "D"
+  },
+  "Lapras": {
+   "blend": 0.23,
+   "tier": "D"
+  },
+  "Furfrou": {
+   "blend": 0.229,
+   "tier": "D"
+  },
+  "Marowak": {
+   "blend": 0.228,
+   "tier": "D"
+  },
+  "Floatzel": {
+   "blend": 0.227,
+   "tier": "D"
+  },
+  "Morpeko": {
+   "blend": 0.222,
+   "tier": "D"
+  },
+  "Dedenne": {
+   "blend": 0.221,
+   "tier": "D"
+  },
+  "Unfezant": {
+   "blend": 0.22,
+   "tier": "D"
+  },
+  "Porygon": {
+   "blend": 0.218,
+   "tier": "D"
+  },
+  "Coalossal": {
+   "blend": 0.218,
+   "tier": "D"
+  },
+  "Carbink": {
+   "blend": 0.218,
+   "tier": "D"
+  },
+  "Carracosta": {
+   "blend": 0.218,
+   "tier": "D"
+  },
+  "Mothim": {
+   "blend": 0.217,
+   "tier": "D"
+  },
+  "Kecleon": {
+   "blend": 0.216,
+   "tier": "D"
+  },
+  "Weezing": {
+   "blend": 0.215,
+   "tier": "D"
+  },
+  "Raticate": {
+   "blend": 0.213,
+   "tier": "D"
+  },
+  "Persian (Alolan Form)": {
+   "blend": 0.21,
+   "tier": "D"
+  },
+  "Minior": {
+   "blend": 0.208,
+   "tier": "D"
+  },
+  "Eldegoss": {
+   "blend": 0.206,
+   "tier": "D"
+  },
+  "Seaking": {
+   "blend": 0.206,
+   "tier": "D"
+  },
+  "Wormadam (Trash Cloak)": {
+   "blend": 0.204,
+   "tier": "D"
+  },
+  "Ambipom": {
+   "blend": 0.203,
+   "tier": "D"
+  },
+  "Claydol": {
+   "blend": 0.203,
+   "tier": "D"
+  },
+  "Banette": {
+   "blend": 0.2,
+   "tier": "D"
+  },
+  "Bibarel": {
+   "blend": 0.2,
+   "tier": "D"
+  },
+  "Glalie": {
+   "blend": 0.198,
+   "tier": "D"
+  },
+  "Lopunny": {
+   "blend": 0.198,
+   "tier": "D"
+  },
+  "Qwilfish": {
+   "blend": 0.197,
+   "tier": "D"
+  },
+  "Golduck": {
+   "blend": 0.195,
+   "tier": "D"
+  },
+  "Paras (Aevian Form)": {
+   "blend": 0.19,
+   "tier": "D"
+  },
+  "Bastiodon": {
+   "blend": 0.19,
+   "tier": "D"
+  },
+  "Stunfisk": {
+   "blend": 0.189,
+   "tier": "D"
+  },
+  "Kabutops": {
+   "blend": 0.182,
+   "tier": "D"
+  },
+  "Seismitoad": {
+   "blend": 0.182,
+   "tier": "D"
+  },
+  "Cherrim": {
+   "blend": 0.181,
+   "tier": "D"
+  },
+  "Cacturne": {
+   "blend": 0.178,
+   "tier": "D"
+  },
+  "Lumineon": {
+   "blend": 0.176,
+   "tier": "D"
+  },
+  "Spidops": {
+   "blend": 0.172,
+   "tier": "D"
+  },
+  "Beedrill": {
+   "blend": 0.169,
+   "tier": "D"
+  },
+  "Klawf": {
+   "blend": 0.169,
+   "tier": "D"
+  },
+  "Dustox": {
+   "blend": 0.167,
+   "tier": "D"
+  },
+  "Watchog": {
+   "blend": 0.166,
+   "tier": "D"
+  },
+  "Stonjourner": {
+   "blend": 0.162,
+   "tier": "D"
+  },
+  "Octillery": {
+   "blend": 0.159,
+   "tier": "D"
+  },
+  "Corsola": {
+   "blend": 0.158,
+   "tier": "D"
+  },
+  "Illumise": {
+   "blend": 0.157,
+   "tier": "D"
+  },
+  "Pumpkaboo": {
+   "blend": 0.157,
+   "tier": "D"
+  },
+  "Masquerain": {
+   "blend": 0.157,
+   "tier": "D"
+  },
+  "Wugtrio": {
+   "blend": 0.156,
+   "tier": "D"
+  },
+  "Purugly": {
+   "blend": 0.155,
+   "tier": "D"
+  },
+  "Gimmighoul": {
+   "blend": 0.153,
+   "tier": "D"
+  },
+  "Charcadet": {
+   "blend": 0.151,
+   "tier": "D"
+  },
+  "Boldore": {
+   "blend": 0.149,
+   "tier": "D"
+  },
+  "Dugtrio": {
+   "blend": 0.149,
+   "tier": "D"
+  },
+  "Persian": {
+   "blend": 0.148,
+   "tier": "D"
+  },
+  "Castform": {
+   "blend": 0.146,
+   "tier": "D"
+  },
+  "Swirlix": {
+   "blend": 0.144,
+   "tier": "D"
+  },
+  "Pachirisu": {
+   "blend": 0.143,
+   "tier": "D"
+  },
+  "Clamperl": {
    "blend": 0.141,
    "tier": "D"
   },
   "Karrablast": {
-   "blend": 0.116,
+   "blend": 0.136,
    "tier": "D"
   },
-  "Torterra": {
-   "blend": 0.512,
-   "tier": "B"
+  "Togedemaru": {
+   "blend": 0.123,
+   "tier": "D"
   },
-  "Aerodactyl": {
-   "blend": 0.377,
-   "tier": "C"
+  "Spinda": {
+   "blend": 0.121,
+   "tier": "D"
   },
-  "Archeops": {
-   "blend": 0.375,
-   "tier": "C"
+  "Delcatty": {
+   "blend": 0.12,
+   "tier": "D"
   },
-  "Carracosta": {
-   "blend": 0.347,
-   "tier": "C"
+  "Shelmet": {
+   "blend": 0.114,
+   "tier": "D"
+  },
+  "Graveler (Alolan Form)": {
+   "blend": 0.107,
+   "tier": "D"
+  },
+  "Ditto": {
+   "blend": 0.107,
+   "tier": "D"
+  },
+  "Machoke": {
+   "blend": 0.103,
+   "tier": "D"
+  },
+  "Dewgong": {
+   "blend": 0.095,
+   "tier": "D"
+  },
+  "Onix": {
+   "blend": 0.09,
+   "tier": "D"
+  },
+  "Combee": {
+   "blend": 0.089,
+   "tier": "D"
+  },
+  "Pyukumuku": {
+   "blend": 0.082,
+   "tier": "D"
+  },
+  "Luvdisc": {
+   "blend": 0.08,
+   "tier": "D"
+  },
+  "Wailord": {
+   "blend": 0.076,
+   "tier": "D"
+  },
+  "Unown": {
+   "blend": 0.074,
+   "tier": "D"
+  },
+  "Wishiwashi": {
+   "blend": 0.06,
+   "tier": "D"
   }
  }
 }

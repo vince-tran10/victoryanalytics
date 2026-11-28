@@ -1,24 +1,39 @@
 {
- "anchor_low": 0.474,
- "anchor_median": 0.625,
+ "anchor_low": -0.016,
+ "anchor_median": 0.168,
  "team": {
-  "Glalie (Aevian Form)": 0.474,
-  "Sylveon": 0.668,
-  "Solrock (Solrock Dominant Fusion)": 0.534,
-  "Frosmoth": 0.623,
-  "Musharna (Aevian Form)": 0.625,
-  "Toxtricity (Aevian Form)": 0.709
+  "Toxtricity (Aevian Form)": 0.029,
+  "Furret": 0.145,
+  "Meowscarada": 0.168,
+  "Arcanine (Hisuian Form)": 0.27,
+  "Talonflame": -0.016,
+  "Ninetales (Alolan Form)": 0.277
  },
  "rows": [
+  {
+   "name": "Zoroark",
+   "crest": "Zoroark Crest",
+   "held": true,
+   "where": "Active",
+   "dump": 523,
+   "with_crest": 0.599,
+   "without": 0.46,
+   "gain": 0.139,
+   "attacks": [
+    "Night Daze"
+   ],
+   "ability": "ADAPTABILITY",
+   "tier": "S"
+  },
   {
    "name": "Crabominable",
    "crest": "Crabom. Crest",
    "held": false,
    "where": "Overflow",
    "dump": 84,
-   "with_crest": 0.746,
-   "without": 0.504,
-   "gain": 0.242,
+   "with_crest": 0.56,
+   "without": 0.307,
+   "gain": 0.253,
    "attacks": [
     "Ice Hammer",
     "Close Combat"
@@ -32,14 +47,357 @@
    "held": false,
    "where": "Overflow",
    "dump": 113,
-   "with_crest": 0.654,
-   "without": 0.318,
-   "gain": 0.336,
+   "with_crest": 0.552,
+   "without": 0.288,
+   "gain": 0.264,
    "attacks": [
     "Outrage",
-    "Superpower"
+    "Fire Fang"
    ],
-   "ability": "ROUGHSKIN",
+   "ability": "SHEERFORCE",
+   "tier": "S"
+  },
+  {
+   "name": "Ampharos (Aevian Form)",
+   "crest": "A. Ampharos Crest",
+   "held": false,
+   "where": "Active",
+   "dump": 477,
+   "with_crest": 0.548,
+   "without": 0.419,
+   "gain": 0.128,
+   "attacks": [
+    "Frost Breath",
+    "Thunder"
+   ],
+   "ability": "FILTER",
+   "tier": "S"
+  },
+  {
+   "name": "Cryogonal",
+   "crest": "Cryogonal Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 91,
+   "with_crest": 0.458,
+   "without": 0.356,
+   "gain": 0.102,
+   "attacks": [
+    "Ice Beam"
+   ],
+   "ability": "LEVITATE",
+   "tier": "S"
+  },
+  {
+   "name": "Feraligatr",
+   "crest": "Feraligatr Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 136,
+   "with_crest": 0.409,
+   "without": 0.273,
+   "gain": 0.136,
+   "attacks": [
+    "Crunch",
+    "Ice Fang"
+   ],
+   "ability": "SHEERFORCE",
+   "tier": "S"
+  },
+  {
+   "name": "Thievul",
+   "crest": "Thievul Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 266,
+   "with_crest": 0.365,
+   "without": 0.234,
+   "gain": 0.131,
+   "attacks": [
+    "Foul Play",
+    "Mud Barrage"
+   ],
+   "ability": "STAKEOUT",
+   "tier": "S"
+  },
+  {
+   "name": "Cofagrigus",
+   "crest": "Cofagrigus Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 79,
+   "with_crest": 0.363,
+   "without": 0.29,
+   "gain": 0.073,
+   "attacks": [
+    "Shadow Ball",
+    "Grass Knot",
+    "Hex"
+   ],
+   "ability": "MUMMY",
+   "tier": "S"
+  },
+  {
+   "name": "Shiinotic",
+   "crest": "Shiinotic Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 256,
+   "with_crest": 0.359,
+   "without": 0.121,
+   "gain": 0.238,
+   "attacks": [
+    "Moonblast",
+    "Dazzling Gleam"
+   ],
+   "ability": "ILLUMINATE",
+   "tier": "S"
+  },
+  {
+   "name": "Rampardos",
+   "crest": "Rampardos Crest",
+   "held": false,
+   "where": "Active",
+   "dump": 505,
+   "with_crest": 0.351,
+   "without": 0.351,
+   "gain": 0.0,
+   "attacks": [
+    "Head Smash",
+    "Zen Headbutt"
+   ],
+   "ability": "MOLDBREAKER",
+   "tier": "S"
+  },
+  {
+   "name": "Silvally",
+   "crest": "Silvally Crest",
+   "held": false,
+   "where": "Active",
+   "dump": 508,
+   "with_crest": 0.346,
+   "without": 0.222,
+   "gain": 0.124,
+   "attacks": [
+    "Multi-Attack",
+    "Shadow Claw",
+    "Magma Drift"
+   ],
+   "ability": "RKSSYSTEM",
+   "tier": "S"
+  },
+  {
+   "name": "Luxray",
+   "crest": "Luxray Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 224,
+   "with_crest": 0.344,
+   "without": 0.226,
+   "gain": 0.117,
+   "attacks": [
+    "Crunch",
+    "Fire Fang"
+   ],
+   "ability": "INTIMIDATE",
+   "tier": "S"
+  },
+  {
+   "name": "Reuniclus",
+   "crest": "Reuniclus Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 330,
+   "with_crest": 0.302,
+   "without": 0.221,
+   "gain": 0.081,
+   "attacks": [
+    "Psychic",
+    "Shadow Ball",
+    "Signal Beam"
+   ],
+   "ability": "MAGICGUARD",
+   "tier": "S"
+  },
+  {
+   "name": "Skuntank",
+   "crest": "Skuntank Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 374,
+   "with_crest": 0.297,
+   "without": 0.251,
+   "gain": 0.045,
+   "attacks": [
+    "Sucker Punch"
+   ],
+   "ability": "STENCH",
+   "tier": "S"
+  },
+  {
+   "name": "Zangoose",
+   "crest": "Zangoose Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 472,
+   "with_crest": 0.286,
+   "without": 0.286,
+   "gain": 0.0,
+   "attacks": [
+    "X-Scissor",
+    "Close Combat",
+    "Night Slash"
+   ],
+   "ability": "IMMUNITY",
+   "tier": "S"
+  },
+  {
+   "name": "Noctowl",
+   "crest": "Noctowl Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 179,
+   "with_crest": 0.285,
+   "without": 0.285,
+   "gain": 0.0,
+   "attacks": [
+    "Moonblast",
+    "Air Slash"
+   ],
+   "ability": "TINTEDLENS",
+   "tier": "S"
+  },
+  {
+   "name": "Boltund",
+   "crest": "Boltund Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 44,
+   "with_crest": 0.284,
+   "without": 0.159,
+   "gain": 0.125,
+   "attacks": [
+    "Crunch",
+    "Fire Fang"
+   ],
+   "ability": "STRONGJAW",
+   "tier": "S"
+  },
+  {
+   "name": "Seviper",
+   "crest": "Seviper Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 354,
+   "with_crest": 0.279,
+   "without": 0.185,
+   "gain": 0.094,
+   "attacks": [
+    "Poison Jab",
+    "Night Slash",
+    "X-Scissor"
+   ],
+   "ability": "INFILTRATOR",
+   "tier": "S"
+  },
+  {
+   "name": "Cinccino",
+   "crest": "Cinccino Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 75,
+   "with_crest": 0.272,
+   "without": 0.157,
+   "gain": 0.115,
+   "attacks": [
+    "Rock Blast",
+    "Tail Slap",
+    "Bullet Seed"
+   ],
+   "ability": "SKILLLINK",
+   "tier": "S"
+  },
+  {
+   "name": "Glaceon",
+   "crest": "Glaceon Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 120,
+   "with_crest": 0.25,
+   "without": 0.242,
+   "gain": 0.008,
+   "attacks": [
+    "Frost Breath",
+    "Signal Beam"
+   ],
+   "ability": "ICEBODY",
+   "tier": "S"
+  },
+  {
+   "name": "Empoleon",
+   "crest": "Empoleon Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 130,
+   "with_crest": 0.25,
+   "without": 0.107,
+   "gain": 0.144,
+   "attacks": [
+    "Signal Beam",
+    "Surf",
+    "Icy Wind"
+   ],
+   "ability": "COMPETITIVE",
+   "tier": "S"
+  },
+  {
+   "name": "Probopass",
+   "crest": "Probopass Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 271,
+   "with_crest": 0.234,
+   "without": 0.234,
+   "gain": 0.0,
+   "attacks": [
+    "Power Gem",
+    "Body Press"
+   ],
+   "ability": "SANDFORCE",
+   "tier": "S"
+  },
+  {
+   "name": "Gothitelle",
+   "crest": "Gothitelle Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 165,
+   "with_crest": 0.232,
+   "without": 0.166,
+   "gain": 0.066,
+   "attacks": [
+    "Psychic",
+    "Signal Beam",
+    "Shadow Ball"
+   ],
+   "ability": "SHADOWTAG",
+   "tier": "S"
+  },
+  {
+   "name": "Beheeyem",
+   "crest": "Beheeyem Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 128,
+   "with_crest": 0.209,
+   "without": 0.209,
+   "gain": 0.0,
+   "attacks": [
+    "Psybeam",
+    "Signal Beam",
+    "Shadow Ball"
+   ],
+   "ability": "TELEPATHY",
    "tier": "S"
   },
   {
@@ -48,144 +406,32 @@
    "held": false,
    "where": "Overflow",
    "dump": 467,
-   "with_crest": 0.623,
-   "without": 0.335,
-   "gain": 0.288,
+   "with_crest": 0.203,
+   "without": 0.136,
+   "gain": 0.067,
    "attacks": [
-    "Thrash",
-    "Psyshield Bash"
+    "Psyshield Bash",
+    "Megahorn"
    ],
    "ability": "INTIMIDATE",
-   "tier": "A"
+   "tier": "S"
   },
   {
-   "name": "Ampharos (Aevian Form)",
-   "crest": "A. Ampharos Crest",
-   "held": false,
+   "name": "Whiscash",
+   "crest": "Whiscash Crest",
+   "held": true,
    "where": "Active",
-   "dump": 477,
-   "with_crest": 0.608,
-   "without": 0.509,
-   "gain": 0.099,
+   "dump": 522,
+   "with_crest": 0.193,
+   "without": null,
+   "gain": null,
    "attacks": [
-    "Frost Breath",
-    "Thunder"
+    "Earthquake",
+    "Zen Headbutt",
+    "Bounce"
    ],
-   "ability": "FILTER",
-   "tier": "A"
-  },
-  {
-   "name": "Empoleon",
-   "crest": "Empoleon Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 130,
-   "with_crest": 0.582,
-   "without": 0.318,
-   "gain": 0.264,
-   "attacks": [
-    "Surf",
-    "Icy Wind",
-    "Grass Knot"
-   ],
-   "ability": "COMPETITIVE",
-   "tier": "A"
-  },
-  {
-   "name": "Cryogonal",
-   "crest": "Cryogonal Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 91,
-   "with_crest": 0.531,
-   "without": 0.391,
-   "gain": 0.139,
-   "attacks": [
-    "Ice Beam"
-   ],
-   "ability": "LEVITATE",
-   "tier": "A"
-  },
-  {
-   "name": "Typhlosion",
-   "crest": "Typhlosion Crest",
-   "held": false,
-   "where": "Active",
-   "dump": 517,
-   "with_crest": 0.506,
-   "without": 0.396,
-   "gain": 0.111,
-   "attacks": [
-    "Eruption",
-    "Thrash"
-   ],
-   "ability": "FLASHFIRE",
-   "tier": "A"
-  },
-  {
-   "name": "Shiinotic",
-   "crest": "Shiinotic Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 256,
-   "with_crest": 0.488,
-   "without": 0.449,
-   "gain": 0.039,
-   "attacks": [
-    "Moonblast",
-    "Giga Drain"
-   ],
-   "ability": "ILLUMINATE",
-   "tier": "A"
-  },
-  {
-   "name": "Glaceon",
-   "crest": "Glaceon Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 120,
-   "with_crest": 0.487,
-   "without": 0.477,
-   "gain": 0.01,
-   "attacks": [
-    "Frost Breath",
-    "Shadow Ball"
-   ],
-   "ability": "ICEBODY",
-   "tier": "A"
-  },
-  {
-   "name": "Reuniclus",
-   "crest": "Reuniclus Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 330,
-   "with_crest": 0.44,
-   "without": 0.285,
-   "gain": 0.155,
-   "attacks": [
-    "Psychic",
-    "Shadow Ball"
-   ],
-   "ability": "MAGICGUARD",
-   "tier": "B"
-  },
-  {
-   "name": "Torterra",
-   "crest": "Torterra Crest",
-   "held": false,
-   "where": "Active",
-   "dump": 515,
-   "with_crest": 0.435,
-   "without": 0.235,
-   "gain": 0.201,
-   "attacks": [
-    "Headlong Rush",
-    "Superpower",
-    "Thrash"
-   ],
-   "ability": "SHELLARMOR",
-   "tier": "B"
+   "ability": "OBLIVIOUS",
+   "tier": "S"
   },
   {
    "name": "Zoroark (Hisuian Form)",
@@ -193,96 +439,30 @@
    "held": true,
    "where": "Active",
    "dump": 524,
-   "with_crest": 0.433,
-   "without": 0.123,
-   "gain": 0.31,
+   "with_crest": 0.178,
+   "without": -0.093,
+   "gain": 0.27,
    "attacks": [
-    "Sludge Bomb",
-    "Shadow Ball"
+    "Shadow Ball",
+    "Sludge Bomb"
    ],
    "ability": "SHEERFORCE",
-   "tier": "B"
+   "tier": "S"
   },
   {
-   "name": "Probopass",
-   "crest": "Probopass Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 271,
-   "with_crest": 0.427,
-   "without": 0.344,
-   "gain": 0.083,
-   "attacks": [
-    "Power Gem",
-    "Body Press"
-   ],
-   "ability": "SANDFORCE",
-   "tier": "B"
-  },
-  {
-   "name": "Rampardos",
-   "crest": "Rampardos Crest",
+   "name": "Typhlosion",
+   "crest": "Typhlosion Crest",
    "held": false,
    "where": "Active",
-   "dump": 505,
-   "with_crest": 0.415,
-   "without": 0.397,
-   "gain": 0.018,
+   "dump": 517,
+   "with_crest": 0.176,
+   "without": 0.176,
+   "gain": 0.0,
    "attacks": [
-    "Head Smash",
-    "Thrash"
+    "Eruption"
    ],
-   "ability": "MOLDBREAKER",
-   "tier": "B"
-  },
-  {
-   "name": "Noctowl",
-   "crest": "Noctowl Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 179,
-   "with_crest": 0.398,
-   "without": 0.368,
-   "gain": 0.03,
-   "attacks": [
-    "Air Slash",
-    "Moonblast"
-   ],
-   "ability": "TINTEDLENS",
-   "tier": "C"
-  },
-  {
-   "name": "Hypno",
-   "crest": "Hypno Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 182,
-   "with_crest": 0.396,
-   "without": 0.343,
-   "gain": 0.053,
-   "attacks": [
-    "Psychic",
-    "Fire Punch",
-    "Ice Punch"
-   ],
-   "ability": "INSOMNIA",
-   "tier": "C"
-  },
-  {
-   "name": "Feraligatr",
-   "crest": "Feraligatr Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 136,
-   "with_crest": 0.389,
-   "without": 0.385,
-   "gain": 0.004,
-   "attacks": [
-    "Crunch",
-    "Ice Fang"
-   ],
-   "ability": "SHEERFORCE",
-   "tier": "D"
+   "ability": "FLASHFIRE",
+   "tier": "S"
   },
   {
    "name": "Furret",
@@ -290,159 +470,15 @@
    "held": true,
    "where": "Overflow",
    "dump": 145,
-   "with_crest": 0.379,
-   "without": 0.097,
-   "gain": 0.283,
+   "with_crest": 0.17,
+   "without": 0.145,
+   "gain": 0.025,
    "attacks": [
     "Double-Edge",
     "Sucker Punch"
    ],
    "ability": "FRISK",
-   "tier": "C"
-  },
-  {
-   "name": "Gothitelle",
-   "crest": "Gothitelle Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 165,
-   "with_crest": 0.355,
-   "without": 0.274,
-   "gain": 0.08,
-   "attacks": [
-    "Psychic",
-    "Shadow Ball"
-   ],
-   "ability": "SHADOWTAG",
-   "tier": "C"
-  },
-  {
-   "name": "Cinccino",
-   "crest": "Cinccino Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 75,
-   "with_crest": 0.352,
-   "without": 0.122,
-   "gain": 0.23,
-   "attacks": [
-    "Tail Slap",
-    "Rock Blast"
-   ],
-   "ability": "SKILLLINK",
-   "tier": "C"
-  },
-  {
-   "name": "Silvally",
-   "crest": "Silvally Crest",
-   "held": false,
-   "where": "Active",
-   "dump": 508,
-   "with_crest": 0.344,
-   "without": 0.252,
-   "gain": 0.092,
-   "attacks": [
-    "Multi-Attack",
-    "Fire Fang"
-   ],
-   "ability": "RKSSYSTEM",
-   "tier": "C"
-  },
-  {
-   "name": "Oricorio (Sensu Style)",
-   "crest": "Oricorio Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 285,
-   "with_crest": 0.34,
-   "without": 0.254,
-   "gain": 0.086,
-   "attacks": [
-    "Hurricane"
-   ],
-   "ability": "DANCER",
-   "tier": "C"
-  },
-  {
-   "name": "Dedenne",
-   "crest": "Dedenne Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 97,
-   "with_crest": 0.317,
-   "without": 0.141,
-   "gain": 0.177,
-   "attacks": [
-    "Play Rough",
-    "Thunder"
-   ],
-   "ability": "PLUS",
-   "tier": "C"
-  },
-  {
-   "name": "Luxray",
-   "crest": "Luxray Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 224,
-   "with_crest": 0.312,
-   "without": 0.239,
-   "gain": 0.073,
-   "attacks": [
-    "Crunch",
-    "Ice Fang",
-    "Facade"
-   ],
-   "ability": "INTIMIDATE",
-   "tier": "C"
-  },
-  {
-   "name": "Simisear",
-   "crest": "Simisear Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 368,
-   "with_crest": 0.31,
-   "without": 0.281,
-   "gain": 0.03,
-   "attacks": [
-    "Flare Blitz"
-   ],
-   "ability": "BLAZE",
-   "tier": "C"
-  },
-  {
-   "name": "Meganium",
-   "crest": "Meganium Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 72,
-   "with_crest": 0.305,
-   "without": 0.145,
-   "gain": 0.16,
-   "attacks": [
-    "Petal Dance",
-    "Ancient Power"
-   ],
-   "ability": "LEAFGUARD",
-   "tier": "C"
-  },
-  {
-   "name": "Sawsbuck",
-   "crest": "Sawsbuck Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 347,
-   "with_crest": 0.289,
-   "without": 0.176,
-   "gain": 0.113,
-   "attacks": [
-    "Double-Edge",
-    "Megahorn",
-    "Bullet Seed"
-   ],
-   "ability": "SAPSIPPER",
-   "tier": "C"
+   "tier": "S"
   },
   {
    "name": "Magcargo",
@@ -450,190 +486,14 @@
    "held": false,
    "where": "Overflow",
    "dump": 228,
-   "with_crest": 0.28,
-   "without": 0.219,
-   "gain": 0.061,
+   "with_crest": 0.148,
+   "without": 0.113,
+   "gain": 0.035,
    "attacks": [
-    "Overheat",
-    "Ancient Power"
+    "Overheat"
    ],
    "ability": "WEAKARMOR",
-   "tier": "C"
-  },
-  {
-   "name": "Cofagrigus",
-   "crest": "Cofagrigus Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 79,
-   "with_crest": 0.273,
-   "without": 0.164,
-   "gain": 0.109,
-   "attacks": [
-    "Shadow Ball",
-    "Grass Knot"
-   ],
-   "ability": "MUMMY",
-   "tier": "C"
-  },
-  {
-   "name": "Sunflora",
-   "crest": "Sunflora Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 393,
-   "with_crest": 0.271,
-   "without": 0.264,
-   "gain": 0.006,
-   "attacks": [
-    "Petal Dance",
-    "Sludge Bomb"
-   ],
-   "ability": "SOLARPOWER",
-   "tier": "D"
-  },
-  {
-   "name": "Oricorio (Pom-Pom Style)",
-   "crest": "Oricorio Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 283,
-   "with_crest": 0.27,
-   "without": 0.164,
-   "gain": 0.105,
-   "attacks": [
-    "Hurricane"
-   ],
-   "ability": "DANCER",
-   "tier": "C"
-  },
-  {
-   "name": "Boltund",
-   "crest": "Boltund Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 44,
-   "with_crest": 0.267,
-   "without": 0.108,
-   "gain": 0.158,
-   "attacks": [
-    "Thunder Fang",
-    "Crunch",
-    "Play Rough"
-   ],
-   "ability": "STRONGJAW",
-   "tier": "C"
-  },
-  {
-   "name": "Oricorio (Pa'u Style)",
-   "crest": "Oricorio Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 284,
-   "with_crest": 0.255,
-   "without": 0.121,
-   "gain": 0.134,
-   "attacks": [
-    "Hurricane"
-   ],
-   "ability": "DANCER",
-   "tier": "C"
-  },
-  {
-   "name": "Electrode",
-   "crest": "Electrode Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 126,
-   "with_crest": 0.253,
-   "without": 0.061,
-   "gain": 0.193,
-   "attacks": [
-    "Electro Ball",
-    "Signal Beam"
-   ],
-   "ability": "AFTERMATH",
-   "tier": "C"
-  },
-  {
-   "name": "Beheeyem",
-   "crest": "Beheeyem Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 128,
-   "with_crest": 0.237,
-   "without": 0.188,
-   "gain": 0.049,
-   "attacks": [
-    "Psybeam",
-    "Shadow Ball"
-   ],
-   "ability": "TELEPATHY",
-   "tier": "C"
-  },
-  {
-   "name": "Zoroark",
-   "crest": "Zoroark Crest",
-   "held": true,
-   "where": "Active",
-   "dump": 523,
-   "with_crest": 0.232,
-   "without": 0.127,
-   "gain": 0.106,
-   "attacks": [
-    "Sucker Punch",
-    "Facade"
-   ],
-   "ability": "HUGEPOWER",
-   "tier": "C"
-  },
-  {
-   "name": "Oricorio",
-   "crest": "Oricorio Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 282,
-   "with_crest": 0.23,
-   "without": 0.178,
-   "gain": 0.053,
-   "attacks": [
-    "Air Slash"
-   ],
-   "ability": "DANCER",
-   "tier": "C"
-  },
-  {
-   "name": "Claydol",
-   "crest": "Claydol Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 25,
-   "with_crest": 0.216,
-   "without": 0.086,
-   "gain": 0.13,
-   "attacks": [
-    "Psybeam",
-    "Mud Barrage"
-   ],
-   "ability": "LEVITATE",
-   "tier": "C"
-  },
-  {
-   "name": "Seviper",
-   "crest": "Seviper Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 354,
-   "with_crest": 0.205,
-   "without": 0.188,
-   "gain": 0.017,
-   "attacks": [
-    "Poison Jab",
-    "Fire Fang",
-    "Ice Fang"
-   ],
-   "ability": "INFILTRATOR",
-   "tier": "D"
+   "tier": "A"
   },
   {
    "name": "Swalot",
@@ -641,31 +501,100 @@
    "held": false,
    "where": "Overflow",
    "dump": 396,
-   "with_crest": 0.205,
-   "without": 0.207,
-   "gain": -0.001,
+   "with_crest": 0.131,
+   "without": 0.076,
+   "gain": 0.055,
    "attacks": [
     "Gunk Shot",
     "Bullet Seed",
-    "Mud Barrage"
+    "Thief"
    ],
    "ability": "LIQUIDOOZE",
-   "tier": "D"
+   "tier": "A"
   },
   {
-   "name": "Fearow",
-   "crest": "Fearow Crest",
+   "name": "Castform",
+   "crest": "Castform Crest",
    "held": false,
    "where": "Overflow",
-   "dump": 379,
-   "with_crest": 0.196,
-   "without": 0.072,
-   "gain": 0.124,
+   "dump": 61,
+   "with_crest": 0.12,
+   "without": 0.163,
+   "gain": -0.043,
    "attacks": [
-    "Drill Peck"
+    "Facade",
+    "Fire Blast",
+    "Thief"
    ],
-   "ability": "KEENEYE",
-   "tier": "C"
+   "ability": "FORECAST",
+   "tier": "A"
+  },
+  {
+   "name": "Sawsbuck",
+   "crest": "Sawsbuck Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 347,
+   "with_crest": 0.119,
+   "without": -0.054,
+   "gain": 0.173,
+   "attacks": [
+    "Megahorn",
+    "Double-Edge",
+    "Zen Headbutt"
+   ],
+   "ability": "SAPSIPPER",
+   "tier": "A"
+  },
+  {
+   "name": "Simipour",
+   "crest": "Simipour Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 367,
+   "with_crest": 0.118,
+   "without": 0.033,
+   "gain": 0.085,
+   "attacks": [
+    "Crunch",
+    "Aqua Tail",
+    "Low Kick"
+   ],
+   "ability": "TORRENT",
+   "tier": "A"
+  },
+  {
+   "name": "Dedenne",
+   "crest": "Dedenne Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 97,
+   "with_crest": 0.115,
+   "without": -0.006,
+   "gain": 0.121,
+   "attacks": [
+    "Play Rough",
+    "Signal Beam",
+    "Thunder"
+   ],
+   "ability": "PLUS",
+   "tier": "A"
+  },
+  {
+   "name": "Electrode",
+   "crest": "Electrode Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 126,
+   "with_crest": 0.113,
+   "without": -0.046,
+   "gain": 0.159,
+   "attacks": [
+    "Signal Beam",
+    "Electro Ball"
+   ],
+   "ability": "AFTERMATH",
+   "tier": "A"
   },
   {
    "name": "Bastiodon",
@@ -673,14 +602,315 @@
    "held": false,
    "where": "Overflow",
    "dump": 30,
-   "with_crest": 0.193,
-   "without": 0.167,
-   "gain": 0.027,
+   "with_crest": 0.112,
+   "without": 0.097,
+   "gain": 0.015,
    "attacks": [
     "Iron Head",
     "Rock Blast"
    ],
    "ability": "SOUNDPROOF",
+   "tier": "A"
+  },
+  {
+   "name": "Meganium",
+   "crest": "Meganium Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 72,
+   "with_crest": 0.11,
+   "without": -0.047,
+   "gain": 0.157,
+   "attacks": [
+    "Petal Dance",
+    "Ancient Power"
+   ],
+   "ability": "LEAFGUARD",
+   "tier": "A"
+  },
+  {
+   "name": "Torterra",
+   "crest": "Torterra Crest",
+   "held": false,
+   "where": "Active",
+   "dump": 515,
+   "with_crest": 0.099,
+   "without": 0.064,
+   "gain": 0.035,
+   "attacks": [
+    "Headlong Rush",
+    "Wood Hammer",
+    "Heavy Slam"
+   ],
+   "ability": "SHELLARMOR",
+   "tier": "A"
+  },
+  {
+   "name": "Ariados",
+   "crest": "Ariados Crest",
+   "held": true,
+   "where": "Overflow",
+   "dump": 20,
+   "with_crest": 0.098,
+   "without": 0.026,
+   "gain": 0.072,
+   "attacks": [
+    "Megahorn",
+    "Night Slash"
+   ],
+   "ability": "SNIPER",
+   "tier": "A"
+  },
+  {
+   "name": "Minun",
+   "crest": "Minun Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 254,
+   "with_crest": 0.09,
+   "without": 0.068,
+   "gain": 0.022,
+   "attacks": [
+    "Signal Beam",
+    "Electro Ball"
+   ],
+   "ability": "MINUS",
+   "tier": "A"
+  },
+  {
+   "name": "Fearow",
+   "crest": "Fearow Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 379,
+   "with_crest": 0.088,
+   "without": 0.02,
+   "gain": 0.068,
+   "attacks": [
+    "Drill Peck"
+   ],
+   "ability": "KEENEYE",
+   "tier": "A"
+  },
+  {
+   "name": "Oricorio (Pom-Pom Style)",
+   "crest": "Oricorio Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 283,
+   "with_crest": 0.087,
+   "without": 0.034,
+   "gain": 0.053,
+   "attacks": [
+    "Hurricane"
+   ],
+   "ability": "DANCER",
+   "tier": "A"
+  },
+  {
+   "name": "Simisage",
+   "crest": "Simisage Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 292,
+   "with_crest": 0.081,
+   "without": -0.055,
+   "gain": 0.135,
+   "attacks": [
+    "Seed Bomb",
+    "Crunch"
+   ],
+   "ability": "GLUTTONY",
+   "tier": "A"
+  },
+  {
+   "name": "Oricorio",
+   "crest": "Oricorio Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 282,
+   "with_crest": 0.072,
+   "without": 0.046,
+   "gain": 0.026,
+   "attacks": [
+    "Air Slash"
+   ],
+   "ability": "DANCER",
+   "tier": "A"
+  },
+  {
+   "name": "Phione",
+   "crest": "Phione Crest",
+   "held": true,
+   "where": "Overflow",
+   "dump": 304,
+   "with_crest": 0.056,
+   "without": 0.056,
+   "gain": 0.0,
+   "attacks": [
+    "Signal Beam",
+    "Surf",
+    "Facade"
+   ],
+   "ability": "HYDRATION",
+   "tier": "A"
+  },
+  {
+   "name": "Oricorio (Sensu Style)",
+   "crest": "Oricorio Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 285,
+   "with_crest": 0.036,
+   "without": 0.004,
+   "gain": 0.031,
+   "attacks": [
+    "Hurricane"
+   ],
+   "ability": "DANCER",
+   "tier": "A"
+  },
+  {
+   "name": "Oricorio (Pa'u Style)",
+   "crest": "Oricorio Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 284,
+   "with_crest": 0.036,
+   "without": -0.026,
+   "gain": 0.062,
+   "attacks": [
+    "Hurricane"
+   ],
+   "ability": "DANCER",
+   "tier": "A"
+  },
+  {
+   "name": "Delcatty",
+   "crest": "Delcatty Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 372,
+   "with_crest": 0.033,
+   "without": 0.012,
+   "gain": 0.022,
+   "attacks": [
+    "Double-Edge",
+    "Play Rough"
+   ],
+   "ability": "CUTECHARM",
+   "tier": "A"
+  },
+  {
+   "name": "Sunflora",
+   "crest": "Sunflora Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 393,
+   "with_crest": 0.026,
+   "without": 0.022,
+   "gain": 0.004,
+   "attacks": [
+    "Petal Dance",
+    "Sludge Bomb"
+   ],
+   "ability": "SOLARPOWER",
+   "tier": "A"
+  },
+  {
+   "name": "Simisear",
+   "crest": "Simisear Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 368,
+   "with_crest": 0.021,
+   "without": 0.033,
+   "gain": -0.012,
+   "attacks": [
+    "Flare Blitz"
+   ],
+   "ability": "BLAZE",
+   "tier": "A"
+  },
+  {
+   "name": "Claydol",
+   "crest": "Claydol Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 25,
+   "with_crest": 0.02,
+   "without": -0.015,
+   "gain": 0.035,
+   "attacks": [
+    "Psybeam",
+    "Signal Beam",
+    "Mud Barrage"
+   ],
+   "ability": "LEVITATE",
+   "tier": "A"
+  },
+  {
+   "name": "Hypno",
+   "crest": "Hypno Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 182,
+   "with_crest": 0.012,
+   "without": 0.023,
+   "gain": -0.011,
+   "attacks": [
+    "Psychic",
+    "Signal Beam",
+    "Fire Punch"
+   ],
+   "ability": "INSOMNIA",
+   "tier": "A"
+  },
+  {
+   "name": "Ledian",
+   "crest": "Ledian Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 208,
+   "with_crest": -0.013,
+   "without": -0.049,
+   "gain": 0.036,
+   "attacks": [
+    "Bug Buzz",
+    "Air Slash"
+   ],
+   "ability": "SWARM",
+   "tier": "A"
+  },
+  {
+   "name": "Cherrim",
+   "crest": "Cherrim Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 69,
+   "with_crest": -0.014,
+   "without": -0.052,
+   "gain": 0.038,
+   "attacks": [
+    "Petal Dance"
+   ],
+   "ability": "FLOWERGIFT",
+   "tier": "A"
+  },
+  {
+   "name": "Plusle",
+   "crest": "Plusle Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 313,
+   "with_crest": -0.022,
+   "without": -0.045,
+   "gain": 0.023,
+   "attacks": [
+    "Signal Beam",
+    "Electro Ball"
+   ],
+   "ability": "LIGHTNINGROD",
    "tier": "C"
   },
   {
@@ -689,8 +919,8 @@
    "held": false,
    "where": "Overflow",
    "dump": 441,
-   "with_crest": 0.19,
-   "without": 0.19,
+   "with_crest": -0.039,
+   "without": -0.039,
    "gain": 0.0,
    "attacks": [
     "Attack Order",
@@ -700,249 +930,20 @@
    "tier": "D"
   },
   {
-   "name": "Phione",
-   "crest": "Phione Crest",
-   "held": true,
-   "where": "Overflow",
-   "dump": 304,
-   "with_crest": 0.19,
-   "without": 0.036,
-   "gain": 0.155,
-   "attacks": [
-    "Surf",
-    "Facade",
-    "Signal Beam"
-   ],
-   "ability": "HYDRATION",
-   "tier": "C"
-  },
-  {
-   "name": "Whiscash",
-   "crest": "Whiscash Crest",
-   "held": true,
-   "where": "Active",
-   "dump": 522,
-   "with_crest": 0.18,
-   "without": null,
-   "gain": null,
-   "attacks": [
-    "Earthquake",
-    "Zen Headbutt",
-    "Bounce"
-   ],
-   "ability": "OBLIVIOUS",
-   "tier": "D"
-  },
-  {
-   "name": "Skuntank",
-   "crest": "Skuntank Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 374,
-   "with_crest": 0.17,
-   "without": 0.123,
-   "gain": 0.047,
-   "attacks": [
-    "Sucker Punch",
-    "Double-Edge"
-   ],
-   "ability": "STENCH",
-   "tier": "C"
-  },
-  {
-   "name": "Simipour",
-   "crest": "Simipour Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 367,
-   "with_crest": 0.17,
-   "without": 0.022,
-   "gain": 0.148,
-   "attacks": [
-    "Aqua Tail",
-    "Low Kick",
-    "Crunch"
-   ],
-   "ability": "TORRENT",
-   "tier": "C"
-  },
-  {
-   "name": "Ariados",
-   "crest": "Ariados Crest",
-   "held": true,
-   "where": "Overflow",
-   "dump": 20,
-   "with_crest": 0.17,
-   "without": 0.17,
-   "gain": 0.0,
-   "attacks": [
-    "Megahorn",
-    "Poison Jab",
-    "Sucker Punch"
-   ],
-   "ability": "SNIPER",
-   "tier": "D"
-  },
-  {
-   "name": "Simisage",
-   "crest": "Simisage Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 292,
-   "with_crest": 0.167,
-   "without": 0.035,
-   "gain": 0.133,
-   "attacks": [
-    "Seed Bomb",
-    "Crunch",
-    "Low Kick"
-   ],
-   "ability": "GLUTTONY",
-   "tier": "C"
-  },
-  {
-   "name": "Zangoose",
-   "crest": "Zangoose Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 472,
-   "with_crest": 0.161,
-   "without": 0.161,
-   "gain": 0.0,
-   "attacks": [
-    "Close Combat",
-    "Slash",
-    "Night Slash"
-   ],
-   "ability": "IMMUNITY",
-   "tier": "D"
-  },
-  {
-   "name": "Thievul",
-   "crest": "Thievul Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 266,
-   "with_crest": 0.134,
-   "without": 0.115,
-   "gain": 0.019,
-   "attacks": [
-    "Foul Play",
-    "Mud Barrage",
-    "Snarl"
-   ],
-   "ability": "STAKEOUT",
-   "tier": "D"
-  },
-  {
-   "name": "Castform",
-   "crest": "Castform Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 61,
-   "with_crest": 0.13,
-   "without": 0.047,
-   "gain": 0.083,
-   "attacks": [
-    "Facade",
-    "Fire Blast",
-    "Blizzard"
-   ],
-   "ability": "FORECAST",
-   "tier": "C"
-  },
-  {
-   "name": "Delcatty",
-   "crest": "Delcatty Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 372,
-   "with_crest": 0.116,
-   "without": -0.003,
-   "gain": 0.119,
-   "attacks": [
-    "Double-Edge"
-   ],
-   "ability": "NORMALIZE",
-   "tier": "C"
-  },
-  {
-   "name": "Cherrim",
-   "crest": "Cherrim Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 69,
-   "with_crest": 0.104,
-   "without": 0.023,
-   "gain": 0.081,
-   "attacks": [
-    "Petal Dance"
-   ],
-   "ability": "FLOWERGIFT",
-   "tier": "C"
-  },
-  {
-   "name": "Plusle",
-   "crest": "Plusle Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 313,
-   "with_crest": 0.103,
-   "without": 0.103,
-   "gain": 0.0,
-   "attacks": [
-    "Electro Ball",
-    "Signal Beam"
-   ],
-   "ability": "LIGHTNINGROD",
-   "tier": "D"
-  },
-  {
    "name": "Leafeon",
    "crest": "Leafeon Crest",
    "held": false,
    "where": "Overflow",
    "dump": 120,
-   "with_crest": 0.095,
-   "without": 0.06,
-   "gain": 0.035,
+   "with_crest": -0.044,
+   "without": -0.044,
+   "gain": 0.0,
    "attacks": [
     "Leaf Blade",
+    "X-Scissor",
     "Double-Edge"
    ],
    "ability": "CHLOROPHYLL",
-   "tier": "C"
-  },
-  {
-   "name": "Minun",
-   "crest": "Minun Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 254,
-   "with_crest": 0.095,
-   "without": 0.095,
-   "gain": 0.0,
-   "attacks": [
-    "Electro Ball",
-    "Signal Beam"
-   ],
-   "ability": "MINUS",
-   "tier": "D"
-  },
-  {
-   "name": "Ledian",
-   "crest": "Ledian Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 208,
-   "with_crest": 0.071,
-   "without": 0.053,
-   "gain": 0.018,
-   "attacks": [
-    "Bug Buzz",
-    "Air Slash"
-   ],
-   "ability": "SWARM",
    "tier": "D"
   }
  ]
