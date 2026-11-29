@@ -445,10 +445,16 @@ for _name, _n, _sid, _title, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
                   f'<ul class="ctr-b"><li><b>Ability</b> {E(_ab)}</li><li><b>Item</b> {E(_it)}</li><li><b>Nature</b> {E(_nat)}</li><li><b>EVs</b> {E(_evs)}</li></ul>'
                   + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in _mvs) + '</div>'
                   f'<div class="pans">{E(_why)}</div></li>')
-# v7.1 (29 Nov Vincent): Remote PC moves BEFORE the Party order card (right above the 6)
-HB = ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
-      '<div class="pmuted">Keep the 6 below as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
-      f'<ul class="ctrl">{_rpc_html}</ul></details>') + HB
+# v7.2 (29 Nov Vincent): Remote PC lives directly UNDER the Party order card
+_RPC_BLOCK = ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
+              '<div class="pmuted">Keep the 6 above as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
+              f'<ul class="ctrl">{_rpc_html}</ul></details>')
+# insert immediately after the Party-order details block
+_po_end = HB.find('</details>', HB.find('Party order (locked)'))
+if _po_end >= 0:
+    HB = HB[:_po_end + len('</details>')] + _RPC_BLOCK + HB[_po_end + len('</details>'):]
+else:
+    HB += _RPC_BLOCK
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
 _BENCH_PROFILES = {
