@@ -213,6 +213,19 @@ css = '''<style id="plan-css">
 .rate-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 }
 .rchip { background: var(--panel); padding: 6px 10px; border-radius: 10px; font-size: 13px }
 .rchip b { color: var(--accent) }
+/* v7.5: polished party card */
+.pcm { list-style: none; background: var(--panel); border: 1px solid var(--line); border-radius: 14px; padding: 14px; display: grid; gap: 10px; box-shadow: 0 1px 2px rgba(0,0,0,.06) }
+.pcm-h { display: grid; grid-template-columns: auto auto 1fr; align-items: center; gap: 10px }
+.pcm-slot { font: 800 18px var(--display); background: var(--accent); color: #fff; width: 30px; height: 30px; border-radius: 50%; display: grid; place-items: center; line-height: 1 }
+.pcm-id { display: grid; gap: 4px; min-width: 0 }
+.pcm-nm { font: 800 17px/1.1 var(--display); letter-spacing: -.01em }
+.pcm-ty { display: flex; gap: 4px; flex-wrap: wrap }
+.pcm-dl { display: grid; grid-template-columns: auto 1fr; column-gap: 10px; row-gap: 4px; margin: 0; font-size: 13.5px; align-items: baseline }
+.pcm-dl dt { color: var(--muted); font-weight: 600; font-size: 12px; text-transform: uppercase; letter-spacing: .04em }
+.pcm-dl dd { margin: 0; font-weight: 600 }
+.pcm-mv { list-style: none; margin: 2px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px }
+.pcm-mv li { padding: 7px 10px; border-radius: 10px; background: var(--panel-2); font-size: 13px; font-weight: 600; text-align: center }
+@media (min-width: 720px) { .ctrl.pcg { grid-template-columns: 1fr 1fr } }
 </style>'''
 # ---- 24 Nov (Vincent): their party in order, and for each one YOUR dedicated hard counter in the same slot (leads counter their leads)
 _FB = P.get('fbuild') or {}; _MEM = {m['name']: m for m in P['six']}
@@ -339,13 +352,15 @@ for k, n in enumerate(_lock):
     ab = fb.get('ability') or m.get('ability') or ib.get('ability') or ''
     moves_ = fb.get('moves') or m.get('moves') or (ib.get('moves') or [])
     ss = _six_st.get(n) or {}
-    # v7 (29 Nov Vincent): Team cards show Slot # · icon · name · types · ability · item · nature · EVs · 4 moves only — no raw stat lines
-    _TEAM_H += (f'<li class="mu-six"><div class="mu-h"><span class="slot-n">{k+1}</span>{SP.tag(m.get("sid") or "", m.get("form") or "0", size="m")}<b>{E(disp(n))}</b></div>'
-                '<div class="ctr-types">' + ''.join(pill(t) for t in (m.get('types') or [])) + '</div>'
-                f'<ul class="ctr-b"><li><b>Ability</b> {E(_abn(ab))}</li><li><b>Item</b> {E(fb.get("item") or ib.get("item") or "")}</li>'
-                f'<li><b>Nature</b> {E(fb.get("nature") or ib.get("nature") or "")}</li><li><b>EVs</b> {E(fb.get("evs") or ib.get("evs") or "")}</li></ul>'
-                + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in moves_) + '</div></li>')
-HB += f'<article class="plc"><h3>Your team</h3><ul class="ctrl">{_TEAM_H}</ul></article>'
+    # v7.5 (29 Nov Vincent): clean uniform party card — big slot number, bold name, type pills row, 2-column spec grid, move chips
+    _TEAM_H += (f'<li class="pcm"><header class="pcm-h"><span class="pcm-slot">{k+1}</span>{SP.tag(m.get("sid") or "", m.get("form") or "0", size="m")}'
+                f'<div class="pcm-id"><b class="pcm-nm">{E(disp(n))}</b><div class="pcm-ty">' + ''.join(pill(t) for t in (m.get("types") or [])) + '</div></div></header>'
+                f'<dl class="pcm-dl"><dt>Ability</dt><dd>{E(_abn(ab))}</dd>'
+                f'<dt>Item</dt><dd>{E(fb.get("item") or ib.get("item") or "")}</dd>'
+                f'<dt>Nature</dt><dd>{E(fb.get("nature") or ib.get("nature") or "")}</dd>'
+                f'<dt>EVs</dt><dd>{E(fb.get("evs") or ib.get("evs") or "")}</dd></dl>'
+                '<ul class="pcm-mv">' + ''.join(f'<li>{E(x)}</li>' for x in moves_) + '</ul></li>')
+HB += f'<article class="plc"><h3>Your team</h3><ul class="ctrl pcg">{_TEAM_H}</ul></article>'
 # 28 Nov v2.1: multi-form bosses (Clown) render ONE card per form/bar instead of a lumped single-foe
 try:
     _ST2 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'workspace', 'team', 'state.json')))
@@ -490,7 +505,7 @@ for n in _bench:
 _lh_note = _ST2.get('link_heart_note') or ''
 # v7.4 (29 Nov Vincent): Link Heart audit + the 'build these at your own pace' blurb are both collapsible
 _note_h = f'<details class="plc"><summary><h3 style="display:inline">Link Heart &amp; Purified Shadow audit</h3></summary><div class="pans">{E(_lh_note)}</div></details>' if _lh_note else ''
-_blurb_h = '<details class="plc"><summary><span class="pmuted">Build these at your own pace between chapters — never on the pre-boss To do.</span></summary><div class="pans">Each card below is a full ideal build (evolution line, ability + capsule, nature, EVs, item, moves). Build them when you have time between chapters; none of them are required before any boss fight.</div></details>'
+_blurb_h = '<details class="plc"><summary><h3 style="display:inline">When to build these</h3></summary><div class="pans">Build these at your own pace between chapters — never on the pre-boss To do. Each card below is a full ideal build (evolution line, ability + capsule, nature, EVs, item, moves).</div></details>'
 bench_sec = (f'<section aria-labelledby="sbench">\n  <h2 id="sbench">2) Non-Active / Box Prep (optional between chapters)</h2>'
              f'{_blurb_h}'
              f'<div class="pgrid">{_bh2}{_note_h}</div>\n</section>\n') if (_bh2 or _note_h) else ''

@@ -295,21 +295,21 @@
  ],
  "main": [
   "POISON",
-  "DRAGON",
   "DARK",
-  "FIRE"
+  "FIRE",
+  "DRAGON"
  ],
  "atk": {
   "POISON": [
-   "Giratina"
-  ],
-  "DRAGON": [
    "Giratina"
   ],
   "DARK": [
    "Giratina"
   ],
   "FIRE": [
+   "Giratina"
+  ],
+  "DRAGON": [
    "Giratina"
   ]
  },
@@ -479,9 +479,9 @@
    "safe": 0,
    "mult": {
     "POISON": 2.0,
-    "DRAGON": 0.0,
     "DARK": 0.5,
-    "FIRE": 2.0
+    "FIRE": 2.0,
+    "DRAGON": 0.0
    },
    "rm": [
     0.5,
@@ -549,9 +549,9 @@
    "safe": 0,
    "mult": {
     "POISON": 2.0,
-    "DRAGON": 1.0,
     "DARK": 0.5,
-    "FIRE": 2.0
+    "FIRE": 2.0,
+    "DRAGON": 1.0
    },
    "rm": [
     0.5,
@@ -618,9 +618,9 @@
    "safe": 0,
    "mult": {
     "POISON": 1.0,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "FIRE": 1.0
+    "FIRE": 1.0,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -688,9 +688,9 @@
    "safe": 0,
    "mult": {
     "POISON": 0.5,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "FIRE": 0.5
+    "FIRE": 0.5,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -758,9 +758,9 @@
    "safe": 0,
    "mult": {
     "POISON": 1.0,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "FIRE": 0.5
+    "FIRE": 0.5,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -828,9 +828,9 @@
    "safe": 0,
    "mult": {
     "POISON": 0.5,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "FIRE": 0.25
+    "FIRE": 0.25,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,

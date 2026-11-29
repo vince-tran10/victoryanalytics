@@ -137,10 +137,10 @@ if st.get('mode') == 'planner' and _PLJ:
     _notes = [f'Watch {f}: can one-shot 2+ of your six' for f in _thr[:3]]
     if _PLJ.get('break_field'): _notes.insert(0, f'Turn 1: {disp(_PLJ["break_field"]["user"])} uses {_PLJ["break_field"]["move"]} to break the field')
     _tips = _PLJ.get('tips') or []
-    flexbox = ('<div class="flexbox"><div class="fxt">Flexes for the next fight</div>' + ''.join(f'<div class="fxi">{E(x)}</div>' for x in _info)
+    flexbox = ('<details class="flexbox"><summary><span class="fxt">Flexes for the next fight</span></summary>' + ''.join(f'<div class="fxi">{E(x)}</div>' for x in _info)
                + f'<ul class="fxl">{"".join(_li)}</ul>' + ''.join(f'<div class="fxn">{E(x)}</div>' for x in _notes)
                + (f'<details class="fxd"><summary>Guide tips ({len(_tips)})</summary>' + ''.join(f'<div class="fxi">{E(t["tip"])}</div>' for t in _tips) + '</details>'
-                  if _tips else '<div class="fxi">No guide tips yet: paste them in chat</div>') + '</div>')
+                  if _tips else '<div class="fxi">No guide tips yet: paste them in chat</div>') + '</details>')
 hero = f'<div class="hero"><div class="hero-head"><h3>Your party</h3></div>{zoro_box}<ol class="party">{slots}</ol>{flexbox}{nxt}</div>'
 page = re.sub(r'(<section aria-labelledby="s1">\s*<h2 id="s1">.*?</h2>)', lambda m: m.group(1) + hero, page, count=1, flags=re.S)
 
