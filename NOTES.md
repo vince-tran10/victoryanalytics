@@ -881,3 +881,14 @@ python3 -I ../scripts/team/box_audit.py ../output/chapter8_report.html <new expo
 - state.overflow_force applied AS-IS (Silvally, Slowking, Tangrowth, Mismagius-A, Braviary, Arcanine, Crawdaunt, Zoroark, Torterra, Dachsbun, Cyclizar, Unfezant, Typhlosion, Emboar, Rampardos, Drapion-A, Leavanny-A, Clawitzer, Dragalge, Vaporeon, Tsareena, Camerupt) — _protected() returns False for these.
 - state.boss_bars['clown'] = 4 bars (Giratina Ghost/Dragon, Pidgey, Blacephalon +1 all after break, Porygon-Z Wonder Guard + Toxic Orb). planner_tab.py renders a "Boss bars" card per form before the single lumped matchup.
 - To do shows 0 cards for the locked six (they already match the locked build); 17 red Overflow moves.
+
+## 2026-11-29 — v2.1 five targeted fixes
+- state.locked_builds: hardcoded authoritative Toxtricity-A/Furret/Meowscarada/Arcanine-H/Talonflame/Ninetales-A builds (Timid/Jolly/Jolly/Adamant/Adamant/Timid). planner_tab merges them into _FB so the Team card nature/EVs/moves/item always match v2.1.
+- state.plan_builds[clown/flora/florin]['Talonflame']: Flying Gem per-fight item override.
+- state.plan_leads['clown'] = Ninetales-Alola (Aurora Veil setter, Dark Crystal Cavern enables Veil without Hail).
+- state.blocklist: Starly/Impidimp/Girafarig/Inkay/Flamigo/Magnemite/Noivern — never promoted, forced to Overflow.
+- state.overflow_force: v2.1 18-name list (Camerupt/Clawitzer/Crawdaunt/Mismagius-A/Palossand/Rampardos/Slowking/Torterra/Tsareena/Vaporeon/Golurk/Deerling/Scolipede/Geodude/Fomantis/Dachsbun/Cyclizar/Miltank).
+- state.active_keep: v2.1 approved roster only (Phione/Lapras-A/Clodsire/Whiscash/Alomomola/Mandibuzz + hijackers + Rhydon/Paras-A).
+- state.bench_prep + new Bench tab: full ideal profile (evo line, ability, nature, EVs, item, 4 moves) for Phione/Clodsire/Alomomola/Mandibuzz/Rhydon/Paras-A.
+- tier_all.py: kit bonuses (+15 Light Clay Veil/Snow Warning/Gale Wings/high-impact crests/No Guard Sing/Take Heart, +10 Knock Off/Unaware/Wide Guard) on top of the 40/35/25 blend.
+- Win-condition 4-step script on Team tab for clown/flora/florin.

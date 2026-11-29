@@ -5,7 +5,7 @@
    "tier": "S",
    "sid": "GOLISOPOD",
    "form": "1",
-   "blend": 0.85,
+   "blend": 0.89,
    "meta": 0.93,
    "game": 0.98,
    "types": [
@@ -1065,11 +1065,6 @@
  "runners": [
   {
    "out": "Braviary",
-   "in": "Florges",
-   "delta": -0.5
-  },
-  {
-   "out": "Braviary",
    "in": "Gallade",
    "delta": -0.5
   },
@@ -1080,11 +1075,16 @@
   },
   {
    "out": "Braviary",
+   "in": "Florges",
+   "delta": -0.5
+  },
+  {
+   "out": "Braviary",
    "in": "Clefable",
    "delta": -0.75
   }
  ],
- "pool": 41,
+ "pool": 44,
  "singles": {
   "Fast cleaner": null,
   "Bulky pivot": null,

@@ -33,6 +33,26 @@
      ]
     },
     {
+     "name": "Zoroark",
+     "tier": "S",
+     "stats": [
+      "Outspeeds 91%",
+      "Takes 2 hits to KO",
+      "Resists 3 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [],
+     "sid": "ZOROARK",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Sucker Punch",
+      "Taunt"
+     ]
+    },
+    {
      "name": "Veluza (Aevian Form)",
      "tier": "A",
      "stats": [
@@ -70,6 +90,27 @@
      "pick": false,
      "rec": false,
      "teach": []
+    },
+    {
+     "name": "Talonflame",
+     "tier": "A",
+     "stats": [
+      "Outspeeds 96%",
+      "Takes 2 hits to KO",
+      "Resists 7 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Speed control: Tailwind"
+     ],
+     "sid": "TALONFLAME",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Quick Attack"
+     ]
     }
    ]
   },
@@ -121,6 +162,26 @@
      ]
     },
     {
+     "name": "Frosmoth",
+     "tier": "A",
+     "stats": [
+      "Resists 3 types",
+      "Weak to 4 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Status: Stun Spore",
+      "Setup: Quiver Dance"
+     ],
+     "sid": "FROSMOTH",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Tailwind"
+     ]
+    },
+    {
      "name": "Arcanine (Hisuian Form)",
      "tier": "A",
      "stats": [
@@ -157,6 +218,25 @@
      "teach": []
     },
     {
+     "name": "Hariyama",
+     "tier": "A",
+     "stats": [
+      "Resists 3 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Disrupt: Knock Off"
+     ],
+     "sid": "HARIYAMA",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Fake Out"
+     ]
+    },
+    {
      "name": "Clefable",
      "tier": "A",
      "stats": [
@@ -188,6 +268,24 @@
       "Priority: Quick Attack"
      ],
      "sid": "STARAPTOR",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Talonflame",
+     "tier": "A",
+     "stats": [
+      "3 of 4 weak to Water",
+      "Resists 7 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Tailwind"
+     ],
+     "sid": "TALONFLAME",
      "form": "0",
      "pick": false,
      "rec": false,
@@ -242,23 +340,6 @@
      ]
     },
     {
-     "name": "Musharna (Aevian Form)",
-     "tier": "S",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [],
-     "sid": "MUSHARNA",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Moonlight"
-     ]
-    },
-    {
      "name": "Glalie (Aevian Form)",
      "tier": "S",
      "stats": [
@@ -279,6 +360,23 @@
      ]
     },
     {
+     "name": "Musharna (Aevian Form)",
+     "tier": "S",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [],
+     "sid": "MUSHARNA",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Moonlight"
+     ]
+    },
+    {
      "name": "Sylveon",
      "tier": "A",
      "stats": [
@@ -295,6 +393,47 @@
      "rec": false,
      "teach": [
       "Roar"
+     ]
+    },
+    {
+     "name": "Lapras (Aevian Form)",
+     "tier": "A",
+     "stats": [
+      "3 of 4 weak to Water",
+      "Resists 5 types",
+      "Weak to 7 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Status: Thunder Wave",
+      "Setup: Dragon Dance"
+     ],
+     "sid": "LAPRAS",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Roar",
+      "Teleport"
+     ]
+    },
+    {
+     "name": "Palossand (Icy Aevian Form)",
+     "tier": "A",
+     "stats": [
+      "3 of 4 weak to Fire",
+      "Resists 5 types",
+      "Weak to 5 types",
+      "Single target only"
+     ],
+     "tools": [],
+     "sid": "PALOSSAND",
+     "form": "3",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Haze",
+      "Moonlight"
      ]
     },
     {
@@ -324,7 +463,7 @@
    "slot": 4,
    "title": "Core 4 · Closer",
    "pick": "Golisopod (Aevian Form)",
-   "rec": "Farigiraf",
+   "rec": "Zoroark",
    "why": [],
    "cands": [
     {
@@ -354,6 +493,23 @@
      ],
      "tools": [],
      "sid": "FARIGIRAF",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Nasty Plot"
+     ]
+    },
+    {
+     "name": "Zoroark",
+     "tier": "S",
+     "stats": [
+      "Resists 3 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [],
+     "sid": "ZOROARK",
      "form": "0",
      "pick": false,
      "rec": true,
@@ -416,6 +572,62 @@
      "teach": []
     },
     {
+     "name": "Hariyama",
+     "tier": "A",
+     "stats": [
+      "3 of 4 weak to Psychic",
+      "Resists 3 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Disrupt: Knock Off"
+     ],
+     "sid": "HARIYAMA",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Belly Drum"
+     ]
+    },
+    {
+     "name": "Ninetales (Alolan Form)",
+     "tier": "A",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 4 types"
+     ],
+     "tools": [
+      "Spread: Blizzard",
+      "Screens: Aurora Veil"
+     ],
+     "sid": "NINETALES",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Nasty Plot"
+     ]
+    },
+    {
+     "name": "Gallade",
+     "tier": "A",
+     "stats": [
+      "Resists 2 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [],
+     "sid": "GALLADE",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Swords Dance"
+     ]
+    },
+    {
      "name": "Veluza (Aevian Form)",
      "tier": "A",
      "stats": [
@@ -451,25 +663,6 @@
      "teach": []
     },
     {
-     "name": "Ninetales (Alolan Form)",
-     "tier": "A",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 4 types"
-     ],
-     "tools": [
-      "Spread: Blizzard",
-      "Screens: Aurora Veil"
-     ],
-     "sid": "NINETALES",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Nasty Plot"
-     ]
-    },
-    {
      "name": "Revavroom",
      "tier": "A",
      "stats": [
@@ -482,6 +675,43 @@
       "Shift Gear (+1/+2)"
      ],
      "sid": "REVAVROOM",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Lapras (Aevian Form)",
+     "tier": "A",
+     "stats": [
+      "3 of 4 weak to Ground",
+      "Resists 5 types",
+      "Weak to 7 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Dragon Dance (+1/+1)",
+      "Status: Thunder Wave"
+     ],
+     "sid": "LAPRAS",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Frosmoth",
+     "tier": "A",
+     "stats": [
+      "Resists 3 types",
+      "Weak to 4 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Quiver Dance (+1/+1)",
+      "Status: Stun Spore"
+     ],
+     "sid": "FROSMOTH",
      "form": "0",
      "pick": false,
      "rec": false,
@@ -692,8 +922,8 @@
    "outspeeds 89%"
   ],
   "Cyclizar": [
-   "Lead",
-   "outspeeds 95%"
+   "Attacker",
+   ""
   ],
   "Dragalge": [
    "Attacker",
@@ -779,13 +1009,13 @@
    "Doubles lead",
    "Intimidate"
   ],
-  "Kilowattrel": [
-   "Lead",
-   "outspeeds 96%"
-  ],
   "Torterra": [
    "Closer",
    "Shell Smash"
+  ],
+  "Kilowattrel": [
+   "Lead",
+   "outspeeds 96%"
   ],
   "Mismagius-Aevian": [
    "Lead",
@@ -803,6 +1033,10 @@
    "Attacker",
    ""
   ],
+  "Unfezant-Aevian": [
+   "Lead",
+   "outspeeds 88%"
+  ],
   "Orbeetle": [
    "Lead",
    "outspeeds 85%"
@@ -810,10 +1044,6 @@
   "Gastrodon-Aevian (West)": [
    "Attacker",
    ""
-  ],
-  "Unfezant-Aevian": [
-   "Lead",
-   "outspeeds 88%"
   ],
   "Decidueye": [
    "Attacker",
@@ -831,13 +1061,13 @@
    "Lead",
    "outspeeds 91%"
   ],
-  "Scovillain": [
-   "Attacker",
-   ""
-  ],
   "Tropius": [
    "Support",
    "Wide Guard"
+  ],
+  "Scovillain": [
+   "Attacker",
+   ""
   ],
   "Wyrdeer": [
    "Doubles lead",
@@ -943,13 +1173,13 @@
    "Doubles lead",
    "Tailwind"
   ],
-  "Cetitan": [
-   "Closer",
-   "Belly Drum"
-  ],
   "Crawdaunt": [
    "Closer",
    "Swords Dance"
+  ],
+  "Cetitan": [
+   "Closer",
+   "Belly Drum"
   ],
   "Glaceon": [
    "Attacker",
@@ -1079,13 +1309,13 @@
    "Doubles lead",
    "Intimidate"
   ],
-  "Pawmot": [
-   "Lead",
-   "outspeeds 91%"
-  ],
   "Farfetch'd": [
    "Attacker",
    ""
+  ],
+  "Pawmot": [
+   "Lead",
+   "outspeeds 91%"
   ],
   "Clodsire": [
    "Mid game",
@@ -1128,8 +1358,8 @@
    "Rage Powder"
   ],
   "Miltank": [
-   "Lead",
-   "outspeeds 89%"
+   "Mid game",
+   "Milk Drink"
   ],
   "Lunatone (Lunatone Dominant Fusion)": [
    "Attacker",
@@ -1295,11 +1525,11 @@
    "Support",
    "Trick Room"
   ],
-  "Vespiquen": [
+  "Thievul": [
    "Attacker",
    ""
   ],
-  "Thievul": [
+  "Vespiquen": [
    "Attacker",
    ""
   ],
@@ -1307,13 +1537,13 @@
    "Lead",
    "outspeeds 97%"
   ],
-  "Blissey": [
-   "Mid game",
-   "Soft-Boiled"
-  ],
   "Grafaiai": [
    "Attacker",
    ""
+  ],
+  "Blissey": [
+   "Mid game",
+   "Soft-Boiled"
   ],
   "Bruxish": [
    "Lead",
@@ -1339,10 +1569,6 @@
    "Attacker",
    ""
   ],
-  "Tyrantrum": [
-   "Attacker",
-   ""
-  ],
   "Tentacruel": [
    "Attacker",
    ""
@@ -1350,6 +1576,10 @@
   "Ledian": [
    "Doubles lead",
    "Tailwind"
+  ],
+  "Tyrantrum": [
+   "Attacker",
+   ""
   ],
   "Druddigon": [
    "Support",
@@ -1363,19 +1593,19 @@
    "Lead",
    "outspeeds 94%"
   ],
-  "Simisage": [
-   "Attacker",
-   ""
-  ],
   "Cinccino": [
    "Lead",
    "outspeeds 94%"
   ],
-  "Skuntank": [
+  "Simisage": [
    "Attacker",
    ""
   ],
   "Armaldo": [
+   "Attacker",
+   ""
+  ],
+  "Skuntank": [
    "Attacker",
    ""
   ],
@@ -1511,25 +1741,25 @@
    "Attacker",
    ""
   ],
-  "Barbaracle": [
-   "Closer",
-   "Shell Smash"
-  ],
   "Avalugg": [
    "Attacker",
    ""
+  ],
+  "Barbaracle": [
+   "Closer",
+   "Shell Smash"
   ],
   "Absol": [
    "Closer",
    "Swords Dance"
   ],
-  "Sandaconda": [
-   "Closer",
-   "Coil"
-  ],
   "Jynx": [
    "Attacker",
    ""
+  ],
+  "Sandaconda": [
+   "Closer",
+   "Coil"
   ],
   "Kadabra": [
    "Closer",
@@ -1643,6 +1873,10 @@
    "Attacker",
    ""
   ],
+  "Salazzle": [
+   "Attacker",
+   ""
+  ],
   "Oricorio (Pa'u Style)": [
    "Attacker",
    ""
@@ -1650,10 +1884,6 @@
   "Minun": [
    "Closer",
    "Nasty Plot"
-  ],
-  "Salazzle": [
-   "Attacker",
-   ""
   ],
   "Seviper": [
    "Attacker",
@@ -1663,15 +1893,15 @@
    "Lead",
    "outspeeds 88%"
   ],
-  "Audino": [
-   "Attacker",
-   ""
-  ],
   "Omastar": [
    "Closer",
    "Shell Smash"
   ],
   "Golisopod": [
+   "Attacker",
+   ""
+  ],
+  "Audino": [
    "Attacker",
    ""
   ],
@@ -1711,11 +1941,11 @@
    "Attacker",
    ""
   ],
-  "Exploud": [
+  "Aerodactyl": [
    "Attacker",
    ""
   ],
-  "Aerodactyl": [
+  "Exploud": [
    "Attacker",
    ""
   ],
@@ -1751,13 +1981,13 @@
    "Attacker",
    ""
   ],
-  "Wigglytuff": [
-   "Attacker",
-   ""
-  ],
   "Arctovish": [
    "Support",
    "Aurora Veil"
+  ],
+  "Wigglytuff": [
+   "Attacker",
+   ""
   ],
   "Salandit": [
    "Attacker",
@@ -1819,6 +2049,10 @@
    "Doubles lead",
    "Tailwind"
   ],
+  "Carracosta": [
+   "Closer",
+   "Curse"
+  ],
   "Porygon": [
    "Attacker",
    ""
@@ -1826,10 +2060,6 @@
   "Carbink": [
    "Support",
    "Light Screen"
-  ],
-  "Carracosta": [
-   "Closer",
-   "Curse"
   ],
   "Coalossal": [
    "Attacker",
@@ -1879,13 +2109,13 @@
    "Attacker",
    ""
   ],
-  "Bibarel": [
-   "Closer",
-   "Swords Dance"
-  ],
   "Banette": [
    "Attacker",
    ""
+  ],
+  "Bibarel": [
+   "Closer",
+   "Swords Dance"
   ],
   "Lopunny": [
    "Doubles lead",
@@ -1939,11 +2169,11 @@
    "Attacker",
    ""
   ],
-  "Beedrill": [
+  "Klawf": [
    "Attacker",
    ""
   ],
-  "Klawf": [
+  "Beedrill": [
    "Attacker",
    ""
   ],
@@ -1995,11 +2225,11 @@
    "Attacker",
    ""
   ],
-  "Dugtrio": [
+  "Boldore": [
    "Attacker",
    ""
   ],
-  "Boldore": [
+  "Dugtrio": [
    "Attacker",
    ""
   ],
@@ -2043,11 +2273,11 @@
    "Attacker",
    ""
   ],
-  "Ditto": [
+  "Graveler-Alola": [
    "Attacker",
    ""
   ],
-  "Graveler-Alola": [
+  "Ditto": [
    "Attacker",
    ""
   ],
@@ -3169,6 +3399,20 @@
     ]
    ]
   },
+  "Torterra": {
+   "s": [
+    [
+     "A",
+     "Shell Smash sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Shell Smash sweeper"
+    ]
+   ]
+  },
   "Kilowattrel": {
    "s": [
     [
@@ -3188,20 +3432,6 @@
     [
      "D",
      "Volt Switch / Roost"
-    ]
-   ]
-  },
-  "Torterra": {
-   "s": [
-    [
-     "A",
-     "Shell Smash sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Shell Smash sweeper"
     ]
    ]
   },
@@ -3261,6 +3491,10 @@
    "s": [],
    "d": []
   },
+  "Unfezant-Aevian": {
+   "s": [],
+   "d": []
+  },
   "Orbeetle": {
    "s": [
     [
@@ -3276,10 +3510,6 @@
    ]
   },
   "Gastrodon-Aevian (West)": {
-   "s": [],
-   "d": []
-  },
-  "Unfezant-Aevian": {
    "s": [],
    "d": []
   },
@@ -3337,20 +3567,6 @@
     ]
    ]
   },
-  "Scovillain": {
-   "s": [
-    [
-     "A",
-     "Growth sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Growth sweeper"
-    ]
-   ]
-  },
   "Tropius": {
    "s": [
     [
@@ -3366,6 +3582,20 @@
     [
      "E",
      "Wide Guard"
+    ]
+   ]
+  },
+  "Scovillain": {
+   "s": [
+    [
+     "A",
+     "Growth sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Growth sweeper"
     ]
    ]
   },
@@ -3793,20 +4023,6 @@
     ]
    ]
   },
-  "Cetitan": {
-   "s": [
-    [
-     "A",
-     "Belly Drum sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Belly Drum sweeper"
-    ]
-   ]
-  },
   "Crawdaunt": {
    "s": [
     [
@@ -3834,6 +4050,20 @@
     [
      "E",
      "Knock Off"
+    ]
+   ]
+  },
+  "Cetitan": {
+   "s": [
+    [
+     "A",
+     "Belly Drum sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Belly Drum sweeper"
     ]
    ]
   },
@@ -4439,6 +4669,10 @@
     ]
    ]
   },
+  "Farfetch'd": {
+   "s": [],
+   "d": []
+  },
   "Pawmot": {
    "s": [
     [
@@ -4460,10 +4694,6 @@
      "Iron Fist"
     ]
    ]
-  },
-  "Farfetch'd": {
-   "s": [],
-   "d": []
   },
   "Clodsire": {
    "s": [
@@ -5211,10 +5441,6 @@
     ]
    ]
   },
-  "Vespiquen": {
-   "s": [],
-   "d": []
-  },
   "Thievul": {
    "s": [
     [
@@ -5236,6 +5462,10 @@
      "Parting Shot / Snarl"
     ]
    ]
+  },
+  "Vespiquen": {
+   "s": [],
+   "d": []
   },
   "Jolteon": {
    "s": [
@@ -5259,20 +5489,6 @@
     ]
    ]
   },
-  "Blissey": {
-   "s": [
-    [
-     "D",
-     "Soft-Boiled"
-    ]
-   ],
-   "d": [
-    [
-     "D",
-     "Soft-Boiled"
-    ]
-   ]
-  },
   "Grafaiai": {
    "s": [
     [
@@ -5292,6 +5508,20 @@
     [
      "E",
      "Prankster / Knock Off"
+    ]
+   ]
+  },
+  "Blissey": {
+   "s": [
+    [
+     "D",
+     "Soft-Boiled"
+    ]
+   ],
+   "d": [
+    [
+     "D",
+     "Soft-Boiled"
     ]
    ]
   },
@@ -5393,24 +5623,6 @@
     ]
    ]
   },
-  "Tyrantrum": {
-   "s": [
-    [
-     "C",
-     "Attack 121"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Spread attacker (Earthquake)"
-    ],
-    [
-     "C",
-     "Attack 121"
-    ]
-   ]
-  },
   "Tentacruel": {
    "s": [
     [
@@ -5444,6 +5656,24 @@
     [
      "C",
      "Iron Fist"
+    ]
+   ]
+  },
+  "Tyrantrum": {
+   "s": [
+    [
+     "C",
+     "Attack 121"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Spread attacker (Earthquake)"
+    ],
+    [
+     "C",
+     "Attack 121"
     ]
    ]
   },
@@ -5509,10 +5739,6 @@
     ]
    ]
   },
-  "Simisage": {
-   "s": [],
-   "d": []
-  },
   "Cinccino": {
    "s": [
     [
@@ -5535,19 +5761,9 @@
     ]
    ]
   },
-  "Skuntank": {
-   "s": [
-    [
-     "A",
-     "Priority cleaner (Sucker Punch)"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Priority cleaner (Sucker Punch)"
-    ]
-   ]
+  "Simisage": {
+   "s": [],
+   "d": []
   },
   "Armaldo": {
    "s": [
@@ -5576,6 +5792,20 @@
     [
      "E",
      "Rapid Spin"
+    ]
+   ]
+  },
+  "Skuntank": {
+   "s": [
+    [
+     "A",
+     "Priority cleaner (Sucker Punch)"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Priority cleaner (Sucker Punch)"
     ]
    ]
   },
@@ -6033,6 +6263,24 @@
    "s": [],
    "d": []
   },
+  "Avalugg": {
+   "s": [
+    [
+     "E",
+     "Sturdy / Rapid Spin"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Spread attacker (Blizzard)"
+    ],
+    [
+     "E",
+     "Sturdy / Rapid Spin"
+    ]
+   ]
+  },
   "Barbaracle": {
    "s": [
     [
@@ -6052,24 +6300,6 @@
     [
      "C",
      "Tough Claws"
-    ]
-   ]
-  },
-  "Avalugg": {
-   "s": [
-    [
-     "E",
-     "Sturdy / Rapid Spin"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Spread attacker (Blizzard)"
-    ],
-    [
-     "E",
-     "Sturdy / Rapid Spin"
     ]
    ]
   },
@@ -6095,20 +6325,6 @@
     ]
    ]
   },
-  "Sandaconda": {
-   "s": [
-    [
-     "A",
-     "Coil sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Coil sweeper"
-    ]
-   ]
-  },
   "Jynx": {
    "s": [
     [
@@ -6120,6 +6336,20 @@
     [
      "B",
      "Lovely Kiss"
+    ]
+   ]
+  },
+  "Sandaconda": {
+   "s": [
+    [
+     "A",
+     "Coil sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Coil sweeper"
     ]
    ]
   },
@@ -6494,6 +6724,20 @@
    "s": [],
    "d": []
   },
+  "Salazzle": {
+   "s": [
+    [
+     "A",
+     "Fast cleaner (Speed 117)"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Fast cleaner (Speed 117)"
+    ]
+   ]
+  },
   "Oricorio (Pa'u Style)": {
    "s": [],
    "d": []
@@ -6512,20 +6756,6 @@
     ]
    ]
   },
-  "Salazzle": {
-   "s": [
-    [
-     "A",
-     "Fast cleaner (Speed 117)"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Fast cleaner (Speed 117)"
-    ]
-   ]
-  },
   "Seviper": {
    "s": [],
    "d": []
@@ -6538,10 +6768,6 @@
      "Sun abuser"
     ]
    ]
-  },
-  "Audino": {
-   "s": [],
-   "d": []
   },
   "Omastar": {
    "s": [
@@ -6578,6 +6804,10 @@
      "Attack 125"
     ]
    ]
+  },
+  "Audino": {
+   "s": [],
+   "d": []
   },
   "Gumshoos": {
    "s": [
@@ -6719,10 +6949,6 @@
     ]
    ]
   },
-  "Exploud": {
-   "s": [],
-   "d": []
-  },
   "Aerodactyl": {
    "s": [
     [
@@ -6736,6 +6962,10 @@
      "Fast cleaner (Speed 130)"
     ]
    ]
+  },
+  "Exploud": {
+   "s": [],
+   "d": []
   },
   "Obstagoon": {
    "s": [
@@ -6887,20 +7117,6 @@
     ]
    ]
   },
-  "Wigglytuff": {
-   "s": [
-    [
-     "B",
-     "Sing"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Sing"
-    ]
-   ]
-  },
   "Arctovish": {
    "s": [
     [
@@ -6912,6 +7128,20 @@
     [
      "B",
      "Aurora Veil"
+    ]
+   ]
+  },
+  "Wigglytuff": {
+   "s": [
+    [
+     "B",
+     "Sing"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Sing"
     ]
    ]
   },
@@ -7095,6 +7325,20 @@
     ]
    ]
   },
+  "Carracosta": {
+   "s": [
+    [
+     "A",
+     "Curse sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Curse sweeper"
+    ]
+   ]
+  },
   "Porygon": {
    "s": [],
    "d": []
@@ -7110,20 +7354,6 @@
     [
      "B",
      "Light Screen"
-    ]
-   ]
-  },
-  "Carracosta": {
-   "s": [
-    [
-     "A",
-     "Curse sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Curse sweeper"
     ]
    ]
   },
@@ -7272,20 +7502,6 @@
     ]
    ]
   },
-  "Bibarel": {
-   "s": [
-    [
-     "A",
-     "Swords Dance sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Swords Dance sweeper"
-    ]
-   ]
-  },
   "Banette": {
    "s": [
     [
@@ -7305,6 +7521,20 @@
     [
      "E",
      "Knock Off"
+    ]
+   ]
+  },
+  "Bibarel": {
+   "s": [
+    [
+     "A",
+     "Swords Dance sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Swords Dance sweeper"
     ]
    ]
   },
@@ -7463,11 +7693,11 @@
     ]
    ]
   },
-  "Beedrill": {
+  "Klawf": {
    "s": [],
    "d": []
   },
-  "Klawf": {
+  "Beedrill": {
    "s": [],
    "d": []
   },
@@ -7591,20 +7821,6 @@
    "s": [],
    "d": []
   },
-  "Dugtrio": {
-   "s": [
-    [
-     "A",
-     "Fast cleaner (Speed 120)"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Fast cleaner (Speed 120)"
-    ]
-   ]
-  },
   "Boldore": {
    "s": [
     [
@@ -7616,6 +7832,20 @@
     [
      "E",
      "Sturdy"
+    ]
+   ]
+  },
+  "Dugtrio": {
+   "s": [
+    [
+     "A",
+     "Fast cleaner (Speed 120)"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Fast cleaner (Speed 120)"
     ]
    ]
   },
@@ -7732,10 +7962,6 @@
    "s": [],
    "d": []
   },
-  "Ditto": {
-   "s": [],
-   "d": []
-  },
   "Graveler-Alola": {
    "s": [
     [
@@ -7749,6 +7975,10 @@
      "Galvanize"
     ]
    ]
+  },
+  "Ditto": {
+   "s": [],
+   "d": []
   },
   "Machoke": {
    "s": [
@@ -7897,6 +8127,18 @@
     ]
    },
    {
+    "name": "Zoroark",
+    "tier": "S",
+    "score": 3.75,
+    "why": [
+     "Slowking-Galar switches in on Fighting, Fairy hits aimed at Zoroark and heals on the way out",
+     "Speed split: Zoroark moves first, Slowking-Galar is the bulky one",
+     "Resists your weaknesses: Ghost, Dark",
+     "You resist its weaknesses: Fighting, Fairy",
+     "Used together in the real meta"
+    ]
+   },
+   {
     "name": "Musharna-Aevian",
     "tier": "S",
     "score": 3.0,
@@ -7907,20 +8149,20 @@
      "Resists your weaknesses: Ghost, Dark",
      "You resist its weaknesses: Poison, Fairy"
     ]
-   },
-   {
-    "name": "Grimmsnarl",
-    "tier": "S",
-    "score": 2.75,
-    "why": [
-     "Slowking-Galar switches in on Poison, Fairy hits aimed at Grimmsnarl and heals on the way out",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Ghost, Dark",
-     "You resist its weaknesses: Poison, Fairy"
-    ]
    }
   ],
   "Farigiraf": [
+   {
+    "name": "Hariyama",
+    "tier": "A",
+    "score": 2.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Bug, Dark",
+     "You resist its weaknesses: Psychic",
+     "Used together in the real meta"
+    ]
+   },
    {
     "name": "Ninetales-Alola",
     "tier": "A",
@@ -7933,15 +8175,6 @@
    },
    {
     "name": "Clefable",
-    "tier": "A",
-    "score": 2.0,
-    "why": [
-     "Resists your weaknesses: Bug, Dark",
-     "Used together in the real meta"
-    ]
-   },
-   {
-    "name": "Sylveon",
     "tier": "A",
     "score": 2.0,
     "why": [
@@ -8073,12 +8306,14 @@
     ]
    },
    {
-    "name": "Chandelure",
+    "name": "Talonflame",
     "tier": "A",
-    "score": 1.5,
+    "score": 2.0,
     "why": [
-     "Resists your weaknesses: Poison, Steel",
-     "You resist its weaknesses: Dark"
+     "Speed split: Talonflame moves first, Clefable is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Steel",
+     "Used together in the real meta"
     ]
    }
   ],
@@ -8200,15 +8435,14 @@
     ]
    },
    {
-    "name": "Slowking-Galar",
-    "tier": "S",
-    "score": 2.25,
+    "name": "Lapras-Aevian",
+    "tier": "A",
+    "score": 2.75,
     "why": [
-     "Slowking-Galar switches in on Fairy hits aimed at Leavanny-Aevian and heals on the way out",
-     "Speed split: Leavanny-Aevian moves first, Slowking-Galar is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fairy",
-     "You resist its weaknesses: Ground"
+     "Lapras-Aevian's sleep gives Leavanny-Aevian free turns",
+     "Speed split: Leavanny-Aevian moves first, Lapras-Aevian is the bulky one",
+     "Resists your weaknesses: Flying",
+     "You resist its weaknesses: Water, Grass, Ground"
     ]
    }
   ],
@@ -8247,6 +8481,16 @@
   ],
   "Staraptor": [
    {
+    "name": "Lapras-Aevian",
+    "tier": "A",
+    "score": 2.5,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Staraptor",
+     "Speed split: Staraptor moves first, Lapras-Aevian is the bulky one",
+     "You resist its weaknesses: Grass, Ground, Bug, Ghost"
+    ]
+   },
+   {
     "name": "Farigiraf",
     "tier": "S",
     "score": 2.0,
@@ -8266,15 +8510,6 @@
      "Physical + special: Intimidate or one screen can't stop both",
      "You resist its weaknesses: Ground, Ghost"
     ]
-   },
-   {
-    "name": "Revavroom",
-    "tier": "A",
-    "score": 1.5,
-    "why": [
-     "Resists your weaknesses: Ice, Rock",
-     "You resist its weaknesses: Ground"
-    ]
    }
   ],
   "Drapion-Aevian": [
@@ -8289,6 +8524,16 @@
     ]
    },
    {
+    "name": "Zoroark",
+    "tier": "S",
+    "score": 1.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Psychic",
+     "You resist its weaknesses: Bug, Fairy"
+    ]
+   },
+   {
     "name": "Farigiraf",
     "tier": "S",
     "score": 1.5,
@@ -8297,17 +8542,6 @@
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Psychic",
      "You resist its weaknesses: Bug"
-    ]
-   },
-   {
-    "name": "Noivern",
-    "tier": "A",
-    "score": 1.5,
-    "why": [
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fire, Ground",
-     "You resist its weaknesses: Ice, Fairy",
-     "Shared weaknesses: Rock"
     ]
    }
   ],
@@ -8335,14 +8569,13 @@
     ]
    },
    {
-    "name": "Golisopod-Aevian",
-    "tier": "S",
-    "score": 1.5,
+    "name": "Gallade",
+    "tier": "A",
+    "score": 1.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fighting, Ground",
-     "You resist its weaknesses: Ice, Flying",
-     "Shared weaknesses: Fire"
+     "Resists your weaknesses: Fighting, Rock",
+     "You resist its weaknesses: Flying"
     ]
    }
   ],
@@ -8444,6 +8677,16 @@
   ],
   "Flamigo": [
    {
+    "name": "Lapras-Aevian",
+    "tier": "A",
+    "score": 3.25,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Flamigo",
+     "Resists your weaknesses: Flying, Psychic",
+     "You resist its weaknesses: Grass, Ground, Bug, Dark"
+    ]
+   },
+   {
     "name": "Revavroom",
     "tier": "A",
     "score": 3.0,
@@ -8455,23 +8698,12 @@
    },
    {
     "name": "Ampharos-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Electric, Ice, Flying",
      "You resist its weaknesses: Fighting, Ground"
-    ]
-   },
-   {
-    "name": "Magnezone",
-    "tier": "A",
-    "score": 2.75,
-    "why": [
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Electric, Ice, Flying, Psychic, Fairy",
-     "You resist its weaknesses: Fighting, Ground",
-     "Magnezone's Discharge hits Flamigo super effectively"
     ]
    }
   ],
@@ -8579,6 +8811,106 @@
     ]
    }
   ],
+  "Zoroark": [
+   {
+    "name": "Slowking-Galar",
+    "tier": "S",
+    "score": 3.75,
+    "why": [
+     "Slowking-Galar switches in on Fighting, Fairy hits aimed at Zoroark and heals on the way out",
+     "Speed split: Zoroark moves first, Slowking-Galar is the bulky one",
+     "Resists your weaknesses: Fighting, Fairy",
+     "You resist its weaknesses: Ghost, Dark",
+     "Used together in the real meta"
+    ]
+   },
+   {
+    "name": "Palossand-Aevian (Fiery)",
+    "tier": "A",
+    "score": 2.75,
+    "why": [
+     "Speed split: Zoroark moves first, Palossand-Aevian (Fiery) is the bulky one",
+     "Resists your weaknesses: Fighting, Bug, Fairy",
+     "You resist its weaknesses: Ghost, Dark"
+    ]
+   },
+   {
+    "name": "Chandelure",
+    "tier": "A",
+    "score": 2.5,
+    "why": [
+     "Resists your weaknesses: Fighting, Bug, Fairy",
+     "You resist its weaknesses: Ghost, Dark"
+    ]
+   }
+  ],
+  "Gallade": [
+   {
+    "name": "Arcanine-Hisui",
+    "tier": "A",
+    "score": 2.0,
+    "why": [
+     "Resists your weaknesses: Flying, Fairy",
+     "You resist its weaknesses: Fighting, Rock"
+    ]
+   },
+   {
+    "name": "Farigiraf",
+    "tier": "S",
+    "score": 1.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Ghost",
+     "Used together in the real meta"
+    ]
+   },
+   {
+    "name": "Ampharos-Aevian",
+    "tier": "S",
+    "score": 1.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Flying",
+     "You resist its weaknesses: Fighting, Rock"
+    ]
+   }
+  ],
+  "Palossand-Aevian (Icy)": [
+   {
+    "name": "Meowscarada",
+    "tier": "A",
+    "score": 2.75,
+    "why": [
+     "Speed split: Meowscarada moves first, Palossand-Aevian (Icy) is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Ghost, Dark",
+     "You resist its weaknesses: Ice, Fighting, Poison, Bug",
+     "Shared weaknesses: Fire"
+    ]
+   },
+   {
+    "name": "Zoroark",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Speed split: Zoroark moves first, Palossand-Aevian (Icy) is the bulky one",
+     "Resists your weaknesses: Ghost, Dark",
+     "You resist its weaknesses: Fighting, Bug"
+    ]
+   },
+   {
+    "name": "Musharna-Aevian",
+    "tier": "S",
+    "score": 1.25,
+    "why": [
+     "Musharna-Aevian's sleep takes a foe out for Palossand-Aevian (Icy)",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Ghost, Dark",
+     "You resist its weaknesses: Poison",
+     "Shared weaknesses: Steel"
+    ]
+   }
+  ],
   "Ninetales-Alola": [
    {
     "name": "Slowking-Galar",
@@ -8603,13 +8935,16 @@
     ]
    },
    {
-    "name": "Flamigo",
+    "name": "Lapras-Aevian",
     "tier": "A",
-    "score": 1.75,
+    "score": 2.0,
     "why": [
+     "Lapras-Aevian's sleep takes a foe out for Ninetales-Alola",
+     "Speed split: Ninetales-Alola moves first, Lapras-Aevian is the bulky one",
      "Physical + special: Intimidate or one screen can't stop both",
-     "You resist its weaknesses: Ice",
-     "Used together in the real meta"
+     "Resists your weaknesses: Fire, Poison",
+     "You resist its weaknesses: Bug, Dark",
+     "Shared weaknesses: Steel"
     ]
    }
   ],
@@ -8641,6 +8976,143 @@
      "Resists your weaknesses: Water, Fighting, Ground",
      "You resist its weaknesses: Ice, Flying, Fairy",
      "Shared weaknesses: Rock"
+    ]
+   }
+  ],
+  "Lapras-Aevian": [
+   {
+    "name": "Meowscarada",
+    "tier": "A",
+    "score": 3.75,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Meowscarada",
+     "Speed split: Meowscarada moves first, Lapras-Aevian is the bulky one",
+     "Resists your weaknesses: Water, Grass, Ground, Ghost, Dark",
+     "You resist its weaknesses: Fire, Poison, Flying",
+     "Shared weaknesses: Bug"
+    ]
+   },
+   {
+    "name": "Flamigo",
+    "tier": "A",
+    "score": 3.25,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Flamigo",
+     "Resists your weaknesses: Grass, Ground, Bug, Dark",
+     "You resist its weaknesses: Flying, Psychic"
+    ]
+   },
+   {
+    "name": "Leavanny-Aevian",
+    "tier": "A",
+    "score": 2.75,
+    "why": [
+     "Lapras-Aevian's sleep gives Leavanny-Aevian free turns",
+     "Speed split: Leavanny-Aevian moves first, Lapras-Aevian is the bulky one",
+     "Resists your weaknesses: Water, Grass, Ground",
+     "You resist its weaknesses: Flying"
+    ]
+   }
+  ],
+  "Hariyama": [
+   {
+    "name": "Farigiraf",
+    "tier": "S",
+    "score": 2.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Psychic",
+     "You resist its weaknesses: Bug, Dark",
+     "Used together in the real meta"
+    ]
+   },
+   {
+    "name": "Lapras-Aevian",
+    "tier": "A",
+    "score": 2.25,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Hariyama",
+     "Resists your weaknesses: Flying, Psychic",
+     "You resist its weaknesses: Bug, Dark"
+    ]
+   },
+   {
+    "name": "Slowking-Galar",
+    "tier": "S",
+    "score": 1.75,
+    "why": [
+     "Slowking-Galar switches in on Fairy hits aimed at Hariyama and heals on the way out",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fairy",
+     "You resist its weaknesses: Dark"
+    ]
+   }
+  ],
+  "Frosmoth": [
+   {
+    "name": "Lapras-Aevian",
+    "tier": "A",
+    "score": 2.0,
+    "why": [
+     "Lapras-Aevian's sleep gives Frosmoth free turns",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Flying",
+     "You resist its weaknesses: Grass, Ground",
+     "Shared weaknesses: Steel"
+    ]
+   },
+   {
+    "name": "Revavroom",
+    "tier": "A",
+    "score": 1.5,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Flying, Rock, Steel",
+     "You resist its weaknesses: Ground",
+     "Shared weaknesses: Fire"
+    ]
+   },
+   {
+    "name": "Talonflame",
+    "tier": "A",
+    "score": 1.5,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Steel",
+     "Shared weaknesses: Rock",
+     "Used together in the real meta"
+    ]
+   }
+  ],
+  "Talonflame": [
+   {
+    "name": "Meowscarada",
+    "tier": "A",
+    "score": 3.0,
+    "why": [
+     "Resists your weaknesses: Water, Electric",
+     "You resist its weaknesses: Fire, Fighting, Bug, Fairy"
+    ]
+   },
+   {
+    "name": "Glalie-Aevian",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Speed split: Talonflame moves first, Glalie-Aevian is the bulky one",
+     "Resists your weaknesses: Electric",
+     "You resist its weaknesses: Fighting, Bug, Steel"
+    ]
+   },
+   {
+    "name": "Slowking-Galar",
+    "tier": "S",
+    "score": 2.0,
+    "why": [
+     "Speed split: Talonflame moves first, Slowking-Galar is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "You resist its weaknesses: Ground",
+     "Used together in the real meta"
     ]
    }
   ]

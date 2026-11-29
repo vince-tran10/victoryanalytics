@@ -875,8 +875,9 @@ IC = {
  'boxes': '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 10h18M9 5v14M15 5v14"/>',
  'planner': '<rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 9h8M8 13h8M8 17h5"/>',
  'builder': '<path d="M4 20h16M6 16l4-10 4 6 4-8"/><circle cx="10" cy="6" r="1.5"/>',
- 'dex': '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="9" r="3"/><path d="M8.5 15h7M8.5 18h4"/>'}
-NAV = [('dex', 'Tiers'), ('fights', 'Fights'), ('planner', 'Team'), ('todo', 'To do'), ('items', 'Items'), ('community', 'Community')]   # 25 Nov (Vincent): Tiers (what he has) > Fights > Builder > To do > references   # 22 Nov: Boxes folded into To do   # 22 Nov: Cores tab removed (Vincent)
+ 'dex': '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="9" r="3"/><path d="M8.5 15h7M8.5 18h4"/>',
+ 'bench': '<rect x="3" y="10" width="18" height="4" rx="1"/><path d="M5 14v6M19 14v6M8 10V6h8v4"/>'}
+NAV = [('dex', 'Tiers'), ('fights', 'Fights'), ('planner', 'Team'), ('bench', 'Bench'), ('todo', 'To do'), ('items', 'Items'), ('community', 'Community')]   # 25 Nov (Vincent): Tiers (what he has) > Fights > Builder > To do > references   # 22 Nov: Boxes folded into To do   # 22 Nov: Cores tab removed (Vincent)
 nav = '<nav class="appnav" aria-label="Guide">' + ''.join(
     f'<button type="button" data-go="{k}"><svg viewBox="0 0 24 24" aria-hidden="true">{IC[k]}</svg><span>{t}</span></button>' for k, t in NAV) + '</nav>'
 seg = ('<div class="seg" role="group" aria-label="Tier lists"><button type="button" data-go="tiers">Pokémon</button>'
@@ -1289,7 +1290,7 @@ DEXJS = r'''<script id="dex-js">
 '''
 JS = r'''<script id="app-theme-js">
 (function(){
-  var NAMES = {team:'Team', planner:'Team', builder:'Core', fights:'Fights', cores:'Cores', todo:'To do', community:'Community', items:'Items', boxes:'Boxes', tiers:'Tiers · Pokémon', aevian:'Tiers · Aevian', crests:'Tiers · Crests', checks:'Checks & data'};
+  var NAMES = {team:'Team', planner:'Team', bench:'Bench', builder:'Core', fights:'Fights', cores:'Cores', todo:'To do', community:'Community', items:'Items', boxes:'Boxes', tiers:'Tiers · Pokémon', aevian:'Tiers · Aevian', crests:'Tiers · Crests', checks:'Checks & data'};
   var DEX = {tiers:1, aevian:1, crests:1};
   var orig = function(k){ return document.querySelector('#tabbar button[data-tab="'+k+'"]'); };
   function current(){ var b = document.querySelector('#tabbar button[aria-selected="true"]'); return b ? b.dataset.tab : 'tiers'; }

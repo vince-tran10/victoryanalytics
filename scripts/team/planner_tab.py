@@ -220,6 +220,20 @@ def _dn(t):
     for x in P['six']: t = t.replace(x['name'], disp(x['name']))
     return t
 _IBJ = json.load(open('team/ideal_builds.json')) if os.path.exists('team/ideal_builds.json') else {}
+# v2.1 (29 Nov Vincent): state.locked_builds is the authoritative source — override planner engine picks
+try:
+    _ST_FOR_LB = json.load(open('team/state.json'))
+    _LB = (_ST_FOR_LB.get('locked_builds') or {})
+    _PB_FIGHT = (_ST_FOR_LB.get('plan_builds') or {}).get(P.get('fight') or '') or {}
+except Exception:
+    _LB, _PB_FIGHT = {}, {}
+for _nm, _lb in _LB.items():
+    _FB.setdefault(_nm, {})
+    for _k in ('ability', 'nature', 'evs', 'item', 'moves'):
+        if _lb.get(_k): _FB[_nm][_k] = _lb[_k]
+    if _nm in _PB_FIGHT:
+        for _k, _v in _PB_FIGHT[_nm].items():
+            if _v: _FB[_nm][_k] = _v
 _FO = {f['name']: f for f in P['foes']}; _FDT = {f['name']: f for f in P.get('foe_detail') or []}
 try: _ABN = {k: v.get('fullName') or v.get('name', k) for k, v in json.load(open('gamedata/abiltext.json')).items()}
 except Exception: _ABN = {}
@@ -364,12 +378,69 @@ css += '''<style id="ctr-css">.ctrl { list-style: none; margin: 0; padding: 0; d
 .fn-stage { margin-left: 6px; font-size: 10.5px; padding: 1px 6px; border-radius: 99px; background: rgba(127,127,127,.18); font-weight: 600 }
 .fn-green { color: #1f8a4c } .fn-red { color: #b3261e } .fn-orange { color: #b45309 }
 </style>'''
+# v2.1 (29 Nov Vincent): 4-step win-con script per fight on the Team tab
+_FK = P.get('fight') or ''
+_WCS = {
+  'clown': ['Lead Ninetales-Alola: set Aurora Veil (Dark Crystal Cavern enables it without Hail)',
+           'Switch to Talonflame on turn 2: Tailwind (Gale Wings priority), then click Flying Gem Acrobatics on Giratina',
+           'Break Bar 1 & 2: Meowscarada Knock Off (removes Toxic Orb from Porygon-Z\'s slot if read), Arcanine-H Head Smash into Blacephalon post-break',
+           'Endgame: Protect-stall Porygon-Z while Toxic Orb poisons itself (Wonder Guard blocks our hits anyway)'],
+  'flora': ['Lead Talonflame: Tailwind for the back half',
+           'Arcanine-H Flare Blitz into grass-leaning threats',
+           'Meowscarada Flower Trick / Knock Off the setup piece',
+           'Toxtricity-A Torch Song closes with +SpA ramp'],
+  'florin': ['Lead Talonflame: Tailwind',
+           'Ninetales-A Blizzard under Snow Warning',
+           'Furret Follow Me into Baton Pass; Toxtricity-A inherits Spe boost',
+           'Toxtricity-A Boomburst endgame'],
+}
+_wh = ''.join(f'<li>{E(x)}</li>' for x in _WCS.get(_FK, []))
+if _wh:
+    HB = f'<article class="plc"><h3>Win-condition script</h3><ol class="ctr-plan">{_wh}</ol></article>' + HB
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
+# v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
+_BENCH_PROFILES = {
+  'Phione': dict(evo='Phione (crest)', ability='Hydration', capsule=False, nature='Bold', evs='252 HP / 252 Def / 4 SpD', item='Phione Crest',
+                 moves=['Scald','Take Heart','Acid Armor','Aqua Ring'], note='Boss stall: Take Heart cures status while clearing drops; Acid Armor to +6 Def; Aqua Ring sustain.'),
+  'Clodsire': dict(evo='Paldean Wooper → Clodsire', ability='Unaware', capsule=True, nature='Careful', evs='252 HP / 4 Def / 252 SpD', item='Leftovers (none owned) → Sitrus Berry',
+                   moves=['Earthquake','Recover','Toxic','Protect'], note='Ignores every stat boost; recovers through chip.'),
+  'Alomomola': dict(evo='Alomomola', ability='Regenerator', capsule=False, nature='Bold', evs='252 HP / 252 Def / 4 SpD', item='Sitrus Berry',
+                    moves=['Scald','Wish','Wide Guard','Protect'], note='Doubles pivot: Wish-pass bulk; Wide Guard shuts spread turns.'),
+  'Mandibuzz': dict(evo='Mandibuzz', ability='Overcoat', capsule=False, nature='Bold', evs='252 HP / 252 Def / 4 SpD', item='Black Glasses',
+                    moves=['Foul Play','Roost','Taunt','Protect'], note='Immune to powder / weather chip; Foul Play scales with setup foes.'),
+  'Rhydon': dict(evo='Rhydon → Rhyperior (Ch.10 Protector)', ability='Lightning Rod', capsule=False, nature='Adamant', evs='252 HP / 252 Atk / 4 SpD', item='Hard Stone',
+                 moves=['Rock Slide','Earthquake','Megahorn','Protect'], note='Evolve as soon as the Ch.10 Protector drops; Lightning Rod redirect is huge in doubles.'),
+  'Paras (Aevian Form)': dict(evo='Paras-A → Parasect-A (Ch.12 Xen Waste)', ability='Technician', capsule=False, nature='Adamant', evs='4 HP / 252 Atk / 252 Spe', item='Silk Scarf',
+                              moves=['Bullet Seed','Cross Chop','Knock Off','Protect'], note='Hold until Ch.12; Technician Bullet Seed + Cross Chop at 60 BP core.'),
+}
+_bench = _ST2.get('bench_prep') or []
+_bh2 = ''
+for n in _bench:
+    p = _BENCH_PROFILES.get(n)
+    if not p: continue
+    _bh2 += (f'<article class="plc"><h3>{E(n)}</h3>'
+             f'<ul class="ctr-b"><li><b>Evolution line</b> {E(p["evo"])}</li>'
+             f'<li><b>Ability</b> {E(p["ability"])}{" (Ability Capsule)" if p["capsule"] else ""}</li>'
+             f'<li><b>Nature</b> {E(p["nature"])}</li>'
+             f'<li><b>EVs</b> {E(p["evs"])}</li>'
+             f'<li><b>Item</b> {E(p["item"])}</li></ul>'
+             f'<div class="ctr-mv">' + ''.join(f'<span>{E(m)}</span>' for m in p['moves']) + '</div>'
+             f'<div class="pans">{E(p["note"])}</div></article>')
+if _bh2:
+    bench_sec = (f'<section aria-labelledby="sbench">\n  <h2 id="sbench">Bench prep</h2>'
+                 f'<div class="pmuted">Build these at your own pace between chapters — never on the pre-boss To do.</div>'
+                 f'<div class="pgrid">{_bh2}</div>\n</section>\n')
+else:
+    bench_sec = ''
 # 25 Nov (Vincent): the old 'Checks' view (core / flex / mindset) is removed: the Builder's six is the one plan
 page = open(OUT, encoding='utf-8').read()
 page = re.sub(r'<section aria-labelledby="splan">.*?</section>\s*', '', page, flags=re.S)
 page = re.sub(r'<section aria-labelledby="schk">.*?</section>\s*', '', page, flags=re.S)
 anchor = page.find('<section aria-labelledby="s1f">')
 page = page[:anchor] + sec + page[anchor:] if anchor >= 0 else page.replace('</main>', sec + '</main>')
+page = re.sub(r'<section aria-labelledby="sbench">.*?</section>\s*', '', page, flags=re.S)
+if bench_sec:
+    anchor2 = page.find('<section aria-labelledby="s1f">')
+    page = page[:anchor2] + bench_sec + page[anchor2:] if anchor2 >= 0 else page.replace('</main>', bench_sec + '</main>')
 open(OUT, 'w', encoding='utf-8').write(page)
 print('planner tab:', P['fight'], [m['name'] for m in P['six']])

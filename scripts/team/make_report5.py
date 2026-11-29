@@ -717,6 +717,12 @@ except Exception:
 _OVF_FORCE = set((_ST.get('overflow_force') or []))
 _BUILD_FOR = set((_ST.get('build_cards_for') or []))
 _LOCKED = set((_ST.get('locked_core') or []))
+_LOCKED_BUILDS = (_ST.get('locked_builds') or {})
+_BLOCKLIST = set((_ST.get('blocklist') or []))
+# v2.1 (Vincent): the locked builds are the truth — never offer To do edits that conflict with them
+def _locked_match(name):
+    lb = _LOCKED_BUILDS.get(name) or {}
+    return lb
 def _protected(sp, item=''):
     r = _ROWS.get(sp) or {}
     nm = r.get('name') or sp
@@ -727,6 +733,14 @@ def _protected(sp, item=''):
     if (item or '').endswith('Crest') or (r.get('item') or '').endswith('Crest') or 'Aevian' in nm or 'Hisui' in nm or 'Alola' in nm or 'Galar' in nm or 'Paldea' in nm: return True
     return False
 for d in cur:
+    # v2.1: blocklist and overflow_force applied before tier gate
+    _nm = (_ROWS.get(d['species']) or {}).get('name') or d['species']
+    if d['box'] in ('Active', 'Staging') and (_nm in _BLOCKLIST or d['species'] in _BLOCKLIST) and d['n'] not in ACTIONS:
+        cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow (v2.1 blocklist)", 'mid'))
+        ACTIONS[d['n']] = 'Move to Overflow'
+    if d['box'] in ('Active', 'Staging') and (_nm in _OVF_FORCE or d['species'] in _OVF_FORCE) and d['n'] not in ACTIONS:
+        cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow (v2.1 demote)", 'mid'))
+        ACTIONS[d['n']] = 'Move to Overflow'
     if d['box'] == 'Active' and _TT.get(d['species']) in ('C', 'D') and d['n'] not in ACTIONS and not any(disp(x) == d['species'] for x in _SIX) and not _protected(d['species'], d.get('item')):
         cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow ({_TT[d['species']]} tier)", 'mid'))
         ACTIONS[d['n']] = 'Move to Overflow'
@@ -766,7 +780,11 @@ for d in cur:
     if d['box'] != 'Staging':
         continue
     spec = d['species'] in SPECIALISTS
-    ok = spec or (d['score'] is not None and d['score'] >= 0.53 and d['final'] not in _have)
+    # v2.1 blocklist: never promote
+    _nm2 = (_ROWS.get(d['species']) or {}).get('name') or d['species']
+    if _nm2 in _BLOCKLIST or d['species'] in _BLOCKLIST or _nm2 in _OVF_FORCE or d['species'] in _OVF_FORCE:
+        spec = False
+    ok = spec or (d['score'] is not None and d['score'] >= 0.53 and d['final'] not in _have and _nm2 not in _BLOCKLIST and _nm2 not in _OVF_FORCE)
     ACTIONS[d['n']] = ('Move to Active (' + SPECIALISTS[d['species']] + ')') if spec else ('Move to Active' if ok else 'Move to Overflow')
     if ok and d.get('attacks'):
         _atk = list(d['attacks'])[:3] + ['Protect']
@@ -837,6 +855,18 @@ for (sp, n, box), ch in sorted(PROFILE.items(), key=lambda kv: (kv[0][2] != 'Par
     # v2.1 (28 Nov Vincent): no auto-build cards for Active/Overflow unless named in state.build_cards_for
     if box in ('Active', 'Overflow') and _BUILD_FOR and sp not in _BUILD_FOR and disp(sp) not in _BUILD_FOR: continue
     if box in ('Active', 'Overflow') and not _BUILD_FOR and sp not in _LOCKED and disp(sp) not in _LOCKED: continue
+    # v2.1 (29 Nov Vincent): the locked build IS the target — only keep lines that advance it (Level up, Evolve, De-evolve, teach a locked-build move)
+    lb = _LOCKED_BUILDS.get(sp) or _LOCKED_BUILDS.get(disp(sp)) or {}
+    if lb and box == 'Party':
+        _ok = []
+        for x in ch:
+            if x.startswith(('Lv ', 'Evolve ', 'De-evolve')): _ok.append(x); continue
+            if x.startswith('Teach '):
+                mv = x.split('Teach ', 1)[1].split(' (')[0].split(',')[0].strip()
+                if mv in (lb.get('moves') or []): _ok.append(x)
+        ch = _ok
+    # v2.1 blocklist: never offer a build card
+    if sp in _BLOCKLIST or disp(sp) in _BLOCKLIST: continue
     if ch: _cards.append((1 if box == 'Party' else 2, sp, f'{box} #{n}', ch))
 # 23 Nov: never two cards for one Pokemon (a team card "Active #N -> party" + a generic Active #N card): merge into the first
 _seen = {}

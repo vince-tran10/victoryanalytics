@@ -1,7 +1,7 @@
 """Group the report's sections into tabs (runs last, after box_audit.py and highlight.py).
 usage: python3 -I tabs.py report.html"""
 import re, sys
-TABS = [('fights', 'Fights', ['s1f', 'sctr']), ('planner', 'Planner', ['splan']), ('team', 'Team', ['s1']), 
+TABS = [('fights', 'Fights', ['s1f', 'sctr']), ('planner', 'Planner', ['splan']), ('team', 'Team', ['s1']), ('bench', 'Bench', ['sbench']),
         ('todo', 'To do', ['s3', 's4']), ('items', 'Items', ['sitem']), ('community', 'Community', ['scomm']), ('tiers', 'Tier list', ['s8']), ('crests', 'Crest tiers', ['s6']),
         ('aevian', 'Aevian tiers', ['s7']), ('checks', 'C&A checks', ['s5'])]
 p = sys.argv[1]; page = open(p, encoding='utf-8').read()

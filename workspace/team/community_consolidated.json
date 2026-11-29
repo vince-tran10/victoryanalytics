@@ -13,19 +13,6 @@
   "rating": 0.93
  },
  {
-  "name": "Musharna-A",
-  "sid": "MUSHARNA",
-  "form": "1",
-  "l1": "S++",
-  "l2": "A",
-  "net": 2,
-  "t0": "A",
-  "m0": 0.5,
-  "t1": "S",
-  "m1": 0.72,
-  "rating": 0.72
- },
- {
   "name": "Glalie-A",
   "sid": "GLALIE",
   "form": "1",
@@ -39,6 +26,19 @@
   "rating": 0.73
  },
  {
+  "name": "Musharna-A",
+  "sid": "MUSHARNA",
+  "form": "1",
+  "l1": "S++",
+  "l2": "A",
+  "net": 2,
+  "t0": "A",
+  "m0": 0.5,
+  "t1": "S",
+  "m1": 0.72,
+  "rating": 0.72
+ },
+ {
   "name": "Toxtricity-A",
   "sid": "TOXTRICITY",
   "form": "2",
@@ -50,6 +50,32 @@
   "t1": "S",
   "m1": 0.67,
   "rating": 0.67
+ },
+ {
+  "name": "Ampharos-A",
+  "sid": "AMPHAROS",
+  "form": "1",
+  "l1": "S",
+  "l2": "B",
+  "net": 1,
+  "t0": "B",
+  "m0": 0.5,
+  "t1": "S",
+  "m1": 0.59,
+  "rating": 0.59
+ },
+ {
+  "name": "Drapion-A",
+  "sid": "DRAPION",
+  "form": "1",
+  "l1": "S++",
+  "l2": "Amazing (A+)",
+  "net": 1,
+  "t0": "A",
+  "m0": 0.6,
+  "t1": "A",
+  "m1": 0.77,
+  "rating": 0.77
  },
  {
   "name": "Veluza-A",
@@ -78,30 +104,30 @@
   "rating": 0.73
  },
  {
-  "name": "Drapion-A",
-  "sid": "DRAPION",
+  "name": "Lapras-A",
+  "sid": "LAPRAS",
   "form": "1",
-  "l1": "S++",
-  "l2": "Amazing (A+)",
+  "l1": "S+++",
+  "l2": "Supreme",
   "net": 1,
   "t0": "A",
-  "m0": 0.6,
+  "m0": 0.7,
   "t1": "A",
-  "m1": 0.77,
-  "rating": 0.77
+  "m1": 0.86,
+  "rating": 0.86
  },
  {
-  "name": "Ampharos-A",
-  "sid": "AMPHAROS",
-  "form": "1",
-  "l1": "S",
-  "l2": "B",
-  "net": 1,
+  "name": "Palossand-A Icy",
+  "sid": "PALOSSAND",
+  "form": "3",
+  "l1": "B",
+  "l2": "B-",
+  "net": 0,
   "t0": "B",
-  "m0": 0.5,
+  "m0": 0.3,
   "t1": "A",
-  "m1": 0.59,
-  "rating": 0.59
+  "m1": 0.39,
+  "rating": 0.39
  },
  {
   "name": "Palossand-A Fiery",
@@ -113,19 +139,6 @@
   "t0": "B",
   "m0": 0.3,
   "t1": "A",
-  "m1": 0.39,
-  "rating": 0.39
- },
- {
-  "name": "Palossand-A Icy",
-  "sid": "PALOSSAND",
-  "form": "3",
-  "l1": "B",
-  "l2": "B-",
-  "net": 0,
-  "t0": "B",
-  "m0": 0.3,
-  "t1": "B",
   "m1": 0.39,
   "rating": 0.39
  },
@@ -143,17 +156,17 @@
   "rating": 0.75
  },
  {
-  "name": "Lapras-A",
-  "sid": "LAPRAS",
+  "name": "Unfezant-A",
+  "sid": "UNFEZANT",
   "form": "1",
-  "l1": "S+++",
-  "l2": "Supreme",
-  "net": 1,
-  "t0": "A",
-  "m0": 0.7,
+  "l1": "S",
+  "l2": "Amazing (A+)",
+  "net": 2,
+  "t0": "B",
+  "m0": 0.45,
   "t1": "B",
-  "m1": 0.86,
-  "rating": 0.86
+  "m1": 0.69,
+  "rating": 0.69
  },
  {
   "name": "Mismagius-A",
@@ -180,19 +193,6 @@
   "t1": "C",
   "m1": 0.47,
   "rating": 0.47
- },
- {
-  "name": "Unfezant-A",
-  "sid": "UNFEZANT",
-  "form": "1",
-  "l1": "S",
-  "l2": "Amazing (A+)",
-  "net": 2,
-  "t0": "B",
-  "m0": 0.45,
-  "t1": "C",
-  "m1": 0.69,
-  "rating": 0.69
  },
  {
   "name": "Froslass-A",

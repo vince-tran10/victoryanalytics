@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 422,
- "run": 436,
- "final": 440,
+ "roster": 424,
+ "run": 438,
+ "final": 442,
  "done": [
   "aelita",
   "amanda",
@@ -523,6 +523,9 @@
   ],
   "karrina": [
    "Clefable"
+  ],
+  "clown": [
+   "Ninetales (Alolan Form)"
   ]
  },
  "plan_builds": {
@@ -731,7 +734,10 @@
      "Tailwind",
      "Protect"
     ],
-    "ability": "GALEWINGS"
+    "ability": "Gale Wings",
+    "item": "Flying Gem",
+    "nature": "Adamant",
+    "evs": "4 HP / 252 Atk / 252 Spe"
    },
    "Ninetales (Alolan Form)": {
     "moves": [
@@ -741,6 +747,34 @@
      "Protect"
     ],
     "ability": "SNOWWARNING"
+   }
+  },
+  "flora": {
+   "Talonflame": {
+    "item": "Flying Gem",
+    "moves": [
+     "Acrobatics",
+     "Flare Blitz",
+     "Tailwind",
+     "Protect"
+    ],
+    "ability": "Gale Wings",
+    "nature": "Adamant",
+    "evs": "4 HP / 252 Atk / 252 Spe"
+   }
+  },
+  "florin": {
+   "Talonflame": {
+    "item": "Flying Gem",
+    "moves": [
+     "Acrobatics",
+     "Flare Blitz",
+     "Tailwind",
+     "Protect"
+    ],
+    "ability": "Gale Wings",
+    "nature": "Adamant",
+    "evs": "4 HP / 252 Atk / 252 Spe"
    }
   }
  },
@@ -952,65 +986,53 @@
  ],
  "tr_tm_owned": true,
  "active_keep": [
-  "Alomomola",
-  "Azumarill",
-  "Clodsire",
-  "Florges",
-  "Froslass (Aevian Form)",
-  "Gallade",
-  "Gastrodon",
-  "Glalie (Aevian Form)",
-  "Lapras (Aevian Form)",
-  "Mandibuzz",
-  "Mismagius (Aevian Form)",
-  "Muk (Alolan Form)",
-  "Musharna (Aevian Form)",
-  "Oranguru",
-  "Palossand (Fiery Aevian Form)",
-  "Paras (Aevian Form)",
   "Phione",
-  "Rampardos",
-  "Rhydon",
-  "Roserade (Aevian Form)",
-  "Scrafty",
-  "Slowbro",
-  "Slowking",
-  "Slowking (Galarian Form)",
-  "Solrock (Solrock Dominant Fusion)",
-  "Swampert",
-  "Sylveon",
-  "Vaporeon",
+  "Lapras (Aevian Form)",
+  "Clodsire",
   "Whiscash",
-  "Zoroark (Hisuian Form)"
+  "Alomomola",
+  "Mandibuzz",
+  "Froslass (Aevian Form)",
+  "Musharna (Aevian Form)",
+  "Roserade (Aevian Form)",
+  "Glalie (Aevian Form)",
+  "Sylveon",
+  "Florges",
+  "Slowking (Galarian Form)",
+  "Azumarill",
+  "Gallade",
+  "Scrafty",
+  "Gastrodon",
+  "Muk (Alolan Form)",
+  "Zoroark (Hisuian Form)",
+  "Rhydon",
+  "Paras (Aevian Form)"
  ],
  "protect_active_kinds": [
   "aevian",
-  "crest"
+  "crest",
+  "regional"
  ],
  "build_cards_for": [],
  "overflow_force": [
-  "Silvally",
-  "Slowking",
-  "Tangrowth",
-  "Mismagius (Aevian Form)",
-  "Braviary",
-  "Arcanine",
+  "Camerupt",
+  "Clawitzer",
   "Crawdaunt",
-  "Zoroark",
+  "Mismagius (Aevian Form)",
+  "Palossand",
+  "Rampardos",
+  "Slowking",
   "Torterra",
+  "Tsareena",
+  "Vaporeon",
+  "Golurk",
+  "Deerling",
+  "Scolipede",
+  "Geodude",
+  "Fomantis",
   "Dachsbun",
   "Cyclizar",
-  "Unfezant",
-  "Typhlosion",
-  "Emboar",
-  "Rampardos",
-  "Drapion (Aevian Form)",
-  "Leavanny (Aevian Form)",
-  "Clawitzer",
-  "Dragalge",
-  "Vaporeon",
-  "Tsareena",
-  "Camerupt"
+  "Miltank"
  ],
  "boss_bars": {
   "clown": [
@@ -1050,5 +1072,111 @@
     "note": "Wonder Guard + Toxic Orb; stall with Protect, it poisons itself"
    }
   ]
+ },
+ "locked_builds": {
+  "Toxtricity (Aevian Form)": {
+   "ability": "Punk Rock",
+   "nature": "Timid",
+   "evs": "4 HP / 252 SpA / 252 Spe",
+   "item": "Charcoal",
+   "moves": [
+    "Torch Song",
+    "Sludge Bomb",
+    "Boomburst",
+    "Protect"
+   ]
+  },
+  "Furret": {
+   "ability": "Frisk",
+   "nature": "Jolly",
+   "evs": "252 HP / 4 Def / 252 Spe",
+   "item": "Furret Crest",
+   "moves": [
+    "Follow Me",
+    "Helping Hand",
+    "Baton Pass",
+    "Protect"
+   ]
+  },
+  "Meowscarada": {
+   "ability": "Protean",
+   "nature": "Jolly",
+   "evs": "4 HP / 252 Atk / 252 Spe",
+   "item": "Miracle Seed",
+   "moves": [
+    "Flower Trick",
+    "Knock Off",
+    "Play Rough",
+    "Protect"
+   ]
+  },
+  "Arcanine (Hisuian Form)": {
+   "ability": "Rock Head",
+   "nature": "Adamant",
+   "evs": "4 HP / 252 Atk / 252 Spe",
+   "item": "Hard Stone",
+   "moves": [
+    "Flare Blitz",
+    "Head Smash",
+    "Extreme Speed",
+    "Protect"
+   ]
+  },
+  "Talonflame": {
+   "ability": "Gale Wings",
+   "nature": "Adamant",
+   "evs": "4 HP / 252 Atk / 252 Spe",
+   "item": "Sharp Beak",
+   "moves": [
+    "Acrobatics",
+    "Flare Blitz",
+    "Tailwind",
+    "Protect"
+   ]
+  },
+  "Ninetales (Alolan Form)": {
+   "ability": "Snow Warning",
+   "nature": "Timid",
+   "evs": "4 HP / 252 SpA / 252 Spe",
+   "item": "Light Clay",
+   "moves": [
+    "Blizzard",
+    "Aurora Veil",
+    "Freeze-Dry",
+    "Protect"
+   ]
+  }
+ },
+ "blocklist": [
+  "Starly",
+  "Impidimp",
+  "Girafarig",
+  "Inkay",
+  "Flamigo",
+  "Magnemite",
+  "Noivern"
+ ],
+ "bench_prep": [
+  "Phione",
+  "Clodsire",
+  "Alomomola",
+  "Mandibuzz",
+  "Rhydon",
+  "Paras (Aevian Form)"
+ ],
+ "tier_weights": {
+  "kit": 0.4,
+  "community": 0.35,
+  "matchup": 0.25
+ },
+ "tier_bonuses": {
+  "light_clay_veil": 15,
+  "snow_warning": 15,
+  "gale_wings": 15,
+  "crest_high": 15,
+  "knock_off": 10,
+  "unaware": 10,
+  "wide_guard": 10,
+  "boss_cheese": 15
  }
 }

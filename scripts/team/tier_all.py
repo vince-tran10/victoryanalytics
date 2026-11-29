@@ -199,9 +199,20 @@ def row(name, s, c, kind, crest=''):
     cp = bisect.bisect_left(CTR_SORTED, CTR.get(name, 0)) / max(1, len(CTR_SORTED) - 1) if CTR_SORTED else 0
     kit = kit_of(name, c)
     team = .6 * cp + .4 * len(kit) / len(KIT_CHECKS)
-    # 25 Nov (Vincent: factor in the community rules: tier lists, mindsets, counters): 55% meta / community rating, 20% in-game across the
-    # hard fights, 25% team value (hard counters + mindset kit)
-    blend = .35 * general + .25 * gp + .40 * team   # 28 Nov (Vincent, pasted prompt v2): 40% kit value / 35% community / 25% in-game
+    # v2.1 (29 Nov Vincent): explicit Rejuv meta bonuses on top of kit score — Light Clay Aurora Veil, Snow Warning, Gale Wings,
+    # high-impact crests (Furret / Phione / Whiscash / Zoroark), Knock Off / Unaware / Wide Guard, boss cheese (No Guard Sing, Take Heart)
+    _bonus = 0.0; _ab = (c.get('ability') or '').upper().replace(' ', ''); _it = (c.get('item') or '')
+    _mv = {str(m).upper().replace(' ', '').replace('-', '') for m in (c.get('attacks') or []) + list(c.get('legal') or [])}
+    if _ab == 'SNOWWARNING' or 'AURORAVEIL' in _mv: _bonus += .15
+    if _ab == 'GALEWINGS': _bonus += .15
+    if any(k in _it for k in ('Furret Crest', 'Phione Crest', 'Whiscash Crest', 'Zoroark Crest')) or (crest in ('Furret', 'Phione', 'Whiscash', 'Zoroark')): _bonus += .15
+    if 'KNOCKOFF' in _mv: _bonus += .10
+    if _ab == 'UNAWARE': _bonus += .10
+    if 'WIDEGUARD' in _mv: _bonus += .10
+    if _ab == 'NOGUARD' and 'SING' in _mv: _bonus += .15
+    if 'TAKEHEART' in _mv: _bonus += .15
+    team = min(1.0, team + _bonus)
+    blend = .35 * general + .25 * gp + .40 * team   # v2.1: 40% Kit / 35% Community / 25% in-game (matchup math)
     src = c['src'] if isinstance(c['src'], dict) else {}
     rows.append(dict(name=name, kind=kind, crest=crest, zoro_partner=c.get('zoro_partner'), sid=c['sid'], form=str(c.get('form', '0')), types=c['types'], base=c['base'], bst=bst,
                      fight=round(s, 3), fight_pct=round(fp, 3), meta=round(meta, 3), meta_label=lab, general=round(general, 3),
