@@ -226,6 +226,9 @@ css = '''<style id="plan-css">
 .pcm-mv { list-style: none; margin: 2px 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 6px }
 .pcm-mv li { padding: 7px 10px; border-radius: 10px; background: var(--panel-2); font-size: 13px; font-weight: 600; text-align: center }
 @media (min-width: 720px) { .ctrl.pcg { grid-template-columns: 1fr 1fr } }
+.pcm-swap-slot { background: var(--panel-2); color: var(--accent); font-size: 18px; font-weight: 800 }
+.pcm-swap-for { font: 600 12px var(--body); color: var(--muted); text-transform: uppercase; letter-spacing: .04em }
+.pcm-why { font-size: 13px; color: var(--muted); font-style: italic }
 </style>'''
 # ---- 24 Nov (Vincent): their party in order, and for each one YOUR dedicated hard counter in the same slot (leads counter their leads)
 _FB = P.get('fbuild') or {}; _MEM = {m['name']: m for m in P['six']}
@@ -441,30 +444,38 @@ if _R:
           f'(jumps to <b>{_R.get("gen_defense_with_swap")}/10</b> with a Gastrodon/Swampert Remote-PC swap)</div></article>') + HB
 # v7: Remote PC Defensive Swap — collapsed, directly beneath Party 6 cards, with ⇄ swap arrows and icons
 _RPC = [
-  ('Gastrodon',   '502', 'gastrodon-1',  'Slot 6 Arcanine-Hisui ⇄ Gastrodon #502',
+  # (name, boxN, sid, swap_for_slot, swap_for_name, ability, item, nature, evs, moves, why)
+  ('Gastrodon', '502', 'gastrodon-1',  6, 'Arcanine-Hisui',
      'Storm Drain', 'Mystic Water', 'Modest', '252 HP / 252 SpA', ['Scald','Earth Power','Ice Beam','Recover'],
      'Complete Water immunity + Rock resist + recovery.'),
-  ('Swampert',    '526', 'swampert-0',   'Slot 6 Arcanine-Hisui ⇄ Swampert #526',
+  ('Swampert',  '526', 'swampert-0',   6, 'Arcanine-Hisui',
      'Torrent', 'Mystic Water', 'Adamant', '252 HP / 252 Atk', ['Helping Hand','Rock Slide','Deluge','Protect'],
      'Rock resist + Electric immunity + Doubles Helping Hand / Rock Slide spread.'),
-  ('Whiscash',    '536', 'whiscash-0',   'Slot 6 Arcanine-Hisui ⇄ Whiscash #536',
+  ('Whiscash',  '536', 'whiscash-0',   6, 'Arcanine-Hisui',
      'Oblivious (Whiscash Crest)', 'Whiscash Crest', 'Adamant', '252 HP / 252 Atk', ['Waterfall','Earthquake','Ice Fang','Protect'],
      'Grass immunity + Whiscash Crest Atk boost.'),
-  ('Golurk',      '505', 'golurk-0',     'Slot 6 Arcanine-Hisui ⇄ Golurk #505',
+  ('Golurk',    '505', 'golurk-0',     5, 'Talonflame',
      'No Guard', 'Expert Belt', 'Adamant', '252 HP / 252 Atk', ['Dynamic Punch','Earthquake','Shadow Punch','Protect'],
-     'Ghost / Ground coverage + No Guard-accurate Dynamic Punch.'),
+     'Ghost / Ground coverage + No Guard-accurate Dynamic Punch (use vs 4× Rock).'),
 ]
 _rpc_html = ''
-for _name, _n, _sid, _title, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
-    _rpc_html += (f'<li class="mu-six"><div class="mu-h"><i class="spr spr-m sp-{_sid}" aria-hidden="true"></i><b>{E(_title)}</b></div>'
-                  f'<ul class="ctr-b"><li><b>Ability</b> {E(_ab)}</li><li><b>Item</b> {E(_it)}</li><li><b>Nature</b> {E(_nat)}</li><li><b>EVs</b> {E(_evs)}</li></ul>'
-                  + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in _mvs) + '</div>'
-                  f'<div class="pans">{E(_why)}</div></li>')
-# v7.3 (29 Nov Vincent): Team tab order = 1) your team of 6 (open) → 2) Remote PC swaps (collapsed) → 3) everything else collapsed
-_RPC_BLOCK = ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
-              '<div class="pmuted">Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
-              f'<ul class="ctrl">{_rpc_html}</ul></details>')
-# Extract "Your team" open-article and lift it to the very top, then put Remote PC right under it
+for _name, _n, _sid, _sslot, _sname, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
+    _rpc_html += (f'<li class="pcm pcm-swap"><header class="pcm-h">'
+                  f'<span class="pcm-slot pcm-swap-slot">⇄</span>'
+                  f'<i class="spr spr-m sp-{_sid}" aria-hidden="true"></i>'
+                  f'<div class="pcm-id"><b class="pcm-nm">{E(_name)}</b>'
+                  f'<div class="pcm-swap-for">Swaps for Slot {_sslot} · {E(_sname)}</div></div></header>'
+                  f'<dl class="pcm-dl"><dt>Ability</dt><dd>{E(_ab)}</dd>'
+                  f'<dt>Item</dt><dd>{E(_it)}</dd>'
+                  f'<dt>Nature</dt><dd>{E(_nat)}</dd>'
+                  f'<dt>EVs</dt><dd>{E(_evs)}</dd></dl>'
+                  '<ul class="pcm-mv">' + ''.join(f'<li>{E(x)}</li>' for x in _mvs) + '</ul>'
+                  f'<div class="pcm-why">{E(_why)}</div></li>')
+# v7.6 (29 Nov Vincent): Team tab order = 1) Your team (open) → 2) Your swaps (open, same style) → 3) everything else collapsed
+_RPC_BLOCK = ('<article class="plc"><h3>Your swaps</h3>'
+              '<div class="pmuted">Pull from Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
+              f'<ul class="ctrl pcg">{_rpc_html}</ul></article>')
+# Extract "Your team" open-article and lift it to the very top, then put Your swaps right under it
 import re as _re_lift
 _m_yt = _re_lift.search(r'<article class="plc"><h3>Your team</h3>.*?</article>', HB, _re_lift.S)
 _yt_block = _m_yt.group(0) if _m_yt else ''
