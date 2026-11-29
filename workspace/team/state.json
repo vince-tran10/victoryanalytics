@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 444,
- "run": 458,
- "final": 462,
+ "roster": 451,
+ "run": 465,
+ "final": 469,
  "done": [
   "aelita",
   "amanda",
@@ -998,6 +998,7 @@
   "Froslass (Aevian Form)",
   "Gallade",
   "Gastrodon",
+  "Girafarig",
   "Glalie (Aevian Form)",
   "Golurk",
   "Lapras (Aevian Form)",
@@ -1222,16 +1223,16 @@
  "custom_cards": {
   "Farigiraf": {
    "ability": "Armor Tail",
-   "nature": "Modest",
-   "evs": "252 HP / 252 SpA / 4 Def",
-   "item": "Twisted Spoon",
+   "nature": "Bold",
+   "evs": "252 HP / 252 Def / 4 SpD",
+   "item": "Sitrus Berry",
    "moves": [
-    "Hyper Voice",
     "Twin Beam",
+    "Hyper Voice",
     "Baton Pass",
     "Protect"
    ],
-   "note": "Replaces illegal Magma Drift with Hyper Voice (replaces Crunch)"
+   "note": "Evolves via level-up knowing Twin Beam."
   },
   "Grimmsnarl": {
    "ability": "Prankster",
@@ -1388,22 +1389,10 @@
     "Protect"
    ],
    "note": "Chapter 10 S-tier Bewitched Woods snowballer."
-  },
-  "Girafarig": {
-   "ability": "Armor Tail",
-   "nature": "Bold",
-   "evs": "252 HP / 252 Def / 4 SpD",
-   "item": "Sitrus Berry",
-   "moves": [
-    "Twin Beam",
-    "Hyper Voice",
-    "Baton Pass",
-    "Protect"
-   ],
-   "note": "Evolves via Super Power moves (any 3 physical moves in a row). Consolidated Farigiraf build."
   }
  },
  "dedup_overflow_n": [
+  331,
   480,
   481,
   482
@@ -1530,5 +1519,8 @@
   "Porygon2 / Porygon-Z (Hold until Eviolite Ch. 13+ or Dubious Disc)"
  ],
  "link_heart_note": "Link Heart & Purified Shadow Audit: Spend ONLY 1 Link Heart right now on #193 Kadabra → Alakazam (A Tier). Skip #330 Rhydon → Rhyperior (C/D Tier in Ch. 10) and hold #314 Porygon until Eviolite (Ch. 13+) or Dubious Disc. Purified Shadow tech specialists (#55 Cacturne, #233 Manectric, #328 Reuniclus, #531 Typhlosion, #511 Muk-Alola) are in Active Box with their exclusive moves intact.",
- "community_clean": true
+ "community_clean": true,
+ "force_actions": {
+  "475": "Move to Active (evolve into Farigiraf)"
+ }
 }

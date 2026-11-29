@@ -728,15 +728,33 @@ _promo_species = {p.get('owned') for p in promo} | {p.get('final') for p in prom
 # v7 (29 Nov Vincent): also check EVO_MERGE pre-evos in cur so Alakazam / Farigiraf custom_cards promote their Kadabra / Girafarig
 _PRE_FOR = {v: k for k, v in _EVO_MERGE.items()}  # evo → pre-evo (e.g. Alakazam → Kadabra)
 for _sp, _cc in _CUSTOM_CARDS.items():
-    if _sp in _promo_species: continue
-    _dmatch = next((d for d in cur if d['species'] == _sp and d['box'] in ('Overflow', 'Staging', 'Active')), None)
+    # v7.9 (29 Nov Vincent): force an inject for Farigiraf/Ribombee even when already in Active (the user wants the card)
+    _force_inject = _sp in {'Farigiraf', 'Ribombee'}
+    if _sp in _promo_species and not _force_inject: continue
+    # v7.9: for force-inject species, prefer the pre-evo match in cur (so the card is '#96 Cutiefly → Ribombee' not '#331 Ribombee → Ribombee')
     _owned_sp = _sp
+    _dmatch = None
+    _boxes_ok = ('Overflow', 'Staging', 'Active', None, '')  # some exports lack an explicit box label
+    if _force_inject:
+        _pre = _PRE_FOR.get(_sp)
+        if _pre:
+            _dmatch = next((d for d in cur if d['species'] == _pre and d['box'] in _boxes_ok), None)
+            if _dmatch: _owned_sp = _pre
+    if not _dmatch:
+        _dmatch = next((d for d in cur if d['species'] == _sp and d['box'] in _boxes_ok), None)
     if not _dmatch:
         _pre = _PRE_FOR.get(_sp)
         if _pre:
-            _dmatch = next((d for d in cur if d['species'] == _pre and d['box'] in ('Overflow', 'Staging', 'Active')), None)
+            _dmatch = next((d for d in cur if d['species'] == _pre and d['box'] in _boxes_ok), None)
             if _dmatch: _owned_sp = _pre
     if not _dmatch: continue
+    # Ribombee / Farigiraf force: demote any duplicate Ribombee (e.g. #331) in Active / Overflow
+    if _force_inject and _sp == 'Ribombee':
+        for _d in cur:
+            if _d['species'] == 'Ribombee' and _d['n'] != _dmatch['n'] and _d['box'] in ('Overflow', 'Active', 'Staging'):
+                ACTIONS[_d['n']] = 'Move to Overflow'
+    if _force_inject and _sp == 'Farigiraf':
+        ACTIONS[_dmatch['n']] = 'Move to Active (evolve into Farigiraf)' if _owned_sp == 'Girafarig' else 'Move to Active'
     _mv = _cc.get('moves') or []
     _nat = _cc.get('nature') or 'Jolly'
     _item = _cc.get('item') or ''
@@ -970,6 +988,27 @@ for c in sorted(_cards, key=lambda c: c[0]):
     else:
         _seen[nm_] = (c[0], c[1], c[2], list(c[3]))
 _cards = list(_seen.values())
+# v7.9 (29 Nov Vincent): force Farigiraf card for #475 Girafarig if not already generated
+_gira = next((d for d in cur if d['n'] == 475 and d['species'] == 'Girafarig'), None)
+if _gira and not any(c[1] == 'Farigiraf' for c in _cards):
+    _cc_fg = _CUSTOM_CARDS.get('Farigiraf') or {}
+    _fg_lines = ['Evolve into Farigiraf (level up knowing Twin Beam)',
+                 f"Ability: {_gira.get('ability') or 'Early Bird'} → {_cc_fg.get('ability','Armor Tail')} (Ability Capsule)",
+                 f"Nature: {_gira.get('nature') or 'Bashful'} → {_cc_fg.get('nature','Bold')} (mint)",
+                 f"EVs: {_cc_fg.get('evs','252 HP / 252 Def / 4 SpD')}",
+                 f"Item: {_cc_fg.get('item','Sitrus Berry')}"] + \
+                [f"Teach {m} (replaces an empty slot)" for m in _cc_fg.get('moves', ['Twin Beam','Hyper Voice','Baton Pass','Protect'])]
+    _cards.append((2, 'Farigiraf', f'Overflow → Active #{_gira["n"]} Girafarig', _fg_lines))
+# v7.9 (29 Nov Vincent): dedupe pre-evo + evo cards — if evo_merge maps X→Y, drop the X card when Y also appears
+_EM_DEDUP = (_ST.get('evo_merge') or {})
+_evo_targets = {v for v in _EM_DEDUP.values()}
+_keep_cards = []
+for c in _cards:
+    nm_c = disp(c[1]) if c[1] else c[1]
+    _mapped = _EM_DEDUP.get(nm_c) or _EM_DEDUP.get(c[1])
+    if _mapped and any((disp(c2[1]) == _mapped or c2[1] == _mapped) for c2 in _cards): continue
+    _keep_cards.append(c)
+_cards = _keep_cards
 # 22 Nov (Vincent): Pokémon he can't have yet at his story point -> de-evolve card (scripts/team/legality.py)
 _LEG = json.load(open('team/legality.json')).get('devolve', []) if os.path.exists('team/legality.json') else []
 _devn = {d['dump'] for d in _LEG}
@@ -1237,5 +1276,9 @@ json.dump({t[1]: t[0].lower() for t in TEAM}, open(os.path.join(os.path.dirname(
 if CF:   # fight-mode moves win over staging verdicts
     for nm_, (dd, _i) in CF_ISSUES.items():
         if dd['box'] != 'Party': ACTIONS[dd['n']] = f"Move into the party ({CF['title']} lineup)"
+# v7.9 (29 Nov Vincent): apply state.force_actions last so Boxes → Move in reflects the user's explicit directives
+for _k, _v in (_ST.get('force_actions') or {}).items():
+    try: ACTIONS[int(_k)] = _v
+    except Exception: ACTIONS[_k] = _v
 json.dump({str(k): v for k, v in ACTIONS.items()}, open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'actions.json'), 'w'), indent=1)
 print('wrote', OUT, len(page), 'tiers:', {t: len(v) for t, v in cards.items()})

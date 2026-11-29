@@ -674,14 +674,14 @@ def _todo_extra(page):
     for i_, n in enumerate(st.get('team') or []):
         d = disp(n); c = cards.get(d, 0)
         li += '<li class="' + ('ok' if not c else '') + '"><span class="ckn">' + str(i_ + 1) + '</span><b>' + E(d) + '</b><span>' + ('✓ ready' if not c else f'{c} change' + ('s' if c > 1 else '')) + '</span></li>'
-    top = '<div class="tchk"><h3>Before ' + E(fx or 'the next fight') + '</h3><ol>' + li + '</ol></div>'
+    top = '<details class="tchk"><summary><h3 style="display:inline">Before ' + E(fx or 'the next fight') + '</h3></summary><ol>' + li + '</ol></details>'
     own = {x['species'] for x in cb.parse(st['export'])}
     SOON = [('Primeape', 'Annihilape', 'Rage Fist (15 badges)'), ('Charcadet', 'Ceruledge / Armarouge', 'Armors (Shayda shop)'),
-            ('Rhydon', 'Rhyperior', 'Protector (Ch10)'), ('Paras-Aevian', 'Parasect-Aevian', 'Xen Waste (Ch12)'),
-            ('Gimmighoul', 'Gholdengo', '999 Gimmighoul Coins'), ('Porygon', 'Porygon2', 'Upgrade + a spare Link Heart')]
+            ('Paras-Aevian', 'Parasect-Aevian', 'Xen Waste (Ch12)'),
+            ('Gimmighoul', 'Gholdengo', '999 Gimmighoul Coins'), ('Porygon', 'Porygon2 / Porygon-Z', 'Hold until Eviolite (Ch. 13+) or Dubious Disc')]
     soon = ''.join('<li><b>' + E(b) + '</b><span>' + E(w) + '</span></li>' for a, b, w in SOON if a in own)
     soon += ('<li><b>Level cap 65</b><span>after Erick</span></li>' if int(st.get('cap') or 60) < 65 else '<li><b>Level cap 70</b><span>Rose Badge (Flora / Florin, Ch10)</span></li>' if int(st.get('cap') or 60) < 70 else '')
-    bottom = '<div class="tchk soon"><h3>Coming soon</h3><ul>' + soon + '</ul></div>'
+    bottom = '<details class="tchk soon"><summary><h3 style="display:inline">Coming soon</h3></summary><ul>' + soon + '</ul></details>'
     h2 = re.search(r'<h2 id="s3">.*?</h2>', sec, re.S)
     sec2 = sec[:h2.end()] + top + sec[h2.end():] + bottom if h2 else sec
     return page[:i] + sec2 + page[j:]

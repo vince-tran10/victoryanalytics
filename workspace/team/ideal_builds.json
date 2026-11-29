@@ -3255,12 +3255,12 @@
  },
  "Farigiraf": {
   "ability": "Armor Tail",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA / 4 Def",
-  "item": "Twisted Spoon",
+  "nature": "Bold",
+  "evs": "252 HP / 252 Def / 4 SpD",
+  "item": "Sitrus Berry",
   "moves": [
-   "Hyper Voice",
    "Twin Beam",
+   "Hyper Voice",
    "Baton Pass",
    "Protect"
   ],
