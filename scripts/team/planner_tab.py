@@ -277,6 +277,7 @@ FIELD_HTML = (f'<details class="plc mu-field"><summary><h3>Field and plan: {E(_f
               f'<span class="pmuted">{len(_fnotes)} field effects · tap to open</span></summary>'
               f'<div class="psub">{E(_ptitle)}</div>{_pbody}'
               f'<div class="psub">Field effects (the game\'s own field notes)</div><ul class="fnl">{_fh}</ul></details>')
+# v6 (29 Nov Vincent): verbose sections collapsed by default
 HB = HB.replace(_pm.group(0), FIELD_HTML, 1) if _pm else HB + FIELD_HTML
 # 2) one card per matchup
 rows_ = ''

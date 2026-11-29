@@ -130,7 +130,7 @@ def html_(st, names):
                     f'<div class="pmuted">{E(note)}</div>'
                     f'<details class="fx-sub"><summary>Field effects: {E(field)}</summary>{_field_html(field)}</details>'
                     f'<details class="fx-sub" open><summary>Their team</summary><ul class="fx-foes">{fl}</ul></details>'
-                    f'<details class="fx-sub" open><summary>Guide tips</summary>{_tips_html(k, P, TIPS)}</details></div>')
+                    f'<details class="fx-sub"><summary>Guide tips</summary>{_tips_html(k, P, TIPS)}</details></div>')
         cards += f'<details class="fx{" fx-isdone" if is_done else ""}{" fx-isnext" if k == nxt else ""}">{head}{body}</details>'
     css = '''<style id="fx-css">.fxl { display: grid; gap: 10px }
 .fx { border-radius: 14px; background: var(--panel); box-shadow: 0 1px 2px rgba(0,0,0,.08) } .fx-isnext { box-shadow: inset 0 0 0 2px var(--accent) }
@@ -148,4 +148,14 @@ def html_(st, names):
 .tipl small { display: block; color: var(--muted) } .tip-ok b { color: #1f8a4c } .tip-who { font-size: 11.5px; font-weight: 700; color: #1f8a4c }
 @media (min-width: 720px) { .fx-foes { grid-template-columns: 1fr 1fr } }
 </style>'''
-    return css + f'<div class="fxl">{cards}</div>'
+    # v6 (29 Nov Vincent): Chapter 10 Fodder & Gauntlet Check banner (collapsed by default)
+    try:
+        import json as _j
+        _fb = (_j.load(open('team/state.json')).get('fodder_banner') or {})
+    except Exception:
+        _fb = {}
+    banner = ''
+    if _fb:
+        _rows = ''.join(f'<li><b>{E(a)}</b> — {E(b)}</li>' for a, b in (_fb.get('rows') or []))
+        banner = f'<details class="fx fx-fodder"><summary class="fx-sum"><span class="fx-t"><b>{E(_fb.get("title") or "Chapter 10 Fodder & Gauntlet Check")}</b><span class="fchips"><span class="fchip">Chapter 10</span></span></span></summary><div class="fx-body"><ul class="ctr-b">{_rows}</ul></div></details>'
+    return css + f'<div class="fxl">{banner}{cards}</div>'

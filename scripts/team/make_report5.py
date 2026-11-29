@@ -689,8 +689,22 @@ except Exception:
     pass
 _SKIP_PN = set(_ST.get('skip_promote_n') or [])
 _CUSTOM_CARDS = (_ST.get('custom_cards') or {})
+_EVO_MERGE = (_ST.get('evo_merge') or {})
 # v2.1 (29 Nov Vincent): filter out any promo entry whose export # is on the skip list (e.g. #229 Magnemite)
 promo = [p for p in promo if p.get('n') not in _SKIP_PN]
+# v6 (29 Nov Vincent): dedupe pre-evo cards — if evo_merge maps X→Y, rewrite promo rows for X to use the Y custom build
+for _p in promo:
+    _pre = _p.get('owned') or _p.get('final')
+    _evo = _EVO_MERGE.get(_pre)
+    if not _evo: continue
+    _p['final'] = _evo
+    _cc = _CUSTOM_CARDS.get(_evo) or {}
+    if _cc.get('moves'): _p['moves'] = list(_cc['moves'])
+    if _cc.get('ability'): _p['ability'] = _cc['ability']
+    if _cc.get('nature'): _p['nature'] = _cc['nature']
+    if _cc.get('evs'): _p['evs_txt'] = _cc['evs']
+    if _cc.get('item'): _p['item'] = _cc['item']
+    if _cc.get('note'): _p['why'] = _cc['note']
 # v4 (29 Nov Vincent): state.custom_cards OVERRIDES moves/ability/nature/evs/item on any matching promo entry (final or owned),
 # preserving the promo slot (so no duplicate cards)
 for _p in promo:

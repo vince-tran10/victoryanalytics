@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 429,
- "run": 443,
- "final": 447,
+ "roster": 430,
+ "run": 444,
+ "final": 448,
  "done": [
   "aelita",
   "amanda",
@@ -990,6 +990,7 @@
   "Alomomola",
   "Azumarill",
   "Clodsire",
+  "Crawdaunt",
   "Florges",
   "Froslass (Aevian Form)",
   "Gallade",
@@ -998,16 +999,22 @@
   "Golurk",
   "Lapras (Aevian Form)",
   "Mandibuzz",
+  "Mismagius (Aevian Form)",
   "Muk (Alolan Form)",
   "Musharna (Aevian Form)",
   "Paras (Aevian Form)",
   "Phione",
+  "Rampardos",
   "Rhydon",
   "Roserade (Aevian Form)",
   "Scrafty",
+  "Slowbro",
+  "Slowking",
   "Slowking (Galarian Form)",
+  "Solrock (Solrock Dominant Fusion)",
   "Swampert",
   "Sylveon",
+  "Torterra",
   "Whiscash",
   "Zoroark (Hisuian Form)"
  ],
@@ -1018,23 +1025,12 @@
  ],
  "build_cards_for": [],
  "overflow_force": [
-  "Camerupt",
-  "Clawitzer",
-  "Crawdaunt",
-  "Mismagius (Aevian Form)",
-  "Palossand",
-  "Rampardos",
-  "Slowking",
-  "Torterra",
-  "Tsareena",
-  "Vaporeon",
   "Deerling",
-  "Scolipede",
   "Geodude",
   "Fomantis",
-  "Dachsbun",
-  "Cyclizar",
-  "Miltank"
+  "Miltank",
+  "Camerupt",
+  "Vaporeon"
  ],
  "boss_bars": {
   "clown": [
@@ -1294,58 +1290,6 @@
    ],
    "note": "Fast Dragon/Flying with Tailwind utility"
   },
-  "Inkay": {
-   "ability": "Contrary",
-   "nature": "Adamant",
-   "evs": "252 Atk / 252 HP / 4 SpD",
-   "item": "Black Glasses",
-   "moves": [
-    "Superpower",
-    "Foul Play",
-    "Topsy-Turvy",
-    "Protect"
-   ],
-   "note": "Malamar prep; keep ONLY #479"
-  },
-  "Impidimp": {
-   "ability": "Frisk",
-   "nature": "Adamant",
-   "evs": "252 Atk / 252 HP / 4 SpD",
-   "item": "Black Glasses",
-   "moves": [
-    "Play Rough",
-    "Spirit Break",
-    "Sucker Punch",
-    "Reflect"
-   ],
-   "note": "Grimmsnarl prep"
-  },
-  "Girafarig": {
-   "ability": "Armor Tail",
-   "nature": "Modest",
-   "evs": "252 HP / 252 SpA / 4 Def",
-   "item": "Twisted Spoon",
-   "moves": [
-    "Hyper Voice",
-    "Twin Beam",
-    "Baton Pass",
-    "Protect"
-   ],
-   "note": "Farigiraf prep"
-  },
-  "Starly": {
-   "ability": "Intimidate",
-   "nature": "Adamant",
-   "evs": "252 Atk / 252 Spe / 4 HP",
-   "item": "Sharp Beak",
-   "moves": [
-    "Close Combat",
-    "Brave Bird",
-    "Double-Edge",
-    "Protect"
-   ],
-   "note": "Between chapters (Lv 5 low priority)"
-  },
   "Clodsire": {
    "ability": "Unaware",
    "nature": "Careful",
@@ -1412,5 +1356,81 @@
   "Starly",
   "Clodsire",
   "Phione"
- ]
+ ],
+ "evo_merge": {
+  "Starly": "Staraptor",
+  "Impidimp": "Grimmsnarl",
+  "Girafarig": "Farigiraf",
+  "Inkay": "Malamar"
+ },
+ "tier_overrides_ch10": {
+  "S_pokemon": [
+   "Ninetales (Alolan Form)",
+   "Talonflame",
+   "Arcanine (Hisuian Form)",
+   "Meowscarada",
+   "Grimmsnarl",
+   "Ribombee",
+   "Slowking (Galarian Form)"
+  ],
+  "S_aevian": [
+   "Toxtricity (Aevian Form)",
+   "Froslass (Aevian Form)",
+   "Lapras (Aevian Form)",
+   "Bronzong (Aevian Form)",
+   "Glalie (Aevian Form)",
+   "Golisopod (Aevian Form)"
+  ],
+  "S_crest": [
+   "Whiscash",
+   "Phione",
+   "Furret",
+   "Zoroark"
+  ]
+ },
+ "items_locked": [
+  "Choice Band",
+  "Choice Specs",
+  "Choice Scarf",
+  "Leftovers",
+  "Life Orb"
+ ],
+ "items_mega_tracker": [
+  "Chandelurite",
+  "Houndoominite",
+  "Meowsticite",
+  "Scolipite",
+  "Garbodornite",
+  "Banettite",
+  "Heracronite"
+ ],
+ "items_z_tracker": [
+  "Buginium-Z",
+  "Normalium-Z",
+  "Aloraichium-Z",
+  "Poisonium-Z",
+  "Grassium-Z"
+ ],
+ "crests_ch9_buyable": [
+  "Meganium Crest",
+  "Luxray Crest",
+  "Druddigon Crest"
+ ],
+ "fodder_banner": {
+  "title": "Chapter 10 Fodder & Gauntlet Check",
+  "rows": [
+   [
+    "Turn-1 OHKO & Spread Sweep",
+    "Ninetales-A spread Blizzard · Meowscarada 226 Spe Flower Trick/Knock Off · Talonflame priority Acrobatics — clears 2v2 and 1v1 trainers before they move"
+   ],
+   [
+    "Zero-Recoil Sustain",
+    "Arcanine-H Rock Head (no Head Smash / Flare Blitz recoil) · Furret Crest free Substitute — no potion/center spam between gauntlet fights"
+   ],
+   [
+    "Priority Cleanup",
+    "Talonflame +1 Gale Wings · Arcanine-H +2 Extreme Speed — picks off Focus Sash / Sturdy / weakened foes cleanly"
+   ]
+  ]
+ }
 }

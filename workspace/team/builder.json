@@ -13,6 +13,26 @@
    "rec": "Toxtricity (Aevian Form)",
    "cands": [
     {
+     "name": "Arcanine (Hisuian Form)",
+     "tier": "S",
+     "stats": [
+      "Outspeeds 85%",
+      "Takes 2 hits to KO",
+      "Resists 7 types",
+      "Weak to 4 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Intimidate",
+      "Priority: Extreme Speed"
+     ],
+     "sid": "ARCANINE",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
      "name": "Toxtricity (Aevian Form)",
      "tier": "S",
      "stats": [
@@ -53,47 +73,8 @@
      ]
     },
     {
-     "name": "Veluza (Aevian Form)",
-     "tier": "A",
-     "stats": [
-      "Outspeeds 91%",
-      "Takes 2 hits to KO",
-      "Resists 5 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [],
-     "sid": "VELUZA",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Extreme Speed"
-     ]
-    },
-    {
-     "name": "Arcanine (Hisuian Form)",
-     "tier": "A",
-     "stats": [
-      "Outspeeds 85%",
-      "Takes 2 hits to KO",
-      "Resists 7 types",
-      "Weak to 4 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Intimidate",
-      "Priority: Extreme Speed"
-     ],
-     "sid": "ARCANINE",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": []
-    },
-    {
      "name": "Talonflame",
-     "tier": "A",
+     "tier": "S",
      "stats": [
       "Outspeeds 96%",
       "Takes 2 hits to KO",
@@ -111,6 +92,47 @@
      "teach": [
       "Quick Attack"
      ]
+    },
+    {
+     "name": "Furret",
+     "tier": "S",
+     "stats": [
+      "Outspeeds 85%",
+      "Takes 2 hits to KO",
+      "Resists 1 type",
+      "Weak to 1 type",
+      "Single target only"
+     ],
+     "tools": [
+      "Redirection: Follow Me",
+      "Support: Helping Hand"
+     ],
+     "sid": "FURRET",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Sucker Punch"
+     ]
+    },
+    {
+     "name": "Veluza (Aevian Form)",
+     "tier": "A",
+     "stats": [
+      "Outspeeds 91%",
+      "Takes 2 hits to KO",
+      "Resists 5 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [],
+     "sid": "VELUZA",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Extreme Speed"
+     ]
     }
    ]
   },
@@ -118,9 +140,84 @@
    "slot": 2,
    "title": "Core 2 · Doubles lead",
    "pick": "Amoonguss",
-   "rec": "Leavanny (Aevian Form)",
+   "rec": "Grimmsnarl",
    "why": [],
    "cands": [
+    {
+     "name": "Arcanine (Hisuian Form)",
+     "tier": "S",
+     "stats": [
+      "3 of 4 weak to Water/Ground",
+      "Resists 7 types",
+      "Weak to 4 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Intimidate",
+      "Priority: Extreme Speed"
+     ],
+     "sid": "ARCANINE",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Furret",
+     "tier": "S",
+     "stats": [
+      "Resists 1 type",
+      "Weak to 1 type",
+      "Single target only"
+     ],
+     "tools": [
+      "Follow Me",
+      "Support: Helping Hand"
+     ],
+     "sid": "FURRET",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Grimmsnarl",
+     "tier": "S",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Screens: Reflect",
+      "Priority: Sucker Punch"
+     ],
+     "sid": "GRIMMSNARL",
+     "form": "0",
+     "pick": false,
+     "rec": true,
+     "teach": [
+      "Fake Out"
+     ]
+    },
+    {
+     "name": "Talonflame",
+     "tier": "S",
+     "stats": [
+      "3 of 4 weak to Water",
+      "Resists 7 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Tailwind"
+     ],
+     "sid": "TALONFLAME",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
     {
      "name": "Leavanny (Aevian Form)",
      "tier": "A",
@@ -136,7 +233,7 @@
      "sid": "LEAVANNY",
      "form": "1",
      "pick": false,
-     "rec": true,
+     "rec": false,
      "teach": [
       "Rage Powder"
      ]
@@ -160,25 +257,6 @@
      "teach": [
       "Tailwind"
      ]
-    },
-    {
-     "name": "Arcanine (Hisuian Form)",
-     "tier": "A",
-     "stats": [
-      "3 of 4 weak to Water/Ground",
-      "Resists 7 types",
-      "Weak to 4 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Intimidate",
-      "Priority: Extreme Speed"
-     ],
-     "sid": "ARCANINE",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": []
     },
     {
      "name": "Noivern",
@@ -234,44 +312,6 @@
      "teach": [
       "Follow Me"
      ]
-    },
-    {
-     "name": "Grimmsnarl",
-     "tier": "A",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Screens: Reflect",
-      "Priority: Sucker Punch"
-     ],
-     "sid": "GRIMMSNARL",
-     "form": "0",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Fake Out"
-     ]
-    },
-    {
-     "name": "Talonflame",
-     "tier": "A",
-     "stats": [
-      "3 of 4 weak to Water",
-      "Resists 7 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Tailwind"
-     ],
-     "sid": "TALONFLAME",
-     "form": "0",
-     "pick": false,
-     "rec": false,
-     "teach": []
     },
     {
      "name": "Staraptor",
@@ -339,6 +379,28 @@
      ]
     },
     {
+     "name": "Lapras (Aevian Form)",
+     "tier": "S",
+     "stats": [
+      "3 of 4 weak to Water",
+      "Resists 5 types",
+      "Weak to 7 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Status: Thunder Wave",
+      "Setup: Dragon Dance"
+     ],
+     "sid": "LAPRAS",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Roar",
+      "Teleport"
+     ]
+    },
+    {
      "name": "Glalie (Aevian Form)",
      "tier": "S",
      "stats": [
@@ -392,28 +454,6 @@
      "rec": false,
      "teach": [
       "Roar"
-     ]
-    },
-    {
-     "name": "Lapras (Aevian Form)",
-     "tier": "A",
-     "stats": [
-      "3 of 4 weak to Water",
-      "Resists 5 types",
-      "Weak to 7 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Status: Thunder Wave",
-      "Setup: Dragon Dance"
-     ],
-     "sid": "LAPRAS",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Roar",
-      "Teleport"
      ]
     },
     {
@@ -500,6 +540,103 @@
      ]
     },
     {
+     "name": "Ninetales (Alolan Form)",
+     "tier": "S",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 4 types"
+     ],
+     "tools": [
+      "Spread: Blizzard",
+      "Screens: Aurora Veil"
+     ],
+     "sid": "NINETALES",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Nasty Plot"
+     ]
+    },
+    {
+     "name": "Ribombee",
+     "tier": "S",
+     "stats": [
+      "Resists 6 types",
+      "Weak to 5 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Support: Pollen Puff"
+     ],
+     "sid": "RIBOMBEE",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Quiver Dance"
+     ]
+    },
+    {
+     "name": "Lapras (Aevian Form)",
+     "tier": "S",
+     "stats": [
+      "3 of 4 weak to Ground",
+      "Resists 5 types",
+      "Weak to 7 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Dragon Dance (+1/+1)",
+      "Status: Thunder Wave"
+     ],
+     "sid": "LAPRAS",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Furret",
+     "tier": "S",
+     "stats": [
+      "Resists 1 type",
+      "Weak to 1 type",
+      "Single target only"
+     ],
+     "tools": [
+      "Redirection: Follow Me",
+      "Support: Helping Hand"
+     ],
+     "sid": "FURRET",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Tidy Up"
+     ]
+    },
+    {
+     "name": "Grimmsnarl",
+     "tier": "S",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Priority: Sucker Punch (+0.8)",
+      "Screens: Reflect"
+     ],
+     "sid": "GRIMMSNARL",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Bulk Up"
+     ]
+    },
+    {
      "name": "Musharna (Aevian Form)",
      "tier": "S",
      "stats": [
@@ -534,6 +671,24 @@
      "teach": []
     },
     {
+     "name": "Arcanine (Hisuian Form)",
+     "tier": "S",
+     "stats": [
+      "3 of 4 weak to Ground",
+      "Resists 7 types",
+      "Weak to 4 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Priority: Extreme Speed (+0.8)"
+     ],
+     "sid": "ARCANINE",
+     "form": "1",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
      "name": "Hariyama",
      "tier": "A",
      "stats": [
@@ -551,25 +706,6 @@
      "rec": false,
      "teach": [
       "Belly Drum"
-     ]
-    },
-    {
-     "name": "Ninetales (Alolan Form)",
-     "tier": "A",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 4 types"
-     ],
-     "tools": [
-      "Spread: Blizzard",
-      "Screens: Aurora Veil"
-     ],
-     "sid": "NINETALES",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Nasty Plot"
      ]
     },
     {
@@ -661,25 +797,6 @@
      "teach": []
     },
     {
-     "name": "Lapras (Aevian Form)",
-     "tier": "A",
-     "stats": [
-      "3 of 4 weak to Ground",
-      "Resists 5 types",
-      "Weak to 7 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Dragon Dance (+1/+1)",
-      "Status: Thunder Wave"
-     ],
-     "sid": "LAPRAS",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": []
-    },
-    {
      "name": "Frosmoth",
      "tier": "A",
      "stats": [
@@ -696,26 +813,6 @@
      "pick": false,
      "rec": false,
      "teach": []
-    },
-    {
-     "name": "Grimmsnarl",
-     "tier": "A",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Priority: Sucker Punch (+0.8)",
-      "Screens: Reflect"
-     ],
-     "sid": "GRIMMSNARL",
-     "form": "0",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Bulk Up"
-     ]
     },
     {
      "name": "Muk (Alolan Form)",
@@ -738,24 +835,6 @@
      "teach": [
       "Curse"
      ]
-    },
-    {
-     "name": "Arcanine (Hisuian Form)",
-     "tier": "A",
-     "stats": [
-      "3 of 4 weak to Ground",
-      "Resists 7 types",
-      "Weak to 4 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Priority: Extreme Speed (+0.8)"
-     ],
-     "sid": "ARCANINE",
-     "form": "1",
-     "pick": false,
-     "rec": false,
-     "teach": []
     }
    ]
   }
@@ -8090,31 +8169,29 @@
     ]
    },
    {
-    "name": "Arcanine-Hisui",
-    "tier": "A",
-    "score": 1.75,
+    "name": "Phione",
+    "tier": "S",
+    "score": 2.25,
     "why": [
-     "Resists your weaknesses: Fire, Ice, Flying",
-     "You resist its weaknesses: Fighting, Ground",
-     "Shared weaknesses: Water"
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Water, Ice",
+     "You resist its weaknesses: Electric"
     ]
    },
    {
-    "name": "Ampharos-Aevian",
+    "name": "Furret",
     "tier": "S",
-    "score": 1.5,
+    "score": 2.0,
     "why": [
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Ice, Flying",
-     "You resist its weaknesses: Fighting, Ground",
-     "Shared weaknesses: Fire"
+     "Furret's redirection buys Golisopod-Aevian its setup turn",
+     "You resist its weaknesses: Fighting"
     ]
    }
   ],
   "Slowking-Galar": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 5.0,
     "why": [
      "Slowking-Galar switches in on Fighting, Poison hits aimed at Meowscarada and heals on the way out",
@@ -8164,7 +8241,7 @@
    },
    {
     "name": "Ninetales-Alola",
-    "tier": "A",
+    "tier": "S",
     "score": 2.25,
     "why": [
      "Speed split: Ninetales-Alola moves first, Farigiraf is the bulky one",
@@ -8221,7 +8298,7 @@
   "Toxtricity-Aevian": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 4.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8306,7 +8383,7 @@
    },
    {
     "name": "Talonflame",
-    "tier": "A",
+    "tier": "S",
     "score": 2.0,
     "why": [
      "Speed split: Talonflame moves first, Clefable is the bulky one",
@@ -8319,7 +8396,7 @@
   "Veluza-Aevian": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 3.0,
     "why": [
      "Resists your weaknesses: Electric, Ground",
@@ -8424,7 +8501,7 @@
    },
    {
     "name": "Lapras-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 2.75,
     "why": [
      "Lapras-Aevian's sleep gives Leavanny-Aevian free turns",
@@ -8449,7 +8526,7 @@
   "Chandelure": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 5.25,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8470,7 +8547,7 @@
    },
    {
     "name": "Grimmsnarl",
-    "tier": "A",
+    "tier": "S",
     "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8482,12 +8559,23 @@
   "Staraptor": [
    {
     "name": "Lapras-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 2.5,
     "why": [
      "Lapras-Aevian's sleep takes a foe out for Staraptor",
      "Speed split: Staraptor moves first, Lapras-Aevian is the bulky one",
      "You resist its weaknesses: Grass, Ground, Bug, Ghost"
+    ]
+   },
+   {
+    "name": "Whiscash",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Speed split: Staraptor moves first, Whiscash is the bulky one",
+     "Resists your weaknesses: Electric, Rock",
+     "You resist its weaknesses: Grass",
+     "Whiscash's Earthquake can't hurt Staraptor"
     ]
    },
    {
@@ -8500,27 +8588,27 @@
      "You resist its weaknesses: Bug",
      "Used together in the real meta"
     ]
-   },
-   {
-    "name": "Slowking-Galar",
-    "tier": "S",
-    "score": 1.5,
-    "why": [
-     "Speed split: Staraptor moves first, Slowking-Galar is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "You resist its weaknesses: Ground, Ghost"
-    ]
    }
   ],
   "Drapion-Aevian": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 2.25,
     "why": [
      "Resists your weaknesses: Ground, Psychic",
      "You resist its weaknesses: Ice, Poison, Bug, Fairy",
      "Shared weaknesses: Fire"
+    ]
+   },
+   {
+    "name": "Froslass-Aevian",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Ground, Steel",
+     "You resist its weaknesses: Poison, Bug"
     ]
    },
    {
@@ -8531,17 +8619,6 @@
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Psychic",
      "You resist its weaknesses: Bug, Fairy"
-    ]
-   },
-   {
-    "name": "Farigiraf",
-    "tier": "A",
-    "score": 1.5,
-    "why": [
-     "Speed split: Drapion-Aevian moves first, Farigiraf is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Psychic",
-     "You resist its weaknesses: Bug"
     ]
    }
   ],
@@ -8602,7 +8679,7 @@
    },
    {
     "name": "Grimmsnarl",
-    "tier": "A",
+    "tier": "S",
     "score": 1.5,
     "why": [
      "You resist its weaknesses: Poison",
@@ -8613,7 +8690,7 @@
   "Palossand-Aevian (Fiery)": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 5.5,
     "why": [
      "Speed split: Meowscarada moves first, Palossand-Aevian (Fiery) is the bulky one",
@@ -8635,7 +8712,7 @@
    },
    {
     "name": "Grimmsnarl",
-    "tier": "A",
+    "tier": "S",
     "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8678,7 +8755,7 @@
   "Flamigo": [
    {
     "name": "Lapras-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 3.25,
     "why": [
      "Lapras-Aevian's sleep takes a foe out for Flamigo",
@@ -8732,7 +8809,7 @@
    },
    {
     "name": "Lapras-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 2.75,
     "why": [
      "Lapras-Aevian's sleep takes a foe out for Noivern",
@@ -8811,10 +8888,48 @@
     ]
    }
   ],
+  "Ribombee": [
+   {
+    "name": "Lapras-Aevian",
+    "tier": "S",
+    "score": 3.5,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Ribombee",
+     "Speed split: Ribombee moves first, Lapras-Aevian is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Poison, Flying",
+     "You resist its weaknesses: Grass, Ground, Bug, Dark",
+     "Shared weaknesses: Steel"
+    ]
+   },
+   {
+    "name": "Revavroom",
+    "tier": "A",
+    "score": 3.0,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Poison, Flying, Rock, Steel",
+     "You resist its weaknesses: Ground",
+     "Shared weaknesses: Fire",
+     "Used together in the real meta"
+    ]
+   },
+   {
+    "name": "Whiscash",
+    "tier": "S",
+    "score": 3.0,
+    "why": [
+     "Speed split: Ribombee moves first, Whiscash is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Poison, Rock, Steel",
+     "You resist its weaknesses: Grass"
+    ]
+   }
+  ],
   "Gallade": [
    {
     "name": "Arcanine-Hisui",
-    "tier": "A",
+    "tier": "S",
     "score": 2.0,
     "why": [
      "Resists your weaknesses: Flying, Fairy",
@@ -8845,7 +8960,7 @@
   "Palossand-Aevian (Icy)": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 2.75,
     "why": [
      "Speed split: Meowscarada moves first, Palossand-Aevian (Icy) is the bulky one",
@@ -8866,15 +8981,12 @@
     ]
    },
    {
-    "name": "Musharna-Aevian",
+    "name": "Whiscash",
     "tier": "S",
-    "score": 1.25,
+    "score": 1.75,
     "why": [
-     "Musharna-Aevian's sleep takes a foe out for Palossand-Aevian (Icy)",
      "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Ghost, Dark",
-     "You resist its weaknesses: Poison",
-     "Shared weaknesses: Steel"
+     "Resists your weaknesses: Fire, Rock, Steel"
     ]
    }
   ],
@@ -8892,6 +9004,16 @@
     ]
    },
    {
+    "name": "Whiscash",
+    "tier": "S",
+    "score": 2.5,
+    "why": [
+     "Speed split: Ninetales-Alola moves first, Whiscash is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Poison, Rock, Steel"
+    ]
+   },
+   {
     "name": "Farigiraf",
     "tier": "A",
     "score": 2.25,
@@ -8900,30 +9022,27 @@
      "You resist its weaknesses: Bug, Dark",
      "Used together in the real meta"
     ]
-   },
-   {
-    "name": "Lapras-Aevian",
-    "tier": "A",
-    "score": 2.0,
-    "why": [
-     "Lapras-Aevian's sleep takes a foe out for Ninetales-Alola",
-     "Speed split: Ninetales-Alola moves first, Lapras-Aevian is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fire, Poison",
-     "You resist its weaknesses: Bug, Dark",
-     "Shared weaknesses: Steel"
-    ]
    }
   ],
   "Arcanine-Hisui": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 3.25,
     "why": [
      "Resists your weaknesses: Water, Ground",
      "You resist its weaknesses: Fire, Ice, Poison, Flying, Bug, Fairy",
      "Shared weaknesses: Fighting"
+    ]
+   },
+   {
+    "name": "Froslass-Aevian",
+    "tier": "S",
+    "score": 2.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Water, Ground",
+     "You resist its weaknesses: Poison, Flying, Bug"
     ]
    },
    {
@@ -8934,22 +9053,12 @@
      "Resists your weaknesses: Fighting, Ground",
      "You resist its weaknesses: Ice, Flying, Fairy"
     ]
-   },
-   {
-    "name": "Leavanny-Aevian",
-    "tier": "A",
-    "score": 2.25,
-    "why": [
-     "Resists your weaknesses: Water, Fighting, Ground",
-     "You resist its weaknesses: Ice, Flying, Fairy",
-     "Shared weaknesses: Rock"
-    ]
    }
   ],
   "Lapras-Aevian": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 3.75,
     "why": [
      "Lapras-Aevian's sleep takes a foe out for Meowscarada",
@@ -8960,6 +9069,19 @@
     ]
    },
    {
+    "name": "Ribombee",
+    "tier": "S",
+    "score": 3.5,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Ribombee",
+     "Speed split: Ribombee moves first, Lapras-Aevian is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Grass, Ground, Bug, Dark",
+     "You resist its weaknesses: Fire, Poison, Flying",
+     "Shared weaknesses: Steel"
+    ]
+   },
+   {
     "name": "Flamigo",
     "tier": "A",
     "score": 3.25,
@@ -8967,17 +9089,6 @@
      "Lapras-Aevian's sleep takes a foe out for Flamigo",
      "Resists your weaknesses: Grass, Ground, Bug, Dark",
      "You resist its weaknesses: Flying, Psychic"
-    ]
-   },
-   {
-    "name": "Leavanny-Aevian",
-    "tier": "A",
-    "score": 2.75,
-    "why": [
-     "Lapras-Aevian's sleep gives Leavanny-Aevian free turns",
-     "Speed split: Leavanny-Aevian moves first, Lapras-Aevian is the bulky one",
-     "Resists your weaknesses: Water, Grass, Ground",
-     "You resist its weaknesses: Flying"
     ]
    }
   ],
@@ -8995,7 +9106,7 @@
    },
    {
     "name": "Lapras-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 2.25,
     "why": [
      "Lapras-Aevian's sleep takes a foe out for Hariyama",
@@ -9017,8 +9128,18 @@
   ],
   "Frosmoth": [
    {
+    "name": "Whiscash",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fire, Rock, Steel",
+     "You resist its weaknesses: Grass"
+    ]
+   },
+   {
     "name": "Lapras-Aevian",
-    "tier": "A",
+    "tier": "S",
     "score": 2.0,
     "why": [
      "Lapras-Aevian's sleep gives Frosmoth free turns",
@@ -9038,23 +9159,81 @@
      "You resist its weaknesses: Ground",
      "Shared weaknesses: Fire"
     ]
+   }
+  ],
+  "Whiscash": [
+   {
+    "name": "Ribombee",
+    "tier": "S",
+    "score": 3.0,
+    "why": [
+     "Speed split: Ribombee moves first, Whiscash is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Grass",
+     "You resist its weaknesses: Fire, Poison, Rock, Steel"
+    ]
    },
    {
-    "name": "Talonflame",
+    "name": "Ninetales-Alola",
+    "tier": "S",
+    "score": 2.5,
+    "why": [
+     "Speed split: Ninetales-Alola moves first, Whiscash is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "You resist its weaknesses: Fire, Poison, Rock, Steel"
+    ]
+   },
+   {
+    "name": "Staraptor",
     "tier": "A",
-    "score": 1.5,
+    "score": 2.25,
+    "why": [
+     "Speed split: Staraptor moves first, Whiscash is the bulky one",
+     "Resists your weaknesses: Grass",
+     "You resist its weaknesses: Electric, Rock",
+     "Whiscash's Earthquake can't hurt Staraptor"
+    ]
+   }
+  ],
+  "Froslass-Aevian": [
+   {
+    "name": "Arcanine-Hisui",
+    "tier": "S",
+    "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fire, Steel",
-     "Shared weaknesses: Rock",
-     "Used together in the real meta"
+     "Resists your weaknesses: Poison, Flying, Bug",
+     "You resist its weaknesses: Water, Ground"
+    ]
+   },
+   {
+    "name": "Lapras-Aevian",
+    "tier": "S",
+    "score": 2.5,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Froslass-Aevian",
+     "Speed split: Froslass-Aevian moves first, Lapras-Aevian is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Poison, Flying",
+     "You resist its weaknesses: Water, Ground, Steel",
+     "Shared weaknesses: Bug"
+    ]
+   },
+   {
+    "name": "Drapion-Aevian",
+    "tier": "A",
+    "score": 2.25,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Poison, Bug",
+     "You resist its weaknesses: Ground, Steel"
     ]
    }
   ],
   "Talonflame": [
    {
     "name": "Meowscarada",
-    "tier": "A",
+    "tier": "S",
     "score": 3.0,
     "why": [
      "Resists your weaknesses: Water, Electric",
@@ -9072,14 +9251,78 @@
     ]
    },
    {
+    "name": "Whiscash",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Speed split: Talonflame moves first, Whiscash is the bulky one",
+     "Resists your weaknesses: Electric, Rock",
+     "You resist its weaknesses: Grass",
+     "Whiscash's Earthquake can't hurt Talonflame"
+    ]
+   }
+  ],
+  "Phione": [
+   {
+    "name": "Golisopod-Aevian",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Electric",
+     "You resist its weaknesses: Fire, Water, Ice"
+    ]
+   },
+   {
+    "name": "Meowscarada",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Electric, Grass",
+     "You resist its weaknesses: Fire, Ice"
+    ]
+   },
+   {
+    "name": "Glalie-Aevian",
+    "tier": "S",
+    "score": 1.75,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Electric",
+     "You resist its weaknesses: Ice, Steel"
+    ]
+   }
+  ],
+  "Furret": [
+   {
     "name": "Slowking-Galar",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Furret draws attacks so Slowking-Galar attacks freely",
+     "Slowking-Galar switches in on Fighting hits aimed at Furret and heals on the way out",
+     "Resists your weaknesses: Fighting",
+     "You resist its weaknesses: Ghost"
+    ]
+   },
+   {
+    "name": "Lapras-Aevian",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Furret's redirection buys Lapras-Aevian its setup turn",
+     "Lapras-Aevian's sleep takes a foe out for Furret",
+     "You resist its weaknesses: Ghost"
+    ]
+   },
+   {
+    "name": "Golisopod-Aevian",
     "tier": "S",
     "score": 2.0,
     "why": [
-     "Speed split: Talonflame moves first, Slowking-Galar is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "You resist its weaknesses: Ground",
-     "Used together in the real meta"
+     "Furret's redirection buys Golisopod-Aevian its setup turn",
+     "Resists your weaknesses: Fighting"
     ]
    }
   ]

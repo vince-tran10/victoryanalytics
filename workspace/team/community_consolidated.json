@@ -13,6 +13,19 @@
   "rating": 0.93
  },
  {
+  "name": "Toxtricity-A",
+  "sid": "TOXTRICITY",
+  "form": "2",
+  "l1": "A-",
+  "l2": "A",
+  "net": 4,
+  "t0": "S",
+  "m0": 0.66,
+  "t1": "S",
+  "m1": 0.67,
+  "rating": 0.67
+ },
+ {
   "name": "Glalie-A",
   "sid": "GLALIE",
   "form": "1",
@@ -26,6 +39,32 @@
   "rating": 0.73
  },
  {
+  "name": "Lapras-A",
+  "sid": "LAPRAS",
+  "form": "1",
+  "l1": "S+++",
+  "l2": "Supreme",
+  "net": 1,
+  "t0": "A",
+  "m0": 0.7,
+  "t1": "S",
+  "m1": 0.86,
+  "rating": 0.86
+ },
+ {
+  "name": "Froslass-A",
+  "sid": "FROSLASS",
+  "form": "1",
+  "l1": "S+",
+  "l2": "Supreme",
+  "net": 2,
+  "t0": "A",
+  "m0": 0.74,
+  "t1": "S",
+  "m1": 0.85,
+  "rating": 0.85
+ },
+ {
   "name": "Musharna-A",
   "sid": "MUSHARNA",
   "form": "1",
@@ -37,19 +76,6 @@
   "t1": "S",
   "m1": 0.72,
   "rating": 0.72
- },
- {
-  "name": "Toxtricity-A",
-  "sid": "TOXTRICITY",
-  "form": "2",
-  "l1": "A-",
-  "l2": "A",
-  "net": 4,
-  "t0": "S",
-  "m0": 0.66,
-  "t1": "S",
-  "m1": 0.67,
-  "rating": 0.67
  },
  {
   "name": "Ampharos-A",
@@ -102,19 +128,6 @@
   "t1": "A",
   "m1": 0.73,
   "rating": 0.73
- },
- {
-  "name": "Lapras-A",
-  "sid": "LAPRAS",
-  "form": "1",
-  "l1": "S+++",
-  "l2": "Supreme",
-  "net": 1,
-  "t0": "A",
-  "m0": 0.7,
-  "t1": "A",
-  "m1": 0.86,
-  "rating": 0.86
  },
  {
   "name": "Palossand-A Icy",
@@ -193,19 +206,6 @@
   "t1": "C",
   "m1": 0.47,
   "rating": 0.47
- },
- {
-  "name": "Froslass-A",
-  "sid": "FROSLASS",
-  "form": "1",
-  "l1": "S+",
-  "l2": "Supreme",
-  "net": 2,
-  "t0": "A",
-  "m0": 0.74,
-  "t1": "C",
-  "m1": 0.85,
-  "rating": 0.85
  },
  {
   "name": "Palossand-A Rocky",

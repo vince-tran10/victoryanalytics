@@ -123,6 +123,32 @@ css = '''<style id="comm-css">
 .ds-pc { list-style: none; padding-left: 0; margin: 4px 0 8px; display: grid; gap: 3px; font-size: 13px } .ds-pc li { display: flex; gap: 6px }
 .pc-up b { color: #1f8a4c } .pc-dn b { color: #b3261e } .pc-nt b { color: var(--muted) }
 </style>'''
+# v6 (29 Nov Vincent): Rejuvenation Strategic Ruleset & Meta Playbook — baked in so the engine never needs live Reddit access
+_RJ_CORE = [
+    ('Multi-bar boss shield mechanics', 'N shields = N+1 full HP bars; overflow damage never carries past a shield break. Breaking a shield often triggers +1 to +3 omniboosts, weather/terrain shifts, or form swaps (Clown Caricature: Giratina → Pidgey → +1 Blacephalon → Wonder Guard Porygon-Z). NEVER waste a one-time Gem or high-recoil nuke on a boss at 15% HP before a break.'),
+    ('Field effects rule everything (1.3×–2.0× multipliers + type overrides)', 'Dark Crystal Cavern: Dark/Ghost + Beams ×1.5. Bewitched Woods: Grass/Mystical Fire/Spirit Break ×1.5, Beams ×1.4, Dark/Fairy ×1.3, Fairy super-effective on Steel. Use Snow Warning to overwrite Rain, or Earthquake to turn Dark Crystal Cavern into Cave.'),
+    ('Custom Crests overhaul viability', 'Furret Crest = entry Substitute + Follow Me / Baton Pass. Whiscash Crest = Grass immunity + Atk boost. Phione Crest = +50% defenses + Aqua Ring. Zoroark Crest = copies ally ability + STAB. Typhlosion Crest = SpA-based contact moves hit twice.'),
+    ('AI exploitation (immunities & spread bait)', 'Rejuvenation AI aggressively clicks super-effective moves and switches into predictable immunities (Storm Drain, Flash Fire, Levitate, Water Absorb, Sap Sipper, Ghost/Fairy/Ground immunities). Use that for free pivots and setup turns.'),
+    ('Universal Protect rule', 'Boss shield breaks punish over-extension; Doubles fights feature heavy spread damage and Fake Out. 4th-slot Protect is mandatory on almost every party member — also solo-wins Toxic Orb / status stalls like Clown Caricature\'s Porygon-Z.'),
+]
+_RJ_SINGLES = [
+    ('Tempo + screen/redirect enablers over passive stall', 'Pure defensive stall loses to shield-break omniboosts. Lead with a fast screen/weather setter (Light Clay Ninetales-A Aurora Veil) or Furret Crest Substitute redirection to create safe snowball windows (Torch Song Toxtricity-A).'),
+    ('Shield-breakers & boost bypassers', 'Flower Trick (always crits, ignores +6 Def / Cotton Guard). Knock Off (×1.5 + strips Magical Seeds / Berries / Focus Sash). Clodsire Unaware. Malamar Contrary / Topsy-Turvy.'),
+    ('Speed control + layered priority', 'Bosses often outspeed after shield breaks. Pair +1 Gale Wings Tailwind (Talonflame) with priority finishers (Arcanine-H +2 Extreme Speed, Talonflame Acrobatics).'),
+    ('Zero-recoil gauntlet efficiency', 'Back-to-back trainer gauntlets punish self-KO moves. Rock Head (recoilless Head Smash / Flare Blitz) and Regenerator preserve HP across multi-trainer stretches.'),
+]
+_RJ_DOUBLES = [
+    ('Turn-1 board control', 'Fast Aurora Veil / weather setter (Ninetales-A) + faster spread/utility partner (Meowscarada 226 Spe, or Furret Follow Me vs fast Fire/Steel leads). Spread Blizzard hits both foes without touching your partner.'),
+    ('Never use ally-hitting spread without immunity or Protect', 'Boomburst / Earthquake / Discharge / Surf hit allies. Click only when your partner is immune (Ghost / Telepathy / Levitate / Ground) or Protect-up.'),
+    ('Speed control wins Doubles', 'Raw Speed loses to Tailwind (Talonflame, Noivern) or Trick Room (Farigiraf with Armor Tail blocking Fake Out / priority).'),
+    ('Disruption & focus-fire discipline', 'In 2v2, double-target the biggest threat (weather setter, Helping Hand support, setup sweeper). Use Follow Me (Furret), Fake Out (Grimmsnarl), or Intimidate (Staraptor) to deny momentum.'),
+]
+def _rjcard(title, rows):
+    return f'<article class="plc"><h3>{E(title)}</h3><ul class="ctr-b">' + ''.join(f'<li><b>{E(a)}</b> {E(b)}</li>' for a,b in rows) + '</ul></article>'
+cards = (_rjcard('Rejuvenation core mechanics & boss rules', _RJ_CORE)
+         + _rjcard('Singles strategy principles', _RJ_SINGLES)
+         + _rjcard('Doubles strategy principles', _RJ_DOUBLES)
+         + cards)
 sec = (f'<section aria-labelledby="scomm">\n  <h2 id="scomm">Community</h2>\n{css}<div class="cgrid">{cards}</div>\n</section>\n')
 page = open(OUT, encoding='utf-8').read()
 page = re.sub(r'<section aria-labelledby="scomm">.*?</section>\s*', '', page, flags=re.S)

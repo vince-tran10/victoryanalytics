@@ -294,22 +294,22 @@
   }
  ],
  "main": [
-  "FIRE",
-  "DRAGON",
   "DARK",
-  "POISON"
+  "FIRE",
+  "POISON",
+  "DRAGON"
  ],
  "atk": {
-  "FIRE": [
-   "Giratina"
-  ],
-  "DRAGON": [
-   "Giratina"
-  ],
   "DARK": [
    "Giratina"
   ],
+  "FIRE": [
+   "Giratina"
+  ],
   "POISON": [
+   "Giratina"
+  ],
+  "DRAGON": [
    "Giratina"
   ]
  },
@@ -478,10 +478,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "FIRE": 2.0,
-    "DRAGON": 0.0,
     "DARK": 0.5,
-    "POISON": 2.0
+    "FIRE": 2.0,
+    "POISON": 2.0,
+    "DRAGON": 0.0
    },
    "rm": [
     0.5,
@@ -548,10 +548,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "FIRE": 2.0,
-    "DRAGON": 1.0,
     "DARK": 0.5,
-    "POISON": 2.0
+    "FIRE": 2.0,
+    "POISON": 2.0,
+    "DRAGON": 1.0
    },
    "rm": [
     0.5,
@@ -617,10 +617,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "FIRE": 1.0,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "POISON": 1.0
+    "FIRE": 1.0,
+    "POISON": 1.0,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -687,10 +687,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "FIRE": 0.5,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "POISON": 0.5
+    "FIRE": 0.5,
+    "POISON": 0.5,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -757,10 +757,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "FIRE": 0.5,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "POISON": 1.0
+    "FIRE": 0.5,
+    "POISON": 1.0,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -827,10 +827,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "FIRE": 0.25,
-    "DRAGON": 1.0,
     "DARK": 1.0,
-    "POISON": 0.5
+    "FIRE": 0.25,
+    "POISON": 0.5,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -1315,23 +1315,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Avalugg (Hisuian Form)",
-   "tier": "C",
-   "sid": "AVALUGG",
-   "form": "1",
-   "fit": 2.7,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Swampert",
    "tier": "C",
    "sid": "SWAMPERT",
@@ -1347,6 +1330,23 @@
    ],
    "in_six": false,
    "where": "Active"
+  },
+  {
+   "name": "Avalugg (Hisuian Form)",
+   "tier": "C",
+   "sid": "AVALUGG",
+   "form": "1",
+   "fit": 2.7,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
   },
   {
    "name": "Carbink",
@@ -1519,6 +1519,23 @@
    "where": "Active"
   },
   {
+   "name": "Clodsire",
+   "tier": "B",
+   "sid": "CLODSIRE",
+   "form": "0",
+   "fit": 1.1,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Lapras (Aevian Form)",
    "tier": "A",
    "sid": "LAPRAS",
@@ -1587,9 +1604,9 @@
    "where": "Active"
   },
   {
-   "name": "Magmar",
+   "name": "Alomomola",
    "tier": "C",
-   "sid": "MAGMAR",
+   "sid": "ALOMOMOLA",
    "form": "0",
    "fit": 0.8,
    "grade": "Great",
@@ -1604,9 +1621,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Alomomola",
+   "name": "Magmar",
    "tier": "C",
-   "sid": "ALOMOMOLA",
+   "sid": "MAGMAR",
    "form": "0",
    "fit": 0.8,
    "grade": "Great",
@@ -1638,9 +1655,9 @@
    "where": "Active"
   },
   {
-   "name": "Clodsire",
+   "name": "Muk",
    "tier": "C",
-   "sid": "CLODSIRE",
+   "sid": "MUK",
    "form": "0",
    "fit": 0.5,
    "grade": "Great",
@@ -1658,23 +1675,6 @@
    "name": "Armaldo",
    "tier": "C",
    "sid": "ARMALDO",
-   "form": "0",
-   "fit": 0.5,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Muk",
-   "tier": "C",
-   "sid": "MUK",
    "form": "0",
    "fit": 0.5,
    "grade": "Great",
@@ -1723,23 +1723,6 @@
    "where": "Active"
   },
   {
-   "name": "Morpeko",
-   "tier": "D",
-   "sid": "MORPEKO",
-   "form": "0",
-   "fit": 0.4,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Machoke",
    "tier": "D",
    "sid": "MACHOKE",
@@ -1757,9 +1740,26 @@
    "where": "Overflow"
   },
   {
-   "name": "Salazzle",
+   "name": "Morpeko",
    "tier": "D",
-   "sid": "SALAZZLE",
+   "sid": "MORPEKO",
+   "form": "0",
+   "fit": 0.4,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Kabutops",
+   "tier": "D",
+   "sid": "KABUTOPS",
    "form": "0",
    "fit": 0.3,
    "grade": "Great",
@@ -1808,9 +1808,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Kabutops",
+   "name": "Salazzle",
    "tier": "D",
-   "sid": "KABUTOPS",
+   "sid": "SALAZZLE",
    "form": "0",
    "fit": 0.3,
    "grade": "Great",
@@ -1842,125 +1842,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Clamperl",
-   "tier": "D",
-   "sid": "CLAMPERL",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Delcatty",
-   "tier": "D",
-   "sid": "DELCATTY",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Persian",
-   "tier": "D",
-   "sid": "PERSIAN",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Purugly",
-   "tier": "D",
-   "sid": "PURUGLY",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Watchog",
-   "tier": "D",
-   "sid": "WATCHOG",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Lumineon",
-   "tier": "D",
-   "sid": "LUMINEON",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Golisopod",
-   "tier": "D",
-   "sid": "GOLISOPOD",
-   "form": "0",
-   "fit": 0.2,
-   "grade": "Great",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Phione",
    "tier": "D",
    "sid": "PHIONE",
@@ -1978,9 +1859,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Ambipom",
+   "name": "Watchog",
    "tier": "D",
-   "sid": "AMBIPOM",
+   "sid": "WATCHOG",
    "form": "0",
    "fit": 0.2,
    "grade": "Great",
@@ -2012,6 +1893,125 @@
    "where": "Overflow"
   },
   {
+   "name": "Ambipom",
+   "tier": "D",
+   "sid": "AMBIPOM",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Lumineon",
+   "tier": "D",
+   "sid": "LUMINEON",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Persian",
+   "tier": "D",
+   "sid": "PERSIAN",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Clamperl",
+   "tier": "D",
+   "sid": "CLAMPERL",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Purugly",
+   "tier": "D",
+   "sid": "PURUGLY",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Delcatty",
+   "tier": "D",
+   "sid": "DELCATTY",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Golisopod",
+   "tier": "D",
+   "sid": "GOLISOPOD",
+   "form": "0",
+   "fit": 0.2,
+   "grade": "Great",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Arcanine (Hisuian Form)",
    "tier": "A",
    "sid": "ARCANINE",
@@ -2027,6 +2027,23 @@
    ],
    "in_six": true,
    "where": "Party"
+  },
+  {
+   "name": "Bombirdier",
+   "tier": "B",
+   "sid": "BOMBIRDIER",
+   "form": "0",
+   "fit": -0.2,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
   },
   {
    "name": "Scrafty",
@@ -2046,23 +2063,6 @@
    "where": "Active"
   },
   {
-   "name": "Sirfetch'd",
-   "tier": "B",
-   "sid": "SIRFETCHD",
-   "form": "0",
-   "fit": -0.2,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Passimian",
    "tier": "B",
    "sid": "PASSIMIAN",
@@ -2080,9 +2080,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Bombirdier",
+   "name": "Sirfetch'd",
    "tier": "B",
-   "sid": "BOMBIRDIER",
+   "sid": "SIRFETCHD",
    "form": "0",
    "fit": -0.2,
    "grade": "Great",
@@ -2165,9 +2165,9 @@
    "where": "Active"
   },
   {
-   "name": "Clefable",
+   "name": "Sylveon",
    "tier": "A",
-   "sid": "CLEFABLE",
+   "sid": "SYLVEON",
    "form": "0",
    "fit": -0.8,
    "grade": "Great",
@@ -2182,9 +2182,9 @@
    "where": "Active"
   },
   {
-   "name": "Sylveon",
+   "name": "Clefable",
    "tier": "A",
-   "sid": "SYLVEON",
+   "sid": "CLEFABLE",
    "form": "0",
    "fit": -0.8,
    "grade": "Great",
@@ -2250,77 +2250,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Grapploct",
-   "tier": "C",
-   "sid": "GRAPPLOCT",
-   "form": "0",
-   "fit": -0.8,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Hitmonchan",
    "tier": "C",
    "sid": "HITMONCHAN",
-   "form": "0",
-   "fit": -0.8,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Absol",
-   "tier": "C",
-   "sid": "ABSOL",
-   "form": "0",
-   "fit": -0.8,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Houndoom",
-   "tier": "C",
-   "sid": "HOUNDOOM",
-   "form": "0",
-   "fit": -0.8,
-   "grade": "Great",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Hitmontop",
-   "tier": "C",
-   "sid": "HITMONTOP",
    "form": "0",
    "fit": -0.8,
    "grade": "Great",
@@ -2352,9 +2284,77 @@
    "where": "Overflow"
   },
   {
+   "name": "Grapploct",
+   "tier": "C",
+   "sid": "GRAPPLOCT",
+   "form": "0",
+   "fit": -0.8,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Pangoro",
    "tier": "C",
    "sid": "PANGORO",
+   "form": "0",
+   "fit": -0.8,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Houndoom",
+   "tier": "C",
+   "sid": "HOUNDOOM",
+   "form": "0",
+   "fit": -0.8,
+   "grade": "Great",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Absol",
+   "tier": "C",
+   "sid": "ABSOL",
+   "form": "0",
+   "fit": -0.8,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Hitmontop",
+   "tier": "C",
+   "sid": "HITMONTOP",
    "form": "0",
    "fit": -0.8,
    "grade": "Great",
@@ -2437,6 +2437,91 @@
    "where": "Overflow"
   },
   {
+   "name": "Aurorus",
+   "tier": "C",
+   "sid": "AURORUS",
+   "form": "0",
+   "fit": -1.3,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Donphan",
+   "tier": "C",
+   "sid": "DONPHAN",
+   "form": "0",
+   "fit": -1.3,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Tentacruel",
+   "tier": "C",
+   "sid": "TENTACRUEL",
+   "form": "0",
+   "fit": -1.3,
+   "grade": "Great",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Arbok",
+   "tier": "C",
+   "sid": "ARBOK",
+   "form": "0",
+   "fit": -1.3,
+   "grade": "Great",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Rampardos",
+   "tier": "C",
+   "sid": "RAMPARDOS",
+   "form": "0",
+   "fit": -1.3,
+   "grade": "Great",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
    "name": "Nidoqueen",
    "tier": "C",
    "sid": "NIDOQUEEN",
@@ -2488,9 +2573,9 @@
    "where": "Active"
   },
   {
-   "name": "Gastrodon",
+   "name": "Quagsire",
    "tier": "C",
-   "sid": "GASTRODON",
+   "sid": "QUAGSIRE",
    "form": "0",
    "fit": -1.3,
    "grade": "Great",
@@ -2498,40 +2583,6 @@
    "weak": 0,
    "nmoves": 4,
    "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Tentacruel",
-   "tier": "C",
-   "sid": "TENTACRUEL",
-   "form": "0",
-   "fit": -1.3,
-   "grade": "Great",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Donphan",
-   "tier": "C",
-   "sid": "DONPHAN",
-   "form": "0",
-   "fit": -1.3,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
    "oneshot": [
     "Giratina"
    ],
@@ -2556,9 +2607,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Quagsire",
+   "name": "Gastrodon",
    "tier": "C",
-   "sid": "QUAGSIRE",
+   "sid": "GASTRODON",
    "form": "0",
    "fit": -1.3,
    "grade": "Great",
@@ -2566,57 +2617,6 @@
    "weak": 0,
    "nmoves": 4,
    "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Rampardos",
-   "tier": "C",
-   "sid": "RAMPARDOS",
-   "form": "0",
-   "fit": -1.3,
-   "grade": "Great",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
-   "name": "Arbok",
-   "tier": "C",
-   "sid": "ARBOK",
-   "form": "0",
-   "fit": -1.3,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Aurorus",
-   "tier": "C",
-   "sid": "AURORUS",
-   "form": "0",
-   "fit": -1.3,
-   "grade": "Great",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
    "oneshot": [
     "Giratina"
    ],
@@ -2641,23 +2641,6 @@
    "where": "Active"
   },
   {
-   "name": "Squawkabilly (White Plumage)",
-   "tier": "C",
-   "sid": "SQUAWKABILLY",
-   "form": "3",
-   "fit": -1.4,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Furret",
    "tier": "C",
    "sid": "FURRET",
@@ -2675,10 +2658,61 @@
    "where": "Party"
   },
   {
+   "name": "Squawkabilly (White Plumage)",
+   "tier": "C",
+   "sid": "SQUAWKABILLY",
+   "form": "3",
+   "fit": -1.4,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Thievul",
+   "tier": "D",
+   "sid": "THIEVUL",
+   "form": "0",
+   "fit": -1.4,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Mightyena",
    "tier": "D",
    "sid": "MIGHTYENA",
    "form": "0",
+   "fit": -1.4,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Persian (Alolan Form)",
+   "tier": "D",
+   "sid": "PERSIAN",
+   "form": "1",
    "fit": -1.4,
    "grade": "Good",
    "res": 1,
@@ -2726,44 +2760,10 @@
    "where": "Overflow"
   },
   {
-   "name": "Thievul",
-   "tier": "D",
-   "sid": "THIEVUL",
-   "form": "0",
-   "fit": -1.4,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Liepard",
    "tier": "D",
    "sid": "LIEPARD",
    "form": "0",
-   "fit": -1.4,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Persian (Alolan Form)",
-   "tier": "D",
-   "sid": "PERSIAN",
-   "form": "1",
    "fit": -1.4,
    "grade": "Good",
    "res": 1,
@@ -2896,6 +2896,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Empoleon",
+   "tier": "C",
+   "sid": "EMPOLEON",
+   "form": "0",
+   "fit": -1.8,
+   "grade": "Good",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Flamigo",
    "tier": "A",
    "sid": "FLAMIGO",
@@ -2913,11 +2930,28 @@
    "where": "Overflow"
   },
   {
-   "name": "Empoleon",
-   "tier": "C",
-   "sid": "EMPOLEON",
+   "name": "Seismitoad",
+   "tier": "D",
+   "sid": "SEISMITOAD",
    "form": "0",
-   "fit": -1.8,
+   "fit": -1.9,
+   "grade": "Good",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Qwilfish",
+   "tier": "D",
+   "sid": "QWILFISH",
+   "form": "0",
+   "fit": -1.9,
    "grade": "Good",
    "res": 2,
    "weak": 0,
@@ -2947,9 +2981,60 @@
    "where": "Active"
   },
   {
-   "name": "Minior",
+   "name": "Salandit",
    "tier": "D",
-   "sid": "MINIOR",
+   "sid": "SALANDIT",
+   "form": "0",
+   "fit": -1.9,
+   "grade": "Good",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Coalossal",
+   "tier": "D",
+   "sid": "COALOSSAL",
+   "form": "0",
+   "fit": -1.9,
+   "grade": "Good",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Dugtrio",
+   "tier": "D",
+   "sid": "DUGTRIO",
+   "form": "0",
+   "fit": -1.9,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Barbaracle",
+   "tier": "D",
+   "sid": "BARBARACLE",
    "form": "0",
    "fit": -1.9,
    "grade": "Good",
@@ -2981,9 +3066,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Barbaracle",
+   "name": "Onix",
    "tier": "D",
-   "sid": "BARBARACLE",
+   "sid": "ONIX",
    "form": "0",
    "fit": -1.9,
    "grade": "Good",
@@ -2998,9 +3083,43 @@
    "where": "Overflow"
   },
   {
-   "name": "Qwilfish",
+   "name": "Graveler (Alolan Form)",
    "tier": "D",
-   "sid": "QWILFISH",
+   "sid": "GRAVELER",
+   "form": "1",
+   "fit": -1.9,
+   "grade": "Good",
+   "res": 2,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Weezing",
+   "tier": "D",
+   "sid": "WEEZING",
+   "form": "0",
+   "fit": -1.9,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Minior",
+   "tier": "D",
+   "sid": "MINIOR",
    "form": "0",
    "fit": -1.9,
    "grade": "Good",
@@ -3035,125 +3154,6 @@
    "name": "Stonjourner",
    "tier": "D",
    "sid": "STONJOURNER",
-   "form": "0",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Onix",
-   "tier": "D",
-   "sid": "ONIX",
-   "form": "0",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Salandit",
-   "tier": "D",
-   "sid": "SALANDIT",
-   "form": "0",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Seismitoad",
-   "tier": "D",
-   "sid": "SEISMITOAD",
-   "form": "0",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Graveler (Alolan Form)",
-   "tier": "D",
-   "sid": "GRAVELER",
-   "form": "1",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Dugtrio",
-   "tier": "D",
-   "sid": "DUGTRIO",
-   "form": "0",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Weezing",
-   "tier": "D",
-   "sid": "WEEZING",
-   "form": "0",
-   "fit": -1.9,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Coalossal",
-   "tier": "D",
-   "sid": "COALOSSAL",
    "form": "0",
    "fit": -1.9,
    "grade": "Good",
@@ -3236,21 +3236,21 @@
    "where": "Overflow"
   },
   {
-   "name": "Talonflame",
-   "tier": "A",
-   "sid": "TALONFLAME",
+   "name": "Emboar",
+   "tier": "B",
+   "sid": "EMBOAR",
    "form": "0",
    "fit": -2.0,
    "grade": "Good",
-   "res": 1,
+   "res": 2,
    "weak": 0,
    "nmoves": 4,
-   "se": 0,
+   "se": 1,
    "oneshot": [
     "Giratina"
    ],
-   "in_six": true,
-   "where": "Party"
+   "in_six": false,
+   "where": "Active"
   },
   {
    "name": "Dewgong",
@@ -3270,6 +3270,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Talonflame",
+   "tier": "A",
+   "sid": "TALONFLAME",
+   "form": "0",
+   "fit": -2.0,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": true,
+   "where": "Party"
+  },
+  {
    "name": "Electrode",
    "tier": "D",
    "sid": "ELECTRODE",
@@ -3285,23 +3302,6 @@
    ],
    "in_six": false,
    "where": "Overflow"
-  },
-  {
-   "name": "Emboar",
-   "tier": "B",
-   "sid": "EMBOAR",
-   "form": "0",
-   "fit": -2.0,
-   "grade": "Good",
-   "res": 2,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
   },
   {
    "name": "Gastrodon (West Aevian Form)",
@@ -3389,40 +3389,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Dudunsparce",
-   "tier": "B",
-   "sid": "DUDUNSPARCE",
-   "form": "0",
-   "fit": -2.6,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Arcanine",
-   "tier": "B",
-   "sid": "ARCANINE",
-   "form": "0",
-   "fit": -2.6,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
    "name": "Typhlosion",
    "tier": "B",
    "sid": "TYPHLOSION",
@@ -3440,16 +3406,16 @@
    "where": "Active"
   },
   {
-   "name": "Flareon",
+   "name": "Dudunsparce",
    "tier": "B",
-   "sid": "FLAREON",
+   "sid": "DUDUNSPARCE",
    "form": "0",
    "fit": -2.6,
    "grade": "Good",
-   "res": 1,
+   "res": 0,
    "weak": 0,
    "nmoves": 4,
-   "se": 0,
+   "se": 1,
    "oneshot": [
     "Giratina"
    ],
@@ -3472,6 +3438,40 @@
    ],
    "in_six": false,
    "where": "Overflow"
+  },
+  {
+   "name": "Flareon",
+   "tier": "B",
+   "sid": "FLAREON",
+   "form": "0",
+   "fit": -2.6,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Arcanine",
+   "tier": "B",
+   "sid": "ARCANINE",
+   "form": "0",
+   "fit": -2.6,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
   },
   {
    "name": "Jellicent",
@@ -3525,21 +3525,21 @@
    "where": "Active"
   },
   {
-   "name": "Crobat",
-   "tier": "B",
-   "sid": "CROBAT",
+   "name": "Drapion",
+   "tier": "C",
+   "sid": "DRAPION",
    "form": "0",
    "fit": -2.9,
    "grade": "Good",
-   "res": 1,
+   "res": 2,
    "weak": 0,
    "nmoves": 4,
-   "se": 0,
+   "se": 1,
    "oneshot": [
     "Giratina"
    ],
    "in_six": false,
-   "where": "Active"
+   "where": "Overflow"
   },
   {
    "name": "Toxicroak",
@@ -3559,21 +3559,21 @@
    "where": "Overflow"
   },
   {
-   "name": "Drapion",
-   "tier": "C",
-   "sid": "DRAPION",
+   "name": "Crobat",
+   "tier": "B",
+   "sid": "CROBAT",
    "form": "0",
    "fit": -2.9,
    "grade": "Good",
-   "res": 2,
+   "res": 1,
    "weak": 0,
    "nmoves": 4,
-   "se": 1,
+   "se": 0,
    "oneshot": [
     "Giratina"
    ],
    "in_six": false,
-   "where": "Overflow"
+   "where": "Active"
   },
   {
    "name": "Sandslash (Alolan Form)",
@@ -3610,9 +3610,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Hitmonlee",
+   "name": "Pawmot",
    "tier": "C",
-   "sid": "HITMONLEE",
+   "sid": "PAWMOT",
    "form": "0",
    "fit": -3.0,
    "grade": "Good",
@@ -3627,9 +3627,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Pawmot",
+   "name": "Hitmonlee",
    "tier": "C",
-   "sid": "PAWMOT",
+   "sid": "HITMONLEE",
    "form": "0",
    "fit": -3.0,
    "grade": "Good",
@@ -3661,9 +3661,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Oinkologne",
+   "name": "Jolteon",
    "tier": "C",
-   "sid": "OINKOLOGNE",
+   "sid": "JOLTEON",
    "form": "0",
    "fit": -3.2,
    "grade": "Good",
@@ -3671,6 +3671,40 @@
    "weak": 0,
    "nmoves": 4,
    "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Malamar",
+   "tier": "C",
+   "sid": "MALAMAR",
+   "form": "0",
+   "fit": -3.2,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
+   "name": "Cramorant",
+   "tier": "C",
+   "sid": "CRAMORANT",
+   "form": "0",
+   "fit": -3.2,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -3712,9 +3746,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Malamar",
+   "name": "Oinkologne",
    "tier": "C",
-   "sid": "MALAMAR",
+   "sid": "OINKOLOGNE",
    "form": "0",
    "fit": -3.2,
    "grade": "Good",
@@ -3722,40 +3756,6 @@
    "weak": 0,
    "nmoves": 4,
    "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
-   "name": "Stoutland",
-   "tier": "C",
-   "sid": "STOUTLAND",
-   "form": "0",
-   "fit": -3.2,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Heatmor",
-   "tier": "C",
-   "sid": "HEATMOR",
-   "form": "0",
-   "fit": -3.2,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -3797,43 +3797,9 @@
    "where": "Active"
   },
   {
-   "name": "Blissey",
+   "name": "Heatmor",
    "tier": "C",
-   "sid": "BLISSEY",
-   "form": "0",
-   "fit": -3.2,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Jolteon",
-   "tier": "C",
-   "sid": "JOLTEON",
-   "form": "0",
-   "fit": -3.2,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Cramorant",
-   "tier": "C",
-   "sid": "CRAMORANT",
+   "sid": "HEATMOR",
    "form": "0",
    "fit": -3.2,
    "grade": "Good",
@@ -3865,6 +3831,40 @@
    "where": "Overflow"
   },
   {
+   "name": "Stoutland",
+   "tier": "C",
+   "sid": "STOUTLAND",
+   "form": "0",
+   "fit": -3.2,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Blissey",
+   "tier": "C",
+   "sid": "BLISSEY",
+   "form": "0",
+   "fit": -3.2,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Sharpedo",
    "tier": "D",
    "sid": "SHARPEDO",
@@ -3882,9 +3882,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Crustle",
+   "name": "Diggersby",
    "tier": "C",
-   "sid": "CRUSTLE",
+   "sid": "DIGGERSBY",
    "form": "0",
    "fit": -3.5,
    "grade": "Good",
@@ -3916,9 +3916,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Diggersby",
+   "name": "Crustle",
    "tier": "C",
-   "sid": "DIGGERSBY",
+   "sid": "CRUSTLE",
    "form": "0",
    "fit": -3.5,
    "grade": "Good",
@@ -3967,9 +3967,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Drampa",
+   "name": "Tatsugiri",
    "tier": "C",
-   "sid": "DRAMPA",
+   "sid": "TATSUGIRI",
    "form": "0",
    "fit": -3.5,
    "grade": "Good",
@@ -3984,9 +3984,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Tatsugiri",
+   "name": "Drampa",
    "tier": "C",
-   "sid": "TATSUGIRI",
+   "sid": "DRAMPA",
    "form": "0",
    "fit": -3.5,
    "grade": "Good",
@@ -4086,6 +4086,108 @@
    "where": "Active"
   },
   {
+   "name": "Linoone",
+   "tier": "D",
+   "sid": "LINOONE",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Gumshoos",
+   "tier": "D",
+   "sid": "GUMSHOOS",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Slaking",
+   "tier": "D",
+   "sid": "SLAKING",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Luxray",
+   "tier": "D",
+   "sid": "LUXRAY",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Manectric",
+   "tier": "D",
+   "sid": "MANECTRIC",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Greedent",
+   "tier": "D",
+   "sid": "GREEDENT",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Basculin (Blue-Striped)",
    "tier": "D",
    "sid": "BASCULIN",
@@ -4120,77 +4222,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Wishiwashi",
+   "name": "Kangaskhan",
    "tier": "D",
-   "sid": "WISHIWASHI",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Wailord",
-   "tier": "D",
-   "sid": "WAILORD",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Kecleon",
-   "tier": "D",
-   "sid": "KECLEON",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Castform",
-   "tier": "D",
-   "sid": "CASTFORM",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Walrein",
-   "tier": "D",
-   "sid": "WALREIN",
+   "sid": "KANGASKHAN",
    "form": "0",
    "fit": -3.8,
    "grade": "Good",
@@ -4222,9 +4256,94 @@
    "where": "Overflow"
   },
   {
-   "name": "Greedent",
+   "name": "Bibarel",
    "tier": "D",
-   "sid": "GREEDENT",
+   "sid": "BIBAREL",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Golduck",
+   "tier": "D",
+   "sid": "GOLDUCK",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Charcadet",
+   "tier": "D",
+   "sid": "CHARCADET",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Pyukumuku",
+   "tier": "D",
+   "sid": "PYUKUMUKU",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Wailord",
+   "tier": "D",
+   "sid": "WAILORD",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Castform",
+   "tier": "D",
+   "sid": "CASTFORM",
    "form": "0",
    "fit": -3.8,
    "grade": "Good",
@@ -4239,9 +4358,26 @@
    "where": "Overflow"
   },
   {
-   "name": "Linoone",
+   "name": "Spinda",
    "tier": "D",
-   "sid": "LINOONE",
+   "sid": "SPINDA",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Walrein",
+   "tier": "D",
+   "sid": "WALREIN",
    "form": "0",
    "fit": -3.8,
    "grade": "Good",
@@ -4273,9 +4409,26 @@
    "where": "Overflow"
   },
   {
-   "name": "Luxray",
+   "name": "Wishiwashi",
    "tier": "D",
-   "sid": "LUXRAY",
+   "sid": "WISHIWASHI",
+   "form": "0",
+   "fit": -3.8,
+   "grade": "Good",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Furfrou",
+   "tier": "D",
+   "sid": "FURFROU",
    "form": "0",
    "fit": -3.8,
    "grade": "Good",
@@ -4307,9 +4460,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Furfrou",
+   "name": "Kecleon",
    "tier": "D",
-   "sid": "FURFROU",
+   "sid": "KECLEON",
    "form": "0",
    "fit": -3.8,
    "grade": "Good",
@@ -4317,159 +4470,6 @@
    "weak": 0,
    "nmoves": 4,
    "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Golduck",
-   "tier": "D",
-   "sid": "GOLDUCK",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Bibarel",
-   "tier": "D",
-   "sid": "BIBAREL",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Manectric",
-   "tier": "D",
-   "sid": "MANECTRIC",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Gumshoos",
-   "tier": "D",
-   "sid": "GUMSHOOS",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Kangaskhan",
-   "tier": "D",
-   "sid": "KANGASKHAN",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Slaking",
-   "tier": "D",
-   "sid": "SLAKING",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Pyukumuku",
-   "tier": "D",
-   "sid": "PYUKUMUKU",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Spinda",
-   "tier": "D",
-   "sid": "SPINDA",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Charcadet",
-   "tier": "D",
-   "sid": "CHARCADET",
-   "form": "0",
-   "fit": -3.8,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -4528,23 +4528,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Mudsdale",
-   "tier": "D",
-   "sid": "MUDSDALE",
-   "form": "0",
-   "fit": -4.1,
-   "grade": "Good",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Marowak",
    "tier": "D",
    "sid": "MAROWAK",
@@ -4562,9 +4545,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Sandaconda",
+   "name": "Mudsdale",
    "tier": "D",
-   "sid": "SANDACONDA",
+   "sid": "MUDSDALE",
    "form": "0",
    "fit": -4.1,
    "grade": "Good",
@@ -4613,16 +4596,16 @@
    "where": "Overflow"
   },
   {
-   "name": "Lokix",
-   "tier": "C",
-   "sid": "LOKIX",
+   "name": "Sandaconda",
+   "tier": "D",
+   "sid": "SANDACONDA",
    "form": "0",
    "fit": -4.1,
-   "grade": "Weak",
+   "grade": "Good",
    "res": 1,
-   "weak": 1,
+   "weak": 0,
    "nmoves": 4,
-   "se": 1,
+   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -4645,6 +4628,23 @@
    ],
    "in_six": false,
    "where": "Active"
+  },
+  {
+   "name": "Lokix",
+   "tier": "C",
+   "sid": "LOKIX",
+   "form": "0",
+   "fit": -4.1,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
   },
   {
    "name": "Turtonator",
@@ -4749,9 +4749,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Victreebel",
+   "name": "Amoonguss",
    "tier": "C",
-   "sid": "VICTREEBEL",
+   "sid": "AMOONGUSS",
    "form": "0",
    "fit": -4.7,
    "grade": "Weak",
@@ -4766,9 +4766,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Amoonguss",
+   "name": "Victreebel",
    "tier": "C",
-   "sid": "AMOONGUSS",
+   "sid": "VICTREEBEL",
    "form": "0",
    "fit": -4.7,
    "grade": "Weak",
@@ -4800,23 +4800,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Throh",
-   "tier": "C",
-   "sid": "THROH",
-   "form": "0",
-   "fit": -4.8,
-   "grade": "Weak",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Primeape",
    "tier": "C",
    "sid": "PRIMEAPE",
@@ -4834,14 +4817,14 @@
    "where": "Overflow"
   },
   {
-   "name": "Mismagius",
+   "name": "Throh",
    "tier": "C",
-   "sid": "MISMAGIUS",
+   "sid": "THROH",
    "form": "0",
-   "fit": -4.9,
+   "fit": -4.8,
    "grade": "Weak",
    "res": 1,
-   "weak": 1,
+   "weak": 0,
    "nmoves": 4,
    "se": 1,
    "oneshot": [
@@ -4902,6 +4885,40 @@
    "where": "Overflow"
   },
   {
+   "name": "Mismagius",
+   "tier": "C",
+   "sid": "MISMAGIUS",
+   "form": "0",
+   "fit": -4.9,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Clawitzer",
+   "tier": "C",
+   "sid": "CLAWITZER",
+   "form": "0",
+   "fit": -5.0,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
    "name": "Simisear",
    "tier": "C",
    "sid": "SIMISEAR",
@@ -4934,23 +4951,6 @@
    ],
    "in_six": false,
    "where": "Overflow"
-  },
-  {
-   "name": "Clawitzer",
-   "tier": "C",
-   "sid": "CLAWITZER",
-   "form": "0",
-   "fit": -5.0,
-   "grade": "Weak",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
   },
   {
    "name": "Dragalge",
@@ -4987,6 +4987,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Veluza (Aevian Form)",
+   "tier": "A",
+   "sid": "VELUZA",
+   "form": "1",
+   "fit": -5.2,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
    "name": "Beedrill",
    "tier": "D",
    "sid": "BEEDRILL",
@@ -5019,23 +5036,6 @@
    ],
    "in_six": false,
    "where": "Overflow"
-  },
-  {
-   "name": "Veluza (Aevian Form)",
-   "tier": "A",
-   "sid": "VELUZA",
-   "form": "1",
-   "fit": -5.2,
-   "grade": "Weak",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
   },
   {
    "name": "Slowking (Galarian Form)",
@@ -5072,10 +5072,10 @@
    "where": "Overflow"
   },
   {
-   "name": "Swellow",
+   "name": "Oricorio (Pom-Pom Style)",
    "tier": "C",
-   "sid": "SWELLOW",
-   "form": "0",
+   "sid": "ORICORIO",
+   "form": "1",
    "fit": -5.4,
    "grade": "Weak",
    "res": 0,
@@ -5123,10 +5123,10 @@
    "where": "Overflow"
   },
   {
-   "name": "Oricorio (Pom-Pom Style)",
+   "name": "Swellow",
    "tier": "C",
-   "sid": "ORICORIO",
-   "form": "1",
+   "sid": "SWELLOW",
+   "form": "0",
    "fit": -5.4,
    "grade": "Weak",
    "res": 0,
@@ -5174,23 +5174,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Feraligatr",
-   "tier": "D",
-   "sid": "FERALIGATR",
-   "form": "0",
-   "fit": -5.6,
-   "grade": "Weak",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Simipour",
    "tier": "D",
    "sid": "SIMIPOUR",
@@ -5211,6 +5194,23 @@
    "name": "Barraskewda",
    "tier": "D",
    "sid": "BARRASKEWDA",
+   "form": "0",
+   "fit": -5.6,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Feraligatr",
+   "tier": "D",
+   "sid": "FERALIGATR",
    "form": "0",
    "fit": -5.6,
    "grade": "Weak",
@@ -5259,33 +5259,16 @@
    "where": "Active"
   },
   {
-   "name": "Vanilluxe",
-   "tier": "B",
-   "sid": "VANILLUXE",
-   "form": "0",
-   "fit": -5.9,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Klawf",
+   "name": "Seviper",
    "tier": "D",
-   "sid": "KLAWF",
+   "sid": "SEVIPER",
    "form": "0",
    "fit": -5.9,
    "grade": "Weak",
-   "res": 2,
+   "res": 1,
    "weak": 0,
    "nmoves": 4,
-   "se": 0,
+   "se": 1,
    "oneshot": [
     "Giratina"
    ],
@@ -5310,14 +5293,31 @@
    "where": "Overflow"
   },
   {
-   "name": "Seviper",
+   "name": "Klawf",
    "tier": "D",
-   "sid": "SEVIPER",
+   "sid": "KLAWF",
    "form": "0",
    "fit": -5.9,
    "grade": "Weak",
-   "res": 1,
+   "res": 2,
    "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Vanilluxe",
+   "tier": "B",
+   "sid": "VANILLUXE",
+   "form": "0",
+   "fit": -5.9,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
    "nmoves": 4,
    "se": 1,
    "oneshot": [
@@ -5327,43 +5327,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Plusle",
+   "name": "Ditto",
    "tier": "D",
-   "sid": "PLUSLE",
-   "form": "0",
-   "fit": -6.0,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Bellibolt",
-   "tier": "D",
-   "sid": "BELLIBOLT",
-   "form": "0",
-   "fit": -6.0,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Minun",
-   "tier": "D",
-   "sid": "MINUN",
+   "sid": "DITTO",
    "form": "0",
    "fit": -6.0,
    "grade": "Weak",
@@ -5395,9 +5361,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Electabuzz",
+   "name": "Minun",
    "tier": "D",
-   "sid": "ELECTABUZZ",
+   "sid": "MINUN",
    "form": "0",
    "fit": -6.0,
    "grade": "Weak",
@@ -5429,6 +5395,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Electabuzz",
+   "tier": "D",
+   "sid": "ELECTABUZZ",
+   "form": "0",
+   "fit": -6.0,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Unfezant",
    "tier": "D",
    "sid": "UNFEZANT",
@@ -5446,9 +5429,43 @@
    "where": "Overflow"
   },
   {
-   "name": "Ditto",
+   "name": "Tauros",
    "tier": "D",
-   "sid": "DITTO",
+   "sid": "TAUROS",
+   "form": "0",
+   "fit": -6.0,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Bellibolt",
+   "tier": "D",
+   "sid": "BELLIBOLT",
+   "form": "0",
+   "fit": -6.0,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Plusle",
+   "tier": "D",
+   "sid": "PLUSLE",
    "form": "0",
    "fit": -6.0,
    "grade": "Weak",
@@ -5466,23 +5483,6 @@
    "name": "Lopunny",
    "tier": "D",
    "sid": "LOPUNNY",
-   "form": "0",
-   "fit": -6.0,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Tauros",
-   "tier": "D",
-   "sid": "TAUROS",
    "form": "0",
    "fit": -6.0,
    "grade": "Weak",
@@ -5531,23 +5531,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Beartic",
-   "tier": "C",
-   "sid": "BEARTIC",
-   "form": "0",
-   "fit": -6.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Cetitan",
    "tier": "C",
    "sid": "CETITAN",
@@ -5565,9 +5548,26 @@
    "where": "Overflow"
   },
   {
-   "name": "Delibird",
+   "name": "Beartic",
    "tier": "C",
-   "sid": "DELIBIRD",
+   "sid": "BEARTIC",
+   "form": "0",
+   "fit": -6.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Glaceon",
+   "tier": "C",
+   "sid": "GLACEON",
    "form": "0",
    "fit": -6.5,
    "grade": "Weak",
@@ -5585,6 +5585,40 @@
    "name": "Vileplume",
    "tier": "C",
    "sid": "VILEPLUME",
+   "form": "0",
+   "fit": -6.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Volbeat",
+   "tier": "C",
+   "sid": "VOLBEAT",
+   "form": "0",
+   "fit": -6.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Delibird",
+   "tier": "C",
+   "sid": "DELIBIRD",
    "form": "0",
    "fit": -6.5,
    "grade": "Weak",
@@ -5619,40 +5653,6 @@
    "name": "Cryogonal",
    "tier": "C",
    "sid": "CRYOGONAL",
-   "form": "0",
-   "fit": -6.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Glaceon",
-   "tier": "C",
-   "sid": "GLACEON",
-   "form": "0",
-   "fit": -6.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Volbeat",
-   "tier": "C",
-   "sid": "VOLBEAT",
    "form": "0",
    "fit": -6.5,
    "grade": "Weak",
@@ -5769,16 +5769,16 @@
    "where": "Overflow"
   },
   {
-   "name": "Bruxish",
+   "name": "Chimecho",
    "tier": "C",
-   "sid": "BRUXISH",
+   "sid": "CHIMECHO",
    "form": "0",
    "fit": -6.8,
    "grade": "Weak",
-   "res": 1,
+   "res": 0,
    "weak": 1,
    "nmoves": 4,
-   "se": 0,
+   "se": 1,
    "oneshot": [
     "Giratina"
    ],
@@ -5786,9 +5786,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Chimecho",
+   "name": "Espeon",
    "tier": "C",
-   "sid": "CHIMECHO",
+   "sid": "ESPEON",
    "form": "0",
    "fit": -6.8,
    "grade": "Weak",
@@ -5837,9 +5837,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Espeon",
+   "name": "Reuniclus",
    "tier": "C",
-   "sid": "ESPEON",
+   "sid": "REUNICLUS",
    "form": "0",
    "fit": -6.8,
    "grade": "Weak",
@@ -5871,16 +5871,16 @@
    "where": "Active"
   },
   {
-   "name": "Reuniclus",
+   "name": "Bruxish",
    "tier": "C",
-   "sid": "REUNICLUS",
+   "sid": "BRUXISH",
    "form": "0",
    "fit": -6.8,
    "grade": "Weak",
-   "res": 0,
+   "res": 1,
    "weak": 1,
    "nmoves": 4,
-   "se": 1,
+   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -5939,10 +5939,10 @@
    "where": "Overflow"
   },
   {
-   "name": "Slowbro (Galarian Form)",
+   "name": "Oricorio (Sensu Style)",
    "tier": "C",
-   "sid": "SLOWBRO",
-   "form": "1",
+   "sid": "ORICORIO",
+   "form": "3",
    "fit": -7.1,
    "grade": "Weak",
    "res": 1,
@@ -5956,10 +5956,10 @@
    "where": "Overflow"
   },
   {
-   "name": "Oricorio (Sensu Style)",
+   "name": "Slowbro (Galarian Form)",
    "tier": "C",
-   "sid": "ORICORIO",
-   "form": "3",
+   "sid": "SLOWBRO",
+   "form": "1",
    "fit": -7.1,
    "grade": "Weak",
    "res": 1,
@@ -6007,23 +6007,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Cinccino",
-   "tier": "C",
-   "sid": "CINCCINO",
-   "form": "0",
-   "fit": -7.2,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Rapidash",
    "tier": "C",
    "sid": "RAPIDASH",
@@ -6041,60 +6024,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Eelektross",
-   "tier": "C",
-   "sid": "EELEKTROSS",
-   "form": "0",
-   "fit": -7.2,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Kingler",
-   "tier": "C",
-   "sid": "KINGLER",
-   "form": "0",
-   "fit": -7.2,
-   "grade": "Weak",
-   "res": 1,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Farfetch'd",
    "tier": "C",
    "sid": "FARFETCHD",
-   "form": "0",
-   "fit": -7.2,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Lickilicky",
-   "tier": "C",
-   "sid": "LICKILICKY",
    "form": "0",
    "fit": -7.2,
    "grade": "Weak",
@@ -6143,14 +6075,65 @@
    "where": "Overflow"
   },
   {
-   "name": "Kadabra",
-   "tier": "D",
-   "sid": "KADABRA",
+   "name": "Eelektross",
+   "tier": "C",
+   "sid": "EELEKTROSS",
    "form": "0",
-   "fit": -7.4,
+   "fit": -7.2,
    "grade": "Weak",
    "res": 0,
-   "weak": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Cinccino",
+   "tier": "C",
+   "sid": "CINCCINO",
+   "form": "0",
+   "fit": -7.2,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Kingler",
+   "tier": "C",
+   "sid": "KINGLER",
+   "form": "0",
+   "fit": -7.2,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Lickilicky",
+   "tier": "C",
+   "sid": "LICKILICKY",
+   "form": "0",
+   "fit": -7.2,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
    "nmoves": 4,
    "se": 1,
    "oneshot": [
@@ -6177,16 +6160,16 @@
    "where": "Overflow"
   },
   {
-   "name": "Veluza",
+   "name": "Kadabra",
    "tier": "D",
-   "sid": "VELUZA",
+   "sid": "KADABRA",
    "form": "0",
    "fit": -7.4,
    "grade": "Weak",
-   "res": 1,
+   "res": 0,
    "weak": 1,
    "nmoves": 4,
-   "se": 0,
+   "se": 1,
    "oneshot": [
     "Giratina"
    ],
@@ -6204,6 +6187,23 @@
    "weak": 1,
    "nmoves": 4,
    "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Veluza",
+   "tier": "D",
+   "sid": "VELUZA",
+   "form": "0",
+   "fit": -7.4,
+   "grade": "Weak",
+   "res": 1,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -6245,23 +6245,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Frosmoth",
-   "tier": "A",
-   "sid": "FROSMOTH",
-   "form": "0",
-   "fit": -7.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
    "name": "Wormadam (Trash Cloak)",
    "tier": "D",
    "sid": "WORMADAM",
@@ -6277,6 +6260,23 @@
    ],
    "in_six": false,
    "where": "Overflow"
+  },
+  {
+   "name": "Frosmoth",
+   "tier": "A",
+   "sid": "FROSMOTH",
+   "form": "0",
+   "fit": -7.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
   },
   {
    "name": "Electrode (Hisuian Form)",
@@ -6296,94 +6296,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Ampharos",
+   "name": "Porygon",
    "tier": "D",
-   "sid": "AMPHAROS",
-   "form": "0",
-   "fit": -7.8,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Boltund",
-   "tier": "D",
-   "sid": "BOLTUND",
-   "form": "0",
-   "fit": -7.8,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Raticate",
-   "tier": "D",
-   "sid": "RATICATE",
-   "form": "0",
-   "fit": -7.8,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Farigiraf",
-   "tier": "A",
-   "sid": "FARIGIRAF",
-   "form": "0",
-   "fit": -7.8,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
-   "name": "Zangoose",
-   "tier": "D",
-   "sid": "ZANGOOSE",
-   "form": "0",
-   "fit": -7.8,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Dubwool",
-   "tier": "D",
-   "sid": "DUBWOOL",
+   "sid": "PORYGON",
    "form": "0",
    "fit": -7.8,
    "grade": "Weak",
@@ -6415,6 +6330,40 @@
    "where": "Overflow"
   },
   {
+   "name": "Farigiraf",
+   "tier": "A",
+   "sid": "FARIGIRAF",
+   "form": "0",
+   "fit": -7.8,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
+   "name": "Ampharos",
+   "tier": "D",
+   "sid": "AMPHAROS",
+   "form": "0",
+   "fit": -7.8,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Medicham",
    "tier": "D",
    "sid": "MEDICHAM",
@@ -6432,9 +6381,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Porygon",
+   "name": "Zangoose",
    "tier": "D",
-   "sid": "PORYGON",
+   "sid": "ZANGOOSE",
    "form": "0",
    "fit": -7.8,
    "grade": "Weak",
@@ -6452,6 +6401,57 @@
    "name": "Exploud",
    "tier": "D",
    "sid": "EXPLOUD",
+   "form": "0",
+   "fit": -7.8,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Boltund",
+   "tier": "D",
+   "sid": "BOLTUND",
+   "form": "0",
+   "fit": -7.8,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Dubwool",
+   "tier": "D",
+   "sid": "DUBWOOL",
+   "form": "0",
+   "fit": -7.8,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Raticate",
+   "tier": "D",
+   "sid": "RATICATE",
    "form": "0",
    "fit": -7.8,
    "grade": "Weak",
@@ -6534,6 +6534,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Staraptor",
+   "tier": "A",
+   "sid": "STARAPTOR",
+   "form": "0",
+   "fit": -8.2,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
    "name": "Shedinja",
    "tier": "C",
    "sid": "SHEDINJA",
@@ -6554,23 +6571,6 @@
    "name": "Gallade",
    "tier": "A",
    "sid": "GALLADE",
-   "form": "0",
-   "fit": -8.2,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
-   "name": "Staraptor",
-   "tier": "A",
-   "sid": "STARAPTOR",
    "form": "0",
    "fit": -8.2,
    "grade": "Weak",
@@ -6670,26 +6670,9 @@
    "where": "Active"
   },
   {
-   "name": "Vivillon",
+   "name": "Vespiquen",
    "tier": "C",
-   "sid": "VIVILLON",
-   "form": "0",
-   "fit": -8.7,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Roserade",
-   "tier": "C",
-   "sid": "ROSERADE",
+   "sid": "VESPIQUEN",
    "form": "0",
    "fit": -8.7,
    "grade": "Weak",
@@ -6721,23 +6704,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Pinsir",
-   "tier": "C",
-   "sid": "PINSIR",
-   "form": "0",
-   "fit": -8.7,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Toedscruel",
    "tier": "C",
    "sid": "TOEDSCRUEL",
@@ -6755,9 +6721,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Butterfree",
+   "name": "Roserade",
    "tier": "C",
-   "sid": "BUTTERFREE",
+   "sid": "ROSERADE",
    "form": "0",
    "fit": -8.7,
    "grade": "Weak",
@@ -6789,9 +6755,43 @@
    "where": "Overflow"
   },
   {
-   "name": "Vespiquen",
+   "name": "Butterfree",
    "tier": "C",
-   "sid": "VESPIQUEN",
+   "sid": "BUTTERFREE",
+   "form": "0",
+   "fit": -8.7,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Pinsir",
+   "tier": "C",
+   "sid": "PINSIR",
+   "form": "0",
+   "fit": -8.7,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Vivillon",
+   "tier": "C",
+   "sid": "VIVILLON",
    "form": "0",
    "fit": -8.7,
    "grade": "Weak",
@@ -6874,9 +6874,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Wyrdeer",
+   "name": "Swoobat",
    "tier": "C",
-   "sid": "WYRDEER",
+   "sid": "SWOOBAT",
    "form": "0",
    "fit": -9.0,
    "grade": "Weak",
@@ -6891,9 +6891,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Swoobat",
+   "name": "Wyrdeer",
    "tier": "C",
-   "sid": "SWOOBAT",
+   "sid": "WYRDEER",
    "form": "0",
    "fit": -9.0,
    "grade": "Weak",
@@ -6959,40 +6959,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Beautifly",
-   "tier": "D",
-   "sid": "BEAUTIFLY",
-   "form": "0",
-   "fit": -9.3,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Masquerain",
-   "tier": "D",
-   "sid": "MASQUERAIN",
-   "form": "0",
-   "fit": -9.3,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
    "name": "Mothim",
    "tier": "D",
    "sid": "MOTHIM",
@@ -7027,6 +6993,57 @@
    "where": "Overflow"
   },
   {
+   "name": "Masquerain",
+   "tier": "D",
+   "sid": "MASQUERAIN",
+   "form": "0",
+   "fit": -9.3,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Beautifly",
+   "tier": "D",
+   "sid": "BEAUTIFLY",
+   "form": "0",
+   "fit": -9.3,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 1,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Abomasnow",
+   "tier": "C",
+   "sid": "ABOMASNOW",
+   "form": "0",
+   "fit": -9.3,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 2,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Bellossom",
    "tier": "C",
    "sid": "BELLOSSOM",
@@ -7047,23 +7064,6 @@
    "name": "Carnivine",
    "tier": "C",
    "sid": "CARNIVINE",
-   "form": "0",
-   "fit": -9.3,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 2,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Abomasnow",
-   "tier": "C",
-   "sid": "ABOMASNOW",
    "form": "0",
    "fit": -9.3,
    "grade": "Weak",
@@ -7112,6 +7112,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Decidueye",
+   "tier": "B",
+   "sid": "DECIDUEYE",
+   "form": "0",
+   "fit": -9.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 2,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Palossand",
    "tier": "D",
    "sid": "PALOSSAND",
@@ -7129,16 +7146,16 @@
    "where": "Active"
   },
   {
-   "name": "Decidueye",
-   "tier": "B",
-   "sid": "DECIDUEYE",
+   "name": "Grumpig",
+   "tier": "D",
+   "sid": "GRUMPIG",
    "form": "0",
-   "fit": -9.5,
+   "fit": -9.6,
    "grade": "Weak",
    "res": 0,
-   "weak": 2,
+   "weak": 1,
    "nmoves": 4,
-   "se": 1,
+   "se": 0,
    "oneshot": [
     "Giratina"
    ],
@@ -7167,23 +7184,6 @@
    "tier": "D",
    "sid": "ORICORIO",
    "form": "2",
-   "fit": -9.6,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 1,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Grumpig",
-   "tier": "D",
-   "sid": "GRUMPIG",
-   "form": "0",
    "fit": -9.6,
    "grade": "Weak",
    "res": 0,
@@ -7248,6 +7248,23 @@
    "where": "Overflow"
   },
   {
+   "name": "Toucannon",
+   "tier": "D",
+   "sid": "TOUCANNON",
+   "form": "0",
+   "fit": -10.0,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 0,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
    "name": "Miltank",
    "tier": "D",
    "sid": "MILTANK",
@@ -7282,26 +7299,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Toucannon",
-   "tier": "D",
-   "sid": "TOUCANNON",
-   "form": "0",
-   "fit": -10.0,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 0,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Jynx",
+   "name": "Brambleghast",
    "tier": "C",
-   "sid": "JYNX",
+   "sid": "BRAMBLEGHAST",
    "form": "0",
    "fit": -10.1,
    "grade": "Weak",
@@ -7316,9 +7316,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Brambleghast",
+   "name": "Jynx",
    "tier": "C",
-   "sid": "BRAMBLEGHAST",
+   "sid": "JYNX",
    "form": "0",
    "fit": -10.1,
    "grade": "Weak",
@@ -7367,9 +7367,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Phantump",
+   "name": "Pumpkaboo",
    "tier": "D",
-   "sid": "PHANTUMP",
+   "sid": "PUMPKABOO",
    "form": "0",
    "fit": -10.7,
    "grade": "Weak",
@@ -7384,9 +7384,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Pumpkaboo",
+   "name": "Phantump",
    "tier": "D",
-   "sid": "PUMPKABOO",
+   "sid": "PHANTUMP",
    "form": "0",
    "fit": -10.7,
    "grade": "Weak",
@@ -7469,60 +7469,26 @@
    "where": "Active"
   },
   {
-   "name": "Tangrowth",
-   "tier": "C",
-   "sid": "TANGROWTH",
-   "form": "0",
-   "fit": -11.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 2,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Arboliva",
-   "tier": "C",
-   "sid": "ARBOLIVA",
-   "form": "0",
-   "fit": -11.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 2,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Overflow"
-  },
-  {
-   "name": "Tsareena",
-   "tier": "C",
-   "sid": "TSAREENA",
-   "form": "0",
-   "fit": -11.5,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 2,
-   "nmoves": 4,
-   "se": 0,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
    "name": "Leavanny",
    "tier": "C",
    "sid": "LEAVANNY",
+   "form": "0",
+   "fit": -11.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 2,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Leafeon",
+   "tier": "C",
+   "sid": "LEAFEON",
    "form": "0",
    "fit": -11.5,
    "grade": "Weak",
@@ -7554,9 +7520,26 @@
    "where": "Overflow"
   },
   {
-   "name": "Leafeon",
+   "name": "Tsareena",
    "tier": "C",
-   "sid": "LEAFEON",
+   "sid": "TSAREENA",
+   "form": "0",
+   "fit": -11.5,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 2,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
+  },
+  {
+   "name": "Tangrowth",
+   "tier": "C",
+   "sid": "TANGROWTH",
    "form": "0",
    "fit": -11.5,
    "grade": "Weak",
@@ -7605,14 +7588,14 @@
    "where": "Overflow"
   },
   {
-   "name": "Yanmega",
-   "tier": "B",
-   "sid": "YANMEGA",
+   "name": "Arboliva",
+   "tier": "C",
+   "sid": "ARBOLIVA",
    "form": "0",
-   "fit": -12.1,
+   "fit": -11.5,
    "grade": "Weak",
    "res": 0,
-   "weak": 1,
+   "weak": 2,
    "nmoves": 4,
    "se": 0,
    "oneshot": [
@@ -7622,14 +7605,14 @@
    "where": "Overflow"
   },
   {
-   "name": "Jumpluff",
-   "tier": "D",
-   "sid": "JUMPLUFF",
+   "name": "Yanmega",
+   "tier": "B",
+   "sid": "YANMEGA",
    "form": "0",
    "fit": -12.1,
    "grade": "Weak",
    "res": 0,
-   "weak": 2,
+   "weak": 1,
    "nmoves": 4,
    "se": 0,
    "oneshot": [
@@ -7656,9 +7639,26 @@
    "where": "Overflow"
   },
   {
-   "name": "Gogoat",
+   "name": "Maractus",
    "tier": "D",
-   "sid": "GOGOAT",
+   "sid": "MARACTUS",
+   "form": "0",
+   "fit": -12.1,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 2,
+   "nmoves": 4,
+   "se": 0,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Overflow"
+  },
+  {
+   "name": "Jumpluff",
+   "tier": "D",
+   "sid": "JUMPLUFF",
    "form": "0",
    "fit": -12.1,
    "grade": "Weak",
@@ -7707,9 +7707,9 @@
    "where": "Overflow"
   },
   {
-   "name": "Maractus",
+   "name": "Gogoat",
    "tier": "D",
-   "sid": "MARACTUS",
+   "sid": "GOGOAT",
    "form": "0",
    "fit": -12.1,
    "grade": "Weak",
@@ -7741,23 +7741,6 @@
    "where": "Overflow"
   },
   {
-   "name": "Mismagius (Aevian Form)",
-   "tier": "C",
-   "sid": "MISMAGIUS",
-   "form": "1",
-   "fit": -13.3,
-   "grade": "Weak",
-   "res": 0,
-   "weak": 2,
-   "nmoves": 4,
-   "se": 1,
-   "oneshot": [
-    "Giratina"
-   ],
-   "in_six": false,
-   "where": "Active"
-  },
-  {
    "name": "Shelmet",
    "tier": "D",
    "sid": "SHELMET",
@@ -7773,6 +7756,23 @@
    ],
    "in_six": false,
    "where": "Overflow"
+  },
+  {
+   "name": "Mismagius (Aevian Form)",
+   "tier": "C",
+   "sid": "MISMAGIUS",
+   "form": "1",
+   "fit": -13.3,
+   "grade": "Weak",
+   "res": 0,
+   "weak": 2,
+   "nmoves": 4,
+   "se": 1,
+   "oneshot": [
+    "Giratina"
+   ],
+   "in_six": false,
+   "where": "Active"
   },
   {
    "name": "Sceptile",

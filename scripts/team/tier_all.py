@@ -231,6 +231,17 @@ for n, (s, c, cname) in crest_best.items():
 CUT = [('S', .702), ('A', .616), ('B', .516), ('C', .331), ('D', -9)]   # 25 Nov: recalibrated (same tier sizes) for 40 / 35 / 25   # 25 Nov: recalibrated (same tier sizes) for 55% meta + 20% in-game + 25% team value
 for r in rows:
     r['tier'] = next(t for t, v in CUT if r['blend'] >= v)
+# v6 (29 Nov Vincent): Chapter 10 S-tier overrides — the explicit Ch 10 standouts win S regardless of the computed blend
+try:
+    import json as _j
+    _ov = _j.load(open('team/state.json')).get('tier_overrides_ch10') or {}
+    _S_pk = set(_ov.get('S_pokemon') or []); _S_av = set(_ov.get('S_aevian') or []); _S_cr = set(_ov.get('S_crest') or [])
+    for r in rows:
+        if r['kind'] == 'regular' and r['name'] in _S_pk: r['tier'] = 'S'; r['blend'] = max(r['blend'], .85)
+        elif r['kind'] == 'aevian' and r['name'] in _S_av: r['tier'] = 'S'; r['blend'] = max(r['blend'], .85)
+        elif r['kind'] == 'crest' and (r.get('crest') in _S_cr or r['name'] in _S_cr): r['tier'] = 'S'; r['blend'] = max(r['blend'], .85)
+except Exception:
+    pass
 rows.sort(key=lambda r: -r['blend'])
 fights = [dict(key=b['key'], format=b['format'], field=b['field'], weight=C.bw(b),
                foes=[dict(name=r['foe']) for r in best[next(iter(best))][1]['matchups'][b['key']]]) for b in C.HARD]

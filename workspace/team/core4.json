@@ -37,6 +37,38 @@
    ]
   },
   {
+   "name": "Ribombee",
+   "tier": "S",
+   "sid": "RIBOMBEE",
+   "form": "0",
+   "blend": 0.85,
+   "meta": 0.461,
+   "game": 0.71,
+   "types": [
+    "BUG",
+    "FAIRY"
+   ],
+   "moves": [
+    "Sticky Web",
+    "Moonblast",
+    "Pollen Puff",
+    "Protect"
+   ],
+   "ability": "SHIELDDUST",
+   "aevian": false,
+   "where": "Overflow",
+   "chips": [
+    [
+     "stat",
+     "Immune Dragon"
+    ],
+    [
+     "stat",
+     "Resists Ground / Fighting"
+    ]
+   ]
+  },
+  {
    "name": "Chandelure",
    "tier": "A",
    "sid": "CHANDELURE",
@@ -69,38 +101,6 @@
     [
      "stat",
      "Resists Ice / Fairy"
-    ]
-   ]
-  },
-  {
-   "name": "Braviary",
-   "tier": "B",
-   "sid": "BRAVIARY",
-   "form": "0",
-   "blend": 0.598,
-   "meta": 0.238,
-   "game": 0.979,
-   "types": [
-    "NORMAL",
-    "FLYING"
-   ],
-   "moves": [
-    "Crush Claw",
-    "Shadow Claw",
-    "Brave Bird",
-    "Protect"
-   ],
-   "ability": "SHEERFORCE",
-   "aevian": false,
-   "where": "Active",
-   "chips": [
-    [
-     "stat",
-     "Immune Ground / Ghost"
-    ],
-    [
-     "stat",
-     "Resists Grass / Bug"
     ]
    ]
   }
@@ -284,11 +284,11 @@
        "one-shots it"
       ],
       [
-       "Chandelure",
+       "Ribombee",
        "one-shots it"
       ],
       [
-       "Braviary",
+       "Chandelure",
        "one-shots it"
       ]
      ],
@@ -309,12 +309,12 @@
        "still hits it for 216%"
       ],
       [
-       "Chandelure",
-       "still hits it for 142%"
+       "Ribombee",
+       "still hits it for 135%"
       ],
       [
-       "Braviary",
-       "still hits it for 108%"
+       "Chandelure",
+       "still hits it for 142%"
       ]
      ],
      "ok": true
@@ -330,12 +330,12 @@
      "item": "Magical Seed",
      "cov": [
       [
-       "Chandelure",
-       "beats it (234%)"
+       "Ribombee",
+       "beats it (107%)"
       ],
       [
-       "Braviary",
-       "beats it (132%)"
+       "Chandelure",
+       "beats it (234%)"
       ]
      ],
      "ok": true
@@ -353,6 +353,10 @@
       [
        "Golisopod-Aevian",
        "beats it (66%)"
+      ],
+      [
+       "Ribombee",
+       "beats it (141%)"
       ],
       [
        "Chandelure",
@@ -405,8 +409,13 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 229,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Sticky Web"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "flora:speed:Roserade:8",
@@ -417,8 +426,13 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 201,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Sticky Web"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "flora:speed:Whimsicott:9",
@@ -429,8 +443,13 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 187,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "outspeeds and one-shots it"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "flora:type:GRASS:10",
@@ -443,11 +462,11 @@
      "atype": "GRASS",
      "cov": [
       [
-       "Chandelure",
+       "Ribombee",
        "resists"
       ],
       [
-       "Braviary",
+       "Chandelure",
        "resists"
       ]
      ],
@@ -467,8 +486,13 @@
       "GRASS"
      ],
      "sound": false,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Moonblast"
+      ]
+     ],
+     "ok": true
     }
    ]
   },
@@ -600,11 +624,11 @@
        "one-shots it"
       ],
       [
-       "Chandelure",
+       "Ribombee",
        "one-shots it"
       ],
       [
-       "Braviary",
+       "Chandelure",
        "one-shots it"
       ]
      ],
@@ -664,6 +688,10 @@
        "beats it (97%)"
       ],
       [
+       "Ribombee",
+       "beats it (71%)"
+      ],
+      [
        "Chandelure",
        "beats it (74%)"
       ]
@@ -699,12 +727,12 @@
        "beats it (122%)"
       ],
       [
-       "Chandelure",
-       "beats it (88%)"
+       "Ribombee",
+       "beats it (85%)"
       ],
       [
-       "Braviary",
-       "beats it (61%)"
+       "Chandelure",
+       "beats it (88%)"
       ]
      ],
      "ok": true
@@ -757,11 +785,11 @@
        "one-shots it"
       ],
       [
-       "Chandelure",
+       "Ribombee",
        "one-shots it"
       ],
       [
-       "Braviary",
+       "Chandelure",
        "one-shots it"
       ]
      ],
@@ -782,12 +810,12 @@
        "beats it (204%)"
       ],
       [
-       "Chandelure",
-       "beats it (122%)"
+       "Ribombee",
+       "beats it (222%)"
       ],
       [
-       "Braviary",
-       "beats it (204%)"
+       "Chandelure",
+       "beats it (122%)"
       ]
      ],
      "ok": true
@@ -801,8 +829,13 @@
      "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 152,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "outspeeds and one-shots it"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "florin:speed:Leafeon:12",
@@ -813,8 +846,13 @@
      "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 204,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "outspeeds and one-shots it"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "florin:speed:Breloom:13",
@@ -825,8 +863,13 @@
      "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 169,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "outspeeds and one-shots it"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "florin:speed:Sceptile:14",
@@ -837,8 +880,13 @@
      "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 254,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Sticky Web"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "florin:type:GRASS:15",
@@ -851,11 +899,11 @@
      "atype": "GRASS",
      "cov": [
       [
-       "Chandelure",
+       "Ribombee",
        "resists"
       ],
       [
-       "Braviary",
+       "Chandelure",
        "resists"
       ]
      ],
@@ -882,7 +930,12 @@
      "how": "Two of yours resist or are immune",
      "need": 2,
      "atype": "DARK",
-     "cov": [],
+     "cov": [
+      [
+       "Ribombee",
+       "resists"
+      ]
+     ],
      "ok": false
     },
     {
@@ -899,14 +952,79 @@
       "GRASS"
      ],
      "sound": false,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Moonblast"
+      ]
+     ],
+     "ok": true
     }
    ]
   }
  ],
  "power": {
   "Golisopod (Aevian Form)": {
+   "wins": 13,
+   "ohko": 8,
+   "n": 15,
+   "beats": [
+    [
+     "clown",
+     "Giratina (bar 1)"
+    ],
+    [
+     "clown",
+     "Giratina (bar 2)"
+    ],
+    [
+     "flora",
+     "Froslass"
+    ],
+    [
+     "flora",
+     "Roserade"
+    ],
+    [
+     "flora",
+     "Whimsicott"
+    ],
+    [
+     "flora",
+     "Ferrothorn"
+    ],
+    [
+     "flora",
+     "Breloom"
+    ],
+    [
+     "florin",
+     "Ludicolo"
+    ],
+    [
+     "florin",
+     "Cradily"
+    ],
+    [
+     "florin",
+     "Leafeon"
+    ],
+    [
+     "florin",
+     "Glalie"
+    ],
+    [
+     "florin",
+     "Breloom"
+    ],
+    [
+     "florin",
+     "Sceptile"
+    ]
+   ],
+   "power": 15.0
+  },
+  "Ribombee": {
    "wins": 13,
    "ohko": 8,
    "n": 15,
@@ -1025,110 +1143,50 @@
     ]
    ],
    "power": 15.75
-  },
-  "Braviary": {
-   "wins": 13,
-   "ohko": 7,
-   "n": 15,
-   "beats": [
-    [
-     "clown",
-     "Giratina (bar 1)"
-    ],
-    [
-     "clown",
-     "Giratina (bar 2)"
-    ],
-    [
-     "flora",
-     "Froslass"
-    ],
-    [
-     "flora",
-     "Roserade"
-    ],
-    [
-     "flora",
-     "Whimsicott"
-    ],
-    [
-     "flora",
-     "Ferrothorn"
-    ],
-    [
-     "flora",
-     "Venusaur"
-    ],
-    [
-     "florin",
-     "Ludicolo"
-    ],
-    [
-     "florin",
-     "Cradily"
-    ],
-    [
-     "florin",
-     "Leafeon"
-    ],
-    [
-     "florin",
-     "Glalie"
-    ],
-    [
-     "florin",
-     "Breloom"
-    ],
-    [
-     "florin",
-     "Sceptile"
-    ]
-   ],
-   "power": 14.75
   }
  },
  "left": [
   "Clown Caricature (boss): Giratina (bars 3-4)"
  ],
- "score": 49.8,
+ "score": 50.05,
  "parts": {
-  "strength": 45.5,
+  "strength": 45.75,
   "defense": 0,
   "offense": 4.2,
   "synergy": 0,
   "aevian": 0,
   "shared": [],
   "triple": [],
-  "resisted": 12,
+  "resisted": 13,
   "covered": 14,
   "uncovered": [],
   "why": []
  },
  "runners": [
   {
-   "out": "Braviary",
+   "out": "Ribombee",
+   "in": "Braviary",
+   "delta": -0.25
+  },
+  {
+   "out": "Ribombee",
    "in": "Gallade",
-   "delta": -0.5
+   "delta": -0.75
   },
   {
-   "out": "Braviary",
+   "out": "Ribombee",
    "in": "Frosmoth",
-   "delta": -0.5
+   "delta": -0.75
   },
   {
-   "out": "Braviary",
+   "out": "Ribombee",
    "in": "Florges",
-   "delta": -0.5
-  },
-  {
-   "out": "Braviary",
-   "in": "Clefable",
    "delta": -0.75
   }
  ],
- "pool": 43,
+ "pool": 45,
  "singles": {
-  "Fast cleaner": null,
+  "Fast cleaner": "Ribombee",
   "Bulky pivot": null,
   "Wallbreaker": "Golisopod (Aevian Form)"
  },
@@ -1158,6 +1216,26 @@
    "STEEL": 1.0,
    "FAIRY": 1.0
   },
+  "Ribombee": {
+   "NORMAL": 1.0,
+   "FIRE": 2.0,
+   "WATER": 1.0,
+   "ELECTRIC": 1.0,
+   "GRASS": 0.5,
+   "ICE": 1.0,
+   "FIGHTING": 0.25,
+   "POISON": 2.0,
+   "GROUND": 0.5,
+   "FLYING": 2.0,
+   "PSYCHIC": 1.0,
+   "BUG": 0.5,
+   "ROCK": 2.0,
+   "GHOST": 1.0,
+   "DRAGON": 0.0,
+   "DARK": 0.5,
+   "STEEL": 2.0,
+   "FAIRY": 1.0
+  },
   "Chandelure": {
    "NORMAL": 0.0,
    "FIRE": 0,
@@ -1177,26 +1255,6 @@
    "DARK": 2.0,
    "STEEL": 0.5,
    "FAIRY": 0.5
-  },
-  "Braviary": {
-   "NORMAL": 1.0,
-   "FIRE": 1.0,
-   "WATER": 1.0,
-   "ELECTRIC": 2.0,
-   "GRASS": 0.5,
-   "ICE": 2.0,
-   "FIGHTING": 1.0,
-   "POISON": 1.0,
-   "GROUND": 0.0,
-   "FLYING": 1.0,
-   "PSYCHIC": 1.0,
-   "BUG": 0.5,
-   "ROCK": 2.0,
-   "GHOST": 0.0,
-   "DRAGON": 1.0,
-   "DARK": 1.0,
-   "STEEL": 1.0,
-   "FAIRY": 1.0
   }
  }
 }

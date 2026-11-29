@@ -35,7 +35,13 @@ def spr(n, size='s', shiny=False):
 BUILD = {}   # the team table's build per Pokémon (ability, nature, EVs, item, moves, open to-dos); the table itself is removed
 def _t(x): return re.sub(r'<[^>]+>', '', x).strip()
 # v2.1 (29 Nov Vincent): the locked six's state.locked_builds is the authoritative source — strip any upstream mint / EV / Ability line for them
-_LB_THEME = (st.get('locked_builds') or {})
+_LB_THEME = dict(st.get('locked_builds') or {})
+# v6 (29 Nov Vincent): also index locked_builds under display-name aliases so '-Hisui'/'-Alola' short forms get overridden too
+_ALIAS_LB = {'Arcanine-Hisui': 'Arcanine (Hisuian Form)', 'Ninetales-Alola': 'Ninetales (Alolan Form)',
+             'Toxtricity-Aevian': 'Toxtricity (Aevian Form)', 'Furret': 'Furret', 'Meowscarada': 'Meowscarada', 'Talonflame': 'Talonflame'}
+for _a, _c in _ALIAS_LB.items():
+    if _c in _LB_THEME and _a not in _LB_THEME:
+        _LB_THEME[_a] = _LB_THEME[_c]
 _LC_THEME = set((st.get('locked_core') or st.get('party_order') or [])) | set(_LB_THEME.keys())
 _ALIAS_LC = {'Arcanine-Hisui': 'Arcanine (Hisuian Form)', 'Ninetales-Alola': 'Ninetales (Alolan Form)',
              'Toxtricity-Aevian': 'Toxtricity (Aevian Form)', 'Furret': 'Furret', 'Meowscarada': 'Meowscarada', 'Talonflame': 'Talonflame'}
@@ -896,7 +902,7 @@ IC = {
  'builder': '<path d="M4 20h16M6 16l4-10 4 6 4-8"/><circle cx="10" cy="6" r="1.5"/>',
  'dex': '<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="9" r="3"/><path d="M8.5 15h7M8.5 18h4"/>',
  'bench': '<rect x="3" y="10" width="18" height="4" rx="1"/><path d="M5 14v6M19 14v6M8 10V6h8v4"/>'}
-NAV = [('dex', 'Tiers'), ('fights', 'Fights'), ('planner', 'Team'), ('bench', 'Bench'), ('todo', 'To do'), ('items', 'Items'), ('community', 'Community')]   # 25 Nov (Vincent): Tiers (what he has) > Fights > Builder > To do > references   # 22 Nov: Boxes folded into To do   # 22 Nov: Cores tab removed (Vincent)
+NAV = [('dex', 'Tiers'), ('fights', 'Fights'), ('planner', 'Team'), ('todo', 'To do'), ('items', 'Items'), ('community', 'Community')]   # 25 Nov (Vincent): Tiers (what he has) > Fights > Builder > To do > references   # 22 Nov: Boxes folded into To do   # 22 Nov: Cores tab removed (Vincent)
 nav = '<nav class="appnav" aria-label="Guide">' + ''.join(
     f'<button type="button" data-go="{k}"><svg viewBox="0 0 24 24" aria-hidden="true">{IC[k]}</svg><span>{t}</span></button>' for k, t in NAV) + '</nav>'
 seg = ('<div class="seg" role="group" aria-label="Tier lists"><button type="button" data-go="tiers">Pokémon</button>'
