@@ -662,13 +662,14 @@ def todo_card(m):
     return (f'<div class="tcard"><div class="thead">{spr_species(nm_, "m")}<div><b>{E(nm_)}</b><span class="tplace">{E(place)}</span></div>'
             + (f'<span class="tlv">{E(lv)}</span>' if lv else '') + f'</div>' + (f'<ul class="tfix">{rows}</ul>' if rows else done) + '</div>')
 page = re.sub(r'<div class="tgroup pcard"><h3>(.*?) <span class="legend">(.*?)</span></h3><ul class="todo">(.*?)</ul></div>', todo_card, page, flags=re.S)
-# 22 Nov (Vincent): To do = one checklist in battle order on top, "Coming soon" at the bottom
+# v7.10 (29 Nov Vincent): To do flow in strict 5-step order
+# 1) Before next fight (collapsed) → 2) Step 1 Active Team → 3) Step 2 Move In → 4) Step 3 Move Out → 5) Step 4 Build cards → 6) Step 5 Coming soon
 def _todo_extra(page):
     i = page.find('<section aria-labelledby="s3">')
     if i < 0: return page
     j = page.find('</section>', i); sec = page[i:j]
     cards = {re.sub(r'<[^>]+>', '', m.group(1)).strip(): len(re.findall(r'<li>', m.group(2) or '')) + (1 if re.search(r'Lv \d+ → \d+', m.group(0)) else 0)
-             for m in re.finditer(r'<div class="tcard"><div class="thead">.*?<b>(.*?)</b>.*?(?:<ul class="tfix">(.*?)</ul>|<p class="tdone">)', sec, re.S)}   # 24 Nov: a level-up counts as a change
+             for m in re.finditer(r'<div class="tcard"><div class="thead">.*?<b>(.*?)</b>.*?(?:<ul class="tfix">(.*?)</ul>|<p class="tdone">)', sec, re.S)}
     fx = {'spector': 'Spector (day)', 'spector2': 'Spector (night)', 'jenner9': 'Spirit Jenner', 'amanda': 'Amanda', 'erick': 'Erick'}.get(st.get('fight') or '', '')
     li = ''
     for i_, n in enumerate(st.get('team') or []):
@@ -681,7 +682,28 @@ def _todo_extra(page):
             ('Gimmighoul', 'Gholdengo', '999 Gimmighoul Coins'), ('Porygon', 'Porygon2 / Porygon-Z', 'Hold until Eviolite (Ch. 13+) or Dubious Disc')]
     soon = ''.join('<li><b>' + E(b) + '</b><span>' + E(w) + '</span></li>' for a, b, w in SOON if a in own)
     soon += ('<li><b>Level cap 65</b><span>after Erick</span></li>' if int(st.get('cap') or 60) < 65 else '<li><b>Level cap 70</b><span>Rose Badge (Flora / Florin, Ch10)</span></li>' if int(st.get('cap') or 60) < 70 else '')
-    bottom = '<details class="tchk soon"><summary><h3 style="display:inline">Coming soon</h3></summary><ul>' + soon + '</ul></details>'
+    bottom = '<details class="tchk soon"><summary><h3 style="display:inline">Step 5 — Coming soon</h3></summary><ul>' + soon + '</ul></details>'
+    # pull BOXMOVES out of the Boxes section (s4) and inject between Step 1 and Step 4
+    _bx_m = re.search(r'<div class="bxmoves">.*?</div>\s*</div>', page, re.S)
+    _bxmoves = _bx_m.group(0) if _bx_m else BOXMOVES
+    if _bx_m: page = page[:_bx_m.start()] + page[_bx_m.end():]
+    _step2_3 = ('<h3 class="tsplit">Step 2 — Move In to Active</h3>'
+                + re.search(r'<div class="bxl in">.*?</div>', _bxmoves, re.S).group(0)
+                + '<h3 class="tsplit">Step 3 — Move Out to Overflow</h3>'
+                + re.search(r'<div class="bxl out">.*?</div>', _bxmoves, re.S).group(0))
+    # locate the '2) Non-Active' split in sec so we can insert Step 2/3 before it
+    _sp2 = sec.find('<h3 class="tsplit">2)')
+    # rename existing step headings
+    sec = sec.replace('1) Active Team (Main 6 — Must Do)', 'Step 1 — Active Team (Main 6 — Must Do)')
+    sec = sec.replace('2) Non-Active / Box Prep (Optional Between Chapters)', 'Step 4 — Non-Active / Box Prep (Optional Between Chapters)')
+    _sp2 = sec.find('<h3 class="tsplit">Step 4')
+    if _sp2 >= 0:
+        sec = sec[:_sp2] + _step2_3 + sec[_sp2:]
+    else:
+        sec = sec + _step2_3
+    # re-find s3 after the page edit (the BOXMOVES removal shifted offsets)
+    i = page.find('<section aria-labelledby="s3">')
+    j = page.find('</section>', i)
     h2 = re.search(r'<h2 id="s3">.*?</h2>', sec, re.S)
     sec2 = sec[:h2.end()] + top + sec[h2.end():] + bottom if h2 else sec
     return page[:i] + sec2 + page[j:]
