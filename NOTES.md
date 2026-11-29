@@ -874,3 +874,10 @@ python3 -I ../scripts/team/box_audit.py ../output/chapter8_report.html <new expo
 - 28 Nov: Jenner cleared, Chapter 10 start. Locked Ch10 core honored (Toxtricity-A / Furret-Crest / Meowscarada / Arcanine-H / Talonflame / Ninetales-A); Trick Room TM unlocked (chapter tool, not default); tiers reweighted 40% kit / 35% community / 25% in-game; Clown Caricature singles plan published.
 
 - 29 Nov: Builder tab renamed Team; shows all 6 locked members (not just those with a counter card for the fight). Active box never demotes Aevians / crest holders / state.active_keep. Phione + Phione Crest build added, Rhydon + Paras-A kept in Active. Red Overflow moves cut from 20 to 10.
+
+## 2026-11-29 — v2.1: new export + gates + Clown bars
+- New export parsed (538 Pokémon, 2026-11-28 20:35); old 24 Nov export discarded.
+- state.build_cards_for=[] + make_report5.py gate: no auto-build cards for Active/Overflow unless named (v2.1: never auto-edit pre-built Pokémon).
+- state.overflow_force applied AS-IS (Silvally, Slowking, Tangrowth, Mismagius-A, Braviary, Arcanine, Crawdaunt, Zoroark, Torterra, Dachsbun, Cyclizar, Unfezant, Typhlosion, Emboar, Rampardos, Drapion-A, Leavanny-A, Clawitzer, Dragalge, Vaporeon, Tsareena, Camerupt) — _protected() returns False for these.
+- state.boss_bars['clown'] = 4 bars (Giratina Ghost/Dragon, Pidgey, Blacephalon +1 all after break, Porygon-Z Wonder Guard + Toxic Orb). planner_tab.py renders a "Boss bars" card per form before the single lumped matchup.
+- To do shows 0 cards for the locked six (they already match the locked build); 17 red Overflow moves.

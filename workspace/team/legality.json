@@ -2,11 +2,6 @@
  "evo": [],
  "moves": [
   {
-   "name": "Sylveon",
-   "where": "Party",
-   "move": "Hyper Voice"
-  },
-  {
    "name": "Abra",
    "where": "#9",
    "move": "Psybeam"
@@ -18,18 +13,13 @@
   },
   {
    "name": "Blipbug",
-   "where": "#40",
+   "where": "#41",
    "move": "Expanding Force"
   },
   {
    "name": "Bulbasaur",
-   "where": "#50",
-   "move": "Amnesia"
-  },
-  {
-   "name": "Buneary",
    "where": "#51",
-   "move": "Cosmic Power"
+   "move": "Amnesia"
   },
   {
    "name": "Buneary",
@@ -37,103 +27,108 @@
    "move": "Cosmic Power"
   },
   {
+   "name": "Buneary",
+   "where": "#53",
+   "move": "Cosmic Power"
+  },
+  {
    "name": "Cacturne",
-   "where": "#54",
+   "where": "#55",
    "move": "Fake Out"
   },
   {
    "name": "Cacturne",
-   "where": "#54",
+   "where": "#55",
    "move": "Obstruct"
   },
   {
    "name": "Charcadet",
-   "where": "#66",
+   "where": "#67",
    "move": "Swords Dance"
   },
   {
    "name": "Charcadet",
-   "where": "#66",
+   "where": "#67",
    "move": "Shadow Claw"
   },
   {
    "name": "Charcadet",
-   "where": "#66",
+   "where": "#67",
    "move": "Bitter Blade"
   },
   {
    "name": "Charcadet",
-   "where": "#67",
+   "where": "#68",
    "move": "Flamethrower"
   },
   {
    "name": "Charcadet",
-   "where": "#67",
+   "where": "#68",
    "move": "Psyshock"
   },
   {
    "name": "Charcadet",
-   "where": "#67",
+   "where": "#68",
    "move": "Calm Mind"
   },
   {
    "name": "Claydol",
-   "where": "#77",
+   "where": "#78",
    "move": "Steel Beam"
   },
   {
    "name": "Claydol",
-   "where": "#77",
+   "where": "#78",
    "move": "Flamethrower"
   },
   {
    "name": "Claydol",
-   "where": "#77",
+   "where": "#78",
    "move": "Rock Blast"
   },
   {
    "name": "Corsola",
-   "where": "#83",
+   "where": "#85",
    "move": "Throat Chop"
   },
   {
    "name": "Crabominable",
-   "where": "#84",
+   "where": "#86",
    "move": "Crabhammer"
   },
   {
    "name": "Drifblim",
-   "where": "#110",
+   "where": "#112",
    "move": "Mystical Fire"
   },
   {
    "name": "Drifblim",
-   "where": "#110",
+   "where": "#112",
    "move": "Hurricane"
   },
   {
    "name": "Drifloon",
-   "where": "#111",
+   "where": "#114",
    "move": "Tail Whip"
   },
   {
    "name": "Drifloon",
-   "where": "#111",
+   "where": "#114",
    "move": "Nuzzle"
   },
   {
    "name": "Drifloon",
-   "where": "#111",
+   "where": "#114",
    "move": "Tackle"
   },
   {
    "name": "Empoleon",
-   "where": "#130",
+   "where": "#132",
    "move": "Icy Wind"
   },
   {
    "name": "Flamigo",
-   "where": "#139",
+   "where": "#141",
    "move": "U-turn"
   },
   {
@@ -153,7 +148,7 @@
   },
   {
    "name": "Jynx",
-   "where": "#191",
+   "where": "#190",
    "move": "Nasty Plot"
   },
   {
@@ -238,158 +233,198 @@
   },
   {
    "name": "Persian",
-   "where": "#299",
+   "where": "#297",
    "move": "Tail Slap"
   },
   {
    "name": "Persian",
-   "where": "#299",
+   "where": "#297",
    "move": "Destiny Bond"
   },
   {
    "name": "Persian",
-   "where": "#299",
+   "where": "#297",
    "move": "Glare"
   },
   {
    "name": "Pidove",
-   "where": "#306",
+   "where": "#304",
    "move": "Hone Claws"
   },
   {
    "name": "Pidove",
-   "where": "#306",
+   "where": "#304",
    "move": "Dual Wingbeat"
   },
   {
    "name": "Porygon",
-   "where": "#315",
+   "where": "#314",
    "move": "Nasty Plot"
   },
   {
    "name": "Purugly",
-   "where": "#321",
+   "where": "#318",
    "move": "Thrash"
   },
   {
    "name": "Purugly",
-   "where": "#321",
+   "where": "#318",
    "move": "Swords Dance"
   },
   {
    "name": "Purugly",
-   "where": "#321",
+   "where": "#318",
    "move": "Earthquake"
   },
   {
    "name": "Pyukumuku",
-   "where": "#322",
+   "where": "#320",
    "move": "Block"
   },
   {
    "name": "Pyukumuku",
-   "where": "#323",
+   "where": "#321",
    "move": "Block"
   },
   {
    "name": "Quagsire",
-   "where": "#324",
+   "where": "#322",
    "move": "Lava Plume"
   },
   {
    "name": "Rapidash",
-   "where": "#327",
+   "where": "#325",
    "move": "Fell Stinger"
   },
   {
    "name": "Rapidash",
-   "where": "#327",
+   "where": "#325",
    "move": "High Horsepower"
   },
   {
    "name": "Rhydon",
-   "where": "#333",
+   "where": "#330",
    "move": "Headlong Rush"
   },
   {
    "name": "Stunfisk-Galar",
-   "where": "#390",
+   "where": "#385",
    "move": "Gyro Ball"
   },
   {
    "name": "Stunfisk-Galar",
-   "where": "#390",
+   "where": "#385",
    "move": "Nature Power"
   },
   {
    "name": "Stunfisk-Galar",
-   "where": "#390",
+   "where": "#385",
    "move": "Earthquake"
   },
   {
    "name": "Tatsugiri Droopy Form",
-   "where": "#408",
+   "where": "#402",
    "move": "Searing Shot"
   },
   {
    "name": "Throh",
-   "where": "#418",
+   "where": "#411",
    "move": "Knock Off"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#444",
+   "where": "#438",
    "move": "Roost"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#444",
+   "where": "#438",
    "move": "Magic Powder"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#444",
+   "where": "#438",
    "move": "Psychic"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#444",
+   "where": "#438",
    "move": "Destiny Bond"
   },
   {
    "name": "Vulpix",
-   "where": "#448",
+   "where": "#442",
    "move": "Heat Wave"
   },
   {
    "name": "Wiglett",
-   "where": "#456",
+   "where": "#450",
    "move": "Endure"
   },
   {
    "name": "Wooper-Paldea",
-   "where": "#461",
+   "where": "#455",
    "move": "Earth Power"
   },
   {
    "name": "Arcanine",
-   "where": "#478",
+   "where": "#485",
    "move": "Close Combat"
   },
   {
    "name": "Crawdaunt",
-   "where": "#487",
+   "where": "#492",
    "move": "Dragon Dance"
   },
   {
-   "name": "Mismagius-Aevian",
+   "name": "Froslass-Aevian",
+   "where": "#499",
+   "move": "Water Spout"
+  },
+  {
+   "name": "Gastrodon",
    "where": "#502",
+   "move": "Scald"
+  },
+  {
+   "name": "Gastrodon",
+   "where": "#502",
+   "move": "Ice Beam"
+  },
+  {
+   "name": "Mismagius-Aevian",
+   "where": "#510",
    "move": "Confuse Ray"
   },
   {
+   "name": "Slowking-Galar",
+   "where": "#524",
+   "move": "Flamethrower"
+  },
+  {
+   "name": "Sylveon",
+   "where": "#527",
+   "move": "Hyper Voice"
+  },
+  {
+   "name": "Sylveon",
+   "where": "#527",
+   "move": "Mystical Fire"
+  },
+  {
+   "name": "Sylveon",
+   "where": "#527",
+   "move": "Psyshock"
+  },
+  {
    "name": "Torterra",
-   "where": "#515",
+   "where": "#529",
    "move": "Heavy Slam"
+  },
+  {
+   "name": "Zoroark-Hisui",
+   "where": "#538",
+   "move": "Hyper Voice"
   }
  ],
  "devolve": [],

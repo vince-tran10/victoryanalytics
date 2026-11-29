@@ -1,0 +1,688 @@
+[
+ {
+  "dump": 469,
+  "owned": "Deerling",
+  "level": 65,
+  "now_ability": "Serene Grace",
+  "now_moves": [
+   "Charm",
+   "Double-Edge",
+   "Solar Beam",
+   "Headbutt"
+  ],
+  "final": "Sawsbuck",
+  "evolve": "Sawsbuck (Level 34)",
+  "gate": "",
+  "types": "Normal/Grass",
+  "score": 0.522,
+  "tier": "B",
+  "ability": "Sap Sipper",
+  "capsule": true,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Double-Edge",
+   "Megahorn",
+   "Bounce",
+   "Protect"
+  ],
+  "move_src": {
+   "Double-Edge": "known",
+   "Megahorn": "Lv 1",
+   "Bounce": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.72,
+   "danni": 1.16,
+   "troye": 0.52,
+   "zena": 0.76,
+   "marcie": 1.17,
+   "clown": -0.06,
+   "flora": 0.63,
+   "florin": 0.4
+  }
+ },
+ {
+  "dump": 470,
+  "owned": "Starly",
+  "level": 65,
+  "now_ability": "Reckless",
+  "now_moves": [
+   "Growl",
+   "Quick Attack",
+   "Feather Dance",
+   "Revenge"
+  ],
+  "final": "Staraptor",
+  "evolve": "Staravia (Level 14); Staraptor (Level 34)",
+  "gate": "",
+  "types": "Normal/Flying",
+  "score": 0.751,
+  "tier": "S",
+  "ability": "Intimidate",
+  "capsule": true,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Brave Bird",
+   "Close Combat",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_src": {
+   "Brave Bird": "Lv 49",
+   "Close Combat": "evolution",
+   "Double-Edge": "Egg",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 1.1,
+   "danni": 1.28,
+   "troye": 1.07,
+   "zena": 0.93,
+   "marcie": 1.08,
+   "clown": 0.26,
+   "flora": 0.65,
+   "florin": 0.68
+  }
+ },
+ {
+  "dump": 471,
+  "owned": "Scolipede",
+  "level": 65,
+  "now_ability": "Speed Boost",
+  "now_moves": [
+   "Take Down",
+   "Agility",
+   "Toxic",
+   "Venom Drench"
+  ],
+  "final": "Scolipede",
+  "evolve": "",
+  "gate": "",
+  "types": "Bug/Poison",
+  "score": 0.457,
+  "tier": "C",
+  "ability": "Swarm",
+  "capsule": true,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "X-Scissor",
+   "Steamroller",
+   "Bug Bite",
+   "Protect"
+  ],
+  "move_src": {
+   "X-Scissor": "TM81",
+   "Steamroller": "known",
+   "Bug Bite": "Lv 20",
+   "Protect": "Lv 1"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.32,
+   "danni": 0.81,
+   "troye": 0.5,
+   "zena": 0.67,
+   "marcie": 1.1,
+   "clown": -0.05,
+   "flora": 0.5,
+   "florin": 0.61
+  }
+ },
+ {
+  "dump": 472,
+  "owned": "Geodude",
+  "level": 65,
+  "now_ability": "Sturdy",
+  "now_moves": [
+   "Self-Destruct",
+   "Stealth Rock",
+   "Rock Blast",
+   "Earthquake"
+  ],
+  "final": "Graveler",
+  "evolve": "Graveler (Level 25)",
+  "gate": "",
+  "types": "Rock/Ground",
+  "score": 0.239,
+  "tier": "D",
+  "ability": "Sturdy",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Earthquake",
+   "Stone Edge",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_src": {
+   "Earthquake": "known",
+   "Stone Edge": "Lv 54",
+   "Double-Edge": "Lv 50",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.7,
+   "danni": 0.84,
+   "troye": 0.47,
+   "zena": 0.91,
+   "marcie": 0.3,
+   "clown": 0.03,
+   "flora": -0.09,
+   "florin": -0.12
+  }
+ },
+ {
+  "dump": 473,
+  "owned": "Fomantis",
+  "level": 65,
+  "now_ability": "Leaf Guard",
+  "now_moves": [
+   "Sweet Scent",
+   "Slash",
+   "X-Scissor",
+   "Synthesis"
+  ],
+  "final": "Lurantis",
+  "evolve": "Lurantis (LevelDay 34)",
+  "gate": "",
+  "types": "Grass",
+  "score": 0.518,
+  "tier": "B",
+  "ability": "Leaf Guard",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Leaf Blade",
+   "X-Scissor",
+   "Superpower",
+   "Protect"
+  ],
+  "move_src": {
+   "Leaf Blade": "Lv 44",
+   "X-Scissor": "known",
+   "Superpower": "Egg",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.69,
+   "danni": 0.68,
+   "troye": 0.74,
+   "zena": 0.92,
+   "marcie": 1.06,
+   "clown": -0.04,
+   "flora": 0.46,
+   "florin": 0.55
+  }
+ },
+ {
+  "dump": 474,
+  "owned": "Impidimp",
+  "level": 65,
+  "now_ability": "Frisk",
+  "now_moves": [
+   "Torment",
+   "Dark Pulse",
+   "Nasty Plot",
+   "Play Rough"
+  ],
+  "final": "Grimmsnarl",
+  "evolve": "Morgrem (Level 32); Grimmsnarl (Level 42)",
+  "gate": "",
+  "types": "Dark/Fairy",
+  "score": 0.565,
+  "tier": "B",
+  "ability": "Frisk",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Play Rough",
+   "Sucker Punch",
+   "Spirit Break",
+   "Protect"
+  ],
+  "move_src": {
+   "Play Rough": "known",
+   "Sucker Punch": "Lv 24",
+   "Spirit Break": "evolution",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.75,
+   "danni": 1.04,
+   "troye": 0.68,
+   "zena": 0.89,
+   "marcie": 0.65,
+   "clown": 0.32,
+   "flora": 0.37,
+   "florin": 0.53
+  }
+ },
+ {
+  "dump": 475,
+  "owned": "Girafarig",
+  "level": 65,
+  "now_ability": "Early Bird",
+  "now_moves": [
+   "Crunch",
+   "Baton Pass",
+   "Nasty Plot",
+   "Psychic"
+  ],
+  "final": "Farigiraf",
+  "evolve": "Farigiraf (HasMove Twinbeam)",
+  "gate": "",
+  "types": "Normal/Psychic",
+  "score": 0.639,
+  "tier": "A",
+  "ability": "Armor Tail",
+  "capsule": false,
+  "nature": "Modest",
+  "evs": {
+   "SpA": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Psychic",
+   "Magma Drift",
+   "Signal Beam",
+   "Protect"
+  ],
+  "move_src": {
+   "Psychic": "known",
+   "Magma Drift": "TM110",
+   "Signal Beam": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.93,
+   "danni": 1.14,
+   "troye": 0.8,
+   "zena": 0.68,
+   "marcie": 0.88,
+   "clown": 0.18,
+   "flora": 0.6,
+   "florin": 0.67
+  }
+ },
+ {
+  "dump": 476,
+  "owned": "Dachsbun",
+  "level": 65,
+  "now_ability": "Well-Baked Body",
+  "now_moves": [
+   "Double-Edge",
+   "Charm",
+   "Crunch",
+   "Last Resort"
+  ],
+  "final": "Dachsbun",
+  "evolve": "",
+  "gate": "",
+  "types": "Fairy",
+  "score": 0.445,
+  "tier": "C",
+  "ability": "Well-Baked",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Play Rough",
+   "Fire Fang",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_src": {
+   "Play Rough": "Lv 18",
+   "Fire Fang": "TM141",
+   "Double-Edge": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.81,
+   "danni": 0.91,
+   "troye": 0.65,
+   "zena": 0.71,
+   "marcie": 0.56,
+   "clown": 0.11,
+   "flora": 0.18,
+   "florin": 0.44
+  }
+ },
+ {
+  "dump": 477,
+  "owned": "Cyclizar",
+  "level": 65,
+  "now_ability": "Regenerator",
+  "now_moves": [
+   "Shift Gear",
+   "Dragon Pulse",
+   "Double-Edge",
+   "Dragon Rush"
+  ],
+  "final": "Cyclizar",
+  "evolve": "",
+  "gate": "",
+  "types": "Dragon/Normal",
+  "score": 0.476,
+  "tier": "C",
+  "ability": "Regenerator",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Double-Edge",
+   "Dragon Rush",
+   "Overheat",
+   "Protect"
+  ],
+  "move_src": {
+   "Double-Edge": "known",
+   "Dragon Rush": "known",
+   "Overheat": "TM50",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.7,
+   "danni": 1.07,
+   "troye": 0.55,
+   "zena": 0.88,
+   "marcie": 0.82,
+   "clown": -0.03,
+   "flora": 0.55,
+   "florin": 0.28
+  }
+ },
+ {
+  "dump": 478,
+  "owned": "Miltank",
+  "level": 65,
+  "now_ability": "Scrappy",
+  "now_moves": [
+   "Play Rough",
+   "Charm",
+   "High Horsepower",
+   "Curse"
+  ],
+  "final": "Miltank",
+  "evolve": "",
+  "gate": "",
+  "types": "Normal",
+  "score": 0.542,
+  "tier": "B",
+  "ability": "Scrappy",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Double-Edge",
+   "Play Rough",
+   "Work Up",
+   "Protect"
+  ],
+  "move_src": {
+   "Double-Edge": "Egg",
+   "Play Rough": "known",
+   "Work Up": "TM01",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.9,
+   "danni": 1.16,
+   "troye": 0.61,
+   "zena": 0.83,
+   "marcie": 0.78,
+   "clown": 0.19,
+   "flora": 0.33,
+   "florin": 0.47
+  }
+ },
+ {
+  "dump": 479,
+  "owned": "Inkay",
+  "level": 65,
+  "now_ability": "Infiltrator",
+  "now_moves": [
+   "Switcheroo",
+   "Foul Play",
+   "Topsy-Turvy",
+   "Superpower"
+  ],
+  "final": "Malamar",
+  "evolve": "Malamar (Level 30)",
+  "gate": "",
+  "types": "Dark/Psychic",
+  "score": 0.567,
+  "tier": "B",
+  "ability": "Infiltrator",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Foul Play",
+   "Psycho Cut",
+   "Superpower",
+   "Protect"
+  ],
+  "move_src": {
+   "Foul Play": "known",
+   "Psycho Cut": "Lv 27",
+   "Superpower": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.7,
+   "danni": 1.1,
+   "troye": 0.87,
+   "zena": 0.87,
+   "marcie": 0.79,
+   "clown": 0.32,
+   "flora": 0.35,
+   "florin": 0.46
+  }
+ },
+ {
+  "dump": 480,
+  "owned": "Inkay",
+  "level": 65,
+  "now_ability": "Infiltrator",
+  "now_moves": [
+   "Switcheroo",
+   "Foul Play",
+   "Topsy-Turvy",
+   "Superpower"
+  ],
+  "final": "Malamar",
+  "evolve": "Malamar (Level 30)",
+  "gate": "",
+  "types": "Dark/Psychic",
+  "score": 0.567,
+  "tier": "B",
+  "ability": "Infiltrator",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Foul Play",
+   "Psycho Cut",
+   "Superpower",
+   "Protect"
+  ],
+  "move_src": {
+   "Foul Play": "known",
+   "Psycho Cut": "Lv 27",
+   "Superpower": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.7,
+   "danni": 1.1,
+   "troye": 0.87,
+   "zena": 0.87,
+   "marcie": 0.79,
+   "clown": 0.32,
+   "flora": 0.35,
+   "florin": 0.46
+  }
+ },
+ {
+  "dump": 481,
+  "owned": "Inkay",
+  "level": 65,
+  "now_ability": "Suction Cups",
+  "now_moves": [
+   "Switcheroo",
+   "Foul Play",
+   "Topsy-Turvy",
+   "Superpower"
+  ],
+  "final": "Malamar",
+  "evolve": "Malamar (Level 30)",
+  "gate": "",
+  "types": "Dark/Psychic",
+  "score": 0.567,
+  "tier": "B",
+  "ability": "Suction Cups",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Foul Play",
+   "Psycho Cut",
+   "Superpower",
+   "Protect"
+  ],
+  "move_src": {
+   "Foul Play": "known",
+   "Psycho Cut": "Lv 27",
+   "Superpower": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.7,
+   "danni": 1.1,
+   "troye": 0.87,
+   "zena": 0.87,
+   "marcie": 0.79,
+   "clown": 0.32,
+   "flora": 0.35,
+   "florin": 0.46
+  }
+ },
+ {
+  "dump": 482,
+  "owned": "Inkay",
+  "level": 65,
+  "now_ability": "Infiltrator",
+  "now_moves": [
+   "Switcheroo",
+   "Foul Play",
+   "Topsy-Turvy",
+   "Superpower"
+  ],
+  "final": "Malamar",
+  "evolve": "Malamar (Level 30)",
+  "gate": "",
+  "types": "Dark/Psychic",
+  "score": 0.567,
+  "tier": "B",
+  "ability": "Infiltrator",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Foul Play",
+   "Psycho Cut",
+   "Superpower",
+   "Protect"
+  ],
+  "move_src": {
+   "Foul Play": "known",
+   "Psycho Cut": "Lv 27",
+   "Superpower": "known",
+   "Protect": "TM17"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.7,
+   "danni": 1.1,
+   "troye": 0.87,
+   "zena": 0.87,
+   "marcie": 0.79,
+   "clown": 0.32,
+   "flora": 0.35,
+   "florin": 0.46
+  }
+ }
+]

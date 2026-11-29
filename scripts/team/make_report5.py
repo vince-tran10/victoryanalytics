@@ -710,10 +710,18 @@ _PROTECT = set(_ST.get('protect_active_kinds') or [])   # 29 Nov: never demote A
 try:
     _ROWS = {r['owned_as']: r for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'tier_all.json')))['rows'] if r.get('owned_as')}
 except Exception: _ROWS = {}
+try:
+    _ST = json.load(open(os.path.join(TEAMD if 'TEAMD' in dir() else os.path.dirname(os.path.abspath(F9N)), 'state.json')))
+except Exception:
+    _ST = {}
+_OVF_FORCE = set((_ST.get('overflow_force') or []))
+_BUILD_FOR = set((_ST.get('build_cards_for') or []))
+_LOCKED = set((_ST.get('locked_core') or []))
 def _protected(sp, item=''):
-    if sp in _KEEP: return True
     r = _ROWS.get(sp) or {}
     nm = r.get('name') or sp
+    if nm in _OVF_FORCE or sp in _OVF_FORCE: return False  # v2.1 verbatim demote
+    if sp in _KEEP: return True
     if nm in _KEEP: return True
     if r.get('kind') in _PROTECT: return True
     if (item or '').endswith('Crest') or (r.get('item') or '').endswith('Crest') or 'Aevian' in nm or 'Hisui' in nm or 'Alola' in nm or 'Galar' in nm or 'Paldea' in nm: return True
@@ -826,6 +834,9 @@ for (sp, n, box), ch in sorted(PROFILE.items(), key=lambda kv: (kv[0][2] != 'Par
     if box == 'Party' and sp not in (CF_NAMES if CF else IDEAL): continue   # leaving the party
     if CF and box == 'Active': continue   # fight mode: only the lineup and staging verdicts, no generic Active-box rebuilds
     if str(ACTIONS.get(n, '')).startswith('Move to Overflow'): continue   # no build card for a mon going to Overflow
+    # v2.1 (28 Nov Vincent): no auto-build cards for Active/Overflow unless named in state.build_cards_for
+    if box in ('Active', 'Overflow') and _BUILD_FOR and sp not in _BUILD_FOR and disp(sp) not in _BUILD_FOR: continue
+    if box in ('Active', 'Overflow') and not _BUILD_FOR and sp not in _LOCKED and disp(sp) not in _LOCKED: continue
     if ch: _cards.append((1 if box == 'Party' else 2, sp, f'{box} #{n}', ch))
 # 23 Nov: never two cards for one Pokemon (a team card "Active #N -> party" + a generic Active #N card): merge into the first
 _seen = {}

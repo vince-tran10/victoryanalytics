@@ -1,12 +1,12 @@
 {
  "_doc": "Read/written by scripts/team/update.py. Edit by hand only to change the six or its moves.",
- "export": "party_and_boxes_2026-11-24_2054.txt",
- "export_label": "24 Nov 20:54",
- "active_start": 475,
+ "export": "party_and_boxes_2026-11-28_2035.txt",
+ "export_label": "28 Nov 20:35",
+ "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 420,
- "run": 434,
- "final": 438,
+ "roster": 422,
+ "run": 436,
+ "final": 440,
  "done": [
   "aelita",
   "amanda",
@@ -986,5 +986,69 @@
  "protect_active_kinds": [
   "aevian",
   "crest"
- ]
+ ],
+ "build_cards_for": [],
+ "overflow_force": [
+  "Silvally",
+  "Slowking",
+  "Tangrowth",
+  "Mismagius (Aevian Form)",
+  "Braviary",
+  "Arcanine",
+  "Crawdaunt",
+  "Zoroark",
+  "Torterra",
+  "Dachsbun",
+  "Cyclizar",
+  "Unfezant",
+  "Typhlosion",
+  "Emboar",
+  "Rampardos",
+  "Drapion (Aevian Form)",
+  "Leavanny (Aevian Form)",
+  "Clawitzer",
+  "Dragalge",
+  "Vaporeon",
+  "Tsareena",
+  "Camerupt"
+ ],
+ "boss_bars": {
+  "clown": [
+   {
+    "bar": 1,
+    "name": "Giratina",
+    "types": [
+     "Ghost",
+     "Dragon"
+    ],
+    "note": "Shadow Force / Dragon Pulse / Will-O-Wisp"
+   },
+   {
+    "bar": 2,
+    "name": "Pidgey",
+    "types": [
+     "Normal",
+     "Flying"
+    ],
+    "note": "Tiny HP; one-shot with any attack"
+   },
+   {
+    "bar": 3,
+    "name": "Blacephalon",
+    "types": [
+     "Fire",
+     "Ghost"
+    ],
+    "note": "+1 all stats after break; Mind Blown / Shadow Ball"
+   },
+   {
+    "bar": 4,
+    "name": "Porygon-Z",
+    "types": [
+     "Normal"
+    ],
+    "note": "Wonder Guard + Toxic Orb; stall with Protect, it poisons itself"
+   }
+  ]
+ }
 }

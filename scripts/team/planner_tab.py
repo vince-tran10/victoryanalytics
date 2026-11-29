@@ -321,6 +321,19 @@ for k, n in enumerate(_lock):
                 + (_stats(ss.get('stats') or {}, ss.get('spe_field')) if ss else '')
                 + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in moves_) + '</div></li>')
 HB += f'<article class="plc"><h3>Your team</h3><ul class="ctrl">{_TEAM_H}</ul></article>'
+# 28 Nov v2.1: multi-form bosses (Clown) render ONE card per form/bar instead of a lumped single-foe
+try:
+    _ST2 = json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'workspace', 'team', 'state.json')))
+except Exception:
+    _ST2 = {}
+_BARS = ((_ST2.get('boss_bars') or {}).get(P.get('fight') or '') or [])
+if _BARS:
+    _bh = ''
+    for b in _BARS:
+        _bh += (f'<li class="mu-six mu-bar"><div class="mu-h"><b>Bar {b.get("bar","?")}: {E(b.get("name",""))}</b></div>'
+                '<div class="ctr-types">' + ''.join(pill(t) for t in (b.get("types") or [])) + '</div>'
+                f'<div class="psub">How to handle</div><div class="pans">{E(b.get("note",""))}</div></li>')
+    HB += f'<article class="plc"><h3>Boss bars (by form)</h3><div class="pmuted">Each shield break swaps in a new form with its own stats and item — plan per bar.</div><ul class="ctrl">{_bh}</ul></article>'
 HB += (f'<article class="plc"><h3>Matchups</h3><div class="pmuted">{nh} of {len(P.get("counters") or [])} are hard counters · tap one to open it</div>'
        f'<ul class="ctrl">{rows_}</ul></article>')
 css += '''<style id="ctr-css">.ctrl { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px }

@@ -94,6 +94,25 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Staraptor": {
+  "ability": "INTIMIDATE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Belt",
+  "moves": [
+   "Close Combat",
+   "Brave Bird",
+   "Quick Attack",
+   "Protect"
+  ],
+  "move_ids": [
+   "CLOSECOMBAT",
+   "BRAVEBIRD",
+   "QUICKATTACK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Florges": {
   "ability": "FLOWERVEIL",
   "nature": "Modest",
@@ -455,6 +474,25 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Arcanine (Hisuian Form)": {
+  "ability": "ROCKHEAD",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Hard Stone",
+  "moves": [
+   "Flare Blitz",
+   "Head Smash",
+   "Extreme Speed",
+   "Protect"
+  ],
+  "move_ids": [
+   "FLAREBLITZ",
+   "EXTREMESPEED",
+   "HEADSMASH"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
  "Centiskorch": {
   "ability": "FLASHFIRE",
   "nature": "Adamant",
@@ -624,6 +662,25 @@
   "role": "support",
   "source": "game"
  },
+ "Frosmoth": {
+  "ability": "ICESCALES",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silver Powder",
+  "moves": [
+   "Bug Buzz",
+   "Quiver Dance",
+   "Stun Spore",
+   "Aurora Beam"
+  ],
+  "move_ids": [
+   "BUGBUZZ",
+   "QUIVERDANCE",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
  "Grapploct": {
   "ability": "LIMBER",
   "nature": "Adamant",
@@ -680,25 +737,6 @@
   ],
   "role": "attacker",
   "source": "game"
- },
- "Arcanine (Hisuian Form)": {
-  "ability": "ROCKHEAD",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Hard Stone",
-  "moves": [
-   "Flare Blitz",
-   "Head Smash",
-   "Extreme Speed",
-   "Protect"
-  ],
-  "move_ids": [
-   "FLAREBLITZ",
-   "EXTREMESPEED",
-   "HEADSMASH"
-  ],
-  "role": "attacker",
-  "source": "your team"
  },
  "Passimian": {
   "ability": "RECEIVER",
@@ -848,25 +886,6 @@
   "role": "attacker",
   "source": "engine"
  },
- "Slowking (Galarian Form)": {
-  "ability": "Regenerator",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Poison Barb",
-  "moves": [
-   "Sludge Bomb",
-   "Psychic",
-   "Thunder Wave",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLUDGEBOMB",
-   "CHILLYRECEPTION",
-   "PSYCHIC"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
  "Marowak (Alolan Form)": {
   "ability": "ROCKHEAD",
   "nature": "Adamant",
@@ -962,6 +981,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Grimmsnarl": {
+  "ability": "PRANKSTER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Fairy Feather",
+  "moves": [
+   "Spirit Break",
+   "Thunder Wave",
+   "Sucker Punch",
+   "Protect"
+  ],
+  "move_ids": [
+   "SPIRITBREAK",
+   "THUNDERWAVE",
+   "SUCKERPUNCH"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Musharna": {
   "ability": "FOREWARN",
   "nature": "Modest",
@@ -999,6 +1037,25 @@
   ],
   "role": "attacker",
   "source": "game"
+ },
+ "Meowscarada": {
+  "ability": "PROTEAN",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Miracle Seed",
+  "moves": [
+   "Flower Trick",
+   "Knock Off",
+   "Play Rough",
+   "Protect"
+  ],
+  "move_ids": [
+   "FLOWERTRICK",
+   "UTURN",
+   "KNOCKOFF"
+  ],
+  "role": "attacker",
+  "source": "your team"
  },
  "Vileplume": {
   "ability": "EFFECTSPORE",
@@ -1057,25 +1114,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Frosmoth": {
-  "ability": "ICESCALES",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silver Powder",
-  "moves": [
-   "Bug Buzz",
-   "Quiver Dance",
-   "Stun Spore",
-   "Aurora Beam"
-  ],
-  "move_ids": [
-   "BUGBUZZ",
-   "QUIVERDANCE",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
  "Pyroar": {
   "ability": "UNNERVE",
   "nature": "Timid",
@@ -1094,6 +1132,25 @@
   ],
   "role": "attacker",
   "source": "game"
+ },
+ "Farigiraf": {
+  "ability": "ARMORTAIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psychic",
+   "Baton Pass",
+   "Magma Drift",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHIC",
+   "BATONPASS",
+   "MAGMADRIFT"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
  },
  "Wyrdeer": {
   "ability": "INTIMIDATE",
@@ -1247,25 +1304,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Meowscarada": {
-  "ability": "PROTEAN",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Miracle Seed",
-  "moves": [
-   "Flower Trick",
-   "Knock Off",
-   "Play Rough",
-   "Protect"
-  ],
-  "move_ids": [
-   "FLOWERTRICK",
-   "UTURN",
-   "KNOCKOFF"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
  "Alcremie": {
   "ability": "SWEETVEIL",
   "nature": "Modest",
@@ -1303,6 +1341,25 @@
   ],
   "role": "attacker",
   "source": "game"
+ },
+ "Slowking (Galarian Form)": {
+  "ability": "Regenerator",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Poison Barb",
+  "moves": [
+   "Sludge Bomb",
+   "Psychic",
+   "Thunder Wave",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLUDGEBOMB",
+   "CHILLYRECEPTION",
+   "FLAMETHROWER"
+  ],
+  "role": "attacker",
+  "source": "your team"
  },
  "Clawitzer": {
   "ability": "MEGALAUNCHER",
@@ -2009,7 +2066,7 @@
   "ability": "GALEWINGS",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
+  "item": "Flying Gem",
   "moves": [
    "Acrobatics",
    "Flare Blitz",
@@ -2022,8 +2079,7 @@
    "ACROBATICS"
   ],
   "role": "attacker",
-  "source": "your team",
-  "item_wanted": "Flying Gem"
+  "source": "your team"
  },
  "Venomoth": {
   "ability": "TINTEDLENS",
@@ -2878,7 +2934,7 @@
   "ability": "SNOWWARNING",
   "nature": "Timid",
   "evs": "252 SpA / 252 Spe",
-  "item": "Never-Melt Ice",
+  "item": "Light Clay",
   "moves": [
    "Blizzard",
    "Aurora Veil",
@@ -2891,8 +2947,7 @@
    "BLIZZARD"
   ],
   "role": "attacker",
-  "source": "your team",
-  "item_wanted": "Light Clay"
+  "source": "your team"
  },
  "Gastrodon (West Aevian Form)": {
   "ability": "STORMDRAIN",
@@ -2985,25 +3040,6 @@
    "POISONJAB",
    "CRUNCH",
    "ICEFANG"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Garbodor": {
-  "ability": "STENCH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Poison Barb",
-  "moves": [
-   "Gunk Shot",
-   "Body Slam",
-   "Toxic",
-   "Protect"
-  ],
-  "move_ids": [
-   "GUNKSHOT",
-   "BODYSLAM",
-   "TOXIC"
   ],
   "role": "attacker",
   "source": "game"
@@ -3249,6 +3285,25 @@
    "FURYCUTTER",
    "NIGHTSLASH",
    "BUGBITE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Garbodor": {
+  "ability": "STENCH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Poison Barb",
+  "moves": [
+   "Gunk Shot",
+   "Body Slam",
+   "Toxic",
+   "Protect"
+  ],
+  "move_ids": [
+   "GUNKSHOT",
+   "BODYSLAM",
+   "TOXIC"
   ],
   "role": "attacker",
   "source": "game"
@@ -3726,6 +3781,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Throh": {
+  "ability": "GUTS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Belt",
+  "moves": [
+   "Circle Throw",
+   "Knock Off",
+   "Bulldoze",
+   "Protect"
+  ],
+  "move_ids": [
+   "CIRCLETHROW",
+   "KNOCKOFF",
+   "BULLDOZE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Roserade (Aevian Form)": {
   "ability": "TECHNICIAN",
   "nature": "Timid",
@@ -4136,6 +4210,25 @@
    "ICICLECRASH",
    "SNOWSCAPE",
    "IRONHEAD"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Miltank": {
+  "ability": "THICKFAT",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Milk Drink",
+   "Body Slam",
+   "Hammer Arm",
+   "Protect"
+  ],
+  "move_ids": [
+   "MILKDRINK",
+   "BODYSLAM",
+   "HAMMERARM"
   ],
   "role": "attacker",
   "source": "game"
@@ -4852,23 +4945,6 @@
    "QUIVERDANCE",
    "BUGBUZZ",
    "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Throh": {
-  "ability": "GUTS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Belt",
-  "moves": [
-   "Circle Throw",
-   "Bulldoze",
-   "Protect"
-  ],
-  "move_ids": [
-   "CIRCLETHROW",
-   "BULLDOZE"
   ],
   "role": "attacker",
   "source": "game"
@@ -5803,6 +5879,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Gastrodon": {
+  "ability": "STORMDRAIN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Earth Power",
+   "Muddy Water",
+   "Yawn",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "EARTHPOWER",
+   "SCALD"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
  "Spidops": {
   "ability": "STAKEOUT",
   "nature": "Adamant",
@@ -5821,25 +5916,6 @@
   ],
   "role": "attacker",
   "source": "game"
- },
- "Gastrodon": {
-  "ability": "STORMDRAIN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Earth Power",
-   "Muddy Water",
-   "Yawn",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "EARTHPOWER",
-   "SLUDGEBOMB"
-  ],
-  "role": "attacker",
-  "source": "your team"
  },
  "Illumise": {
   "ability": "OBLIVIOUS",
@@ -5931,6 +6007,44 @@
   ],
   "role": "attacker",
   "source": "game"
+ },
+ "Froslass (Aevian Form)": {
+  "ability": "ADAPTABILITY",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Mystic Water",
+  "moves": [
+   "Hydro Pump",
+   "Muddy Water",
+   "Giga Drain",
+   "Protect"
+  ],
+  "move_ids": [
+   "SOAK",
+   "HYDROPUMP",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "your rules"
+ },
+ "Cyclizar": {
+  "ability": "REGENERATOR",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Glasses",
+  "moves": [
+   "Knock Off",
+   "U-turn",
+   "Rapid Spin",
+   "Protect"
+  ],
+  "move_ids": [
+   "KNOCKOFF",
+   "UTURN",
+   "RAPIDSPIN"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
  },
  "Qwilfish": {
   "ability": "INTIMIDATE",
@@ -6121,25 +6235,6 @@
   ],
   "role": "attacker",
   "source": "engine"
- },
- "Froslass (Aevian Form)": {
-  "ability": "ADAPTABILITY",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Mystic Water",
-  "moves": [
-   "Hydro Pump",
-   "Muddy Water",
-   "Giga Drain",
-   "Protect"
-  ],
-  "move_ids": [
-   "SOAK",
-   "HYDROPUMP",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "your rules"
  },
  "Swirlix": {
   "ability": "SWEETVEIL",
@@ -6531,9 +6626,9 @@
    "Protect"
   ],
   "move_ids": [
+   "HYPERVOICE",
    "SHADOWBALL",
-   "NASTYPLOT",
-   "GRASSKNOT"
+   "NASTYPLOT"
   ],
   "role": "attacker",
   "source": "your team"
@@ -6831,7 +6926,7 @@
   "move_ids": [
    "SIGNALBEAM",
    "SURF",
-   "FACADE"
+   "SECRETPOWER"
   ],
   "role": "attacker",
   "source": "your team"
