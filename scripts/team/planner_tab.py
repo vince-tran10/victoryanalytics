@@ -488,9 +488,11 @@ for n in _bench:
 # v7 (29 Nov Vincent): the Bench cards live inside the To do tab as section 2) Non-Active / Box Prep (tabs.py folds sbench under To do).
 # No standalone 'Bench prep' tab or header exists elsewhere.
 _lh_note = _ST2.get('link_heart_note') or ''
-_note_h = f'<article class="plc"><h3>Link Heart &amp; Purified Shadow audit</h3><div class="pans">{E(_lh_note)}</div></article>' if _lh_note else ''
+# v7.4 (29 Nov Vincent): Link Heart audit + the 'build these at your own pace' blurb are both collapsible
+_note_h = f'<details class="plc"><summary><h3 style="display:inline">Link Heart &amp; Purified Shadow audit</h3></summary><div class="pans">{E(_lh_note)}</div></details>' if _lh_note else ''
+_blurb_h = '<details class="plc"><summary><span class="pmuted">Build these at your own pace between chapters — never on the pre-boss To do.</span></summary><div class="pans">Each card below is a full ideal build (evolution line, ability + capsule, nature, EVs, item, moves). Build them when you have time between chapters; none of them are required before any boss fight.</div></details>'
 bench_sec = (f'<section aria-labelledby="sbench">\n  <h2 id="sbench">2) Non-Active / Box Prep (optional between chapters)</h2>'
-             f'<div class="pmuted">Build these at your own pace between chapters — never on the pre-boss To do.</div>'
+             f'{_blurb_h}'
              f'<div class="pgrid">{_bh2}{_note_h}</div>\n</section>\n') if (_bh2 or _note_h) else ''
 # 25 Nov (Vincent): the old 'Checks' view (core / flex / mindset) is removed: the Builder's six is the one plan
 page = open(OUT, encoding='utf-8').read()
