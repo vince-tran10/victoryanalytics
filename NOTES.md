@@ -892,3 +892,14 @@ python3 -I ../scripts/team/box_audit.py ../output/chapter8_report.html <new expo
 - state.bench_prep + new Bench tab: full ideal profile (evo line, ability, nature, EVs, item, 4 moves) for Phione/Clodsire/Alomomola/Mandibuzz/Rhydon/Paras-A.
 - tier_all.py: kit bonuses (+15 Light Clay Veil/Snow Warning/Gale Wings/high-impact crests/No Guard Sing/Take Heart, +10 Knock Off/Unaware/Wide Guard) on top of the 40/35/25 blend.
 - Win-condition 4-step script on Team tab for clown/flora/florin.
+
+## 2026-11-29 — v2.1 nine targeted fixes
+1. state.party_order + locked_core + build_done: canonical 6 order (1 Ninetales-A, 2 Meowscarada, 3 Furret, 4 Toxtricity-A, 5 Talonflame, 6 Arcanine-H). make_report5 suppresses mint/EV/Ability lines for locked builds; only Level / Evolve / Teach-locked-move lines survive. Party-order callout card on Team tab.
+2. active_keep: pinned Gastrodon/Swampert/Whiscash/Golurk. skip_promote_n=[229] blocks Magnemite. Remote PC Defensive Swap card on Team tab.
+3. planner.py speed fix: recompute FAST from real Speed stats before writing matchup chip (fixes 'Slower' for Tox vs Giratina).
+4. state.win_con_script replaces hardcoded Clown steps; removes Knock Off Porygon-Z line; Protect-stall Toxic Orb.
+5. Florin → Doubles in bosses.py.
+6. state.custom_bench_moves / custom_cards: Clodsire Stomping Tantrum; Farigiraf no Magma Drift; Grimmsnarl keep Play Rough; Malamar keep Topsy-Turvy; Staraptor low-pri; Phione keeps Take Heart (user confirmed legal via Rare Candy + Debug).
+7. dedup_overflow_n=[480,481,482] — only Inkay #479 promoted.
+8. blocklist cleared → build cards exist for all promotions → C&A warning clears. SPEED_FIX disabled when a locked core is present (removes Ice Shard override).
+9. Rating card on Team tab: Ch10 Off 9.7 / Def 7.6 / Overall 8.7; General Off 9.3 / Def 6.2 → 8.1 with swap.

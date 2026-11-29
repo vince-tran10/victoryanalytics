@@ -1,13 +1,13 @@
 {
  "anchor_low": -0.016,
- "anchor_median": 0.168,
+ "anchor_median": 0.217,
  "team": {
-  "Toxtricity (Aevian Form)": 0.029,
-  "Furret": 0.145,
+  "Ninetales (Alolan Form)": 0.277,
   "Meowscarada": 0.168,
-  "Arcanine (Hisuian Form)": 0.324,
+  "Furret": 0.217,
+  "Toxtricity (Aevian Form)": 0.029,
   "Talonflame": -0.016,
-  "Ninetales (Alolan Form)": 0.277
+  "Arcanine (Hisuian Form)": 0.324
  },
  "rows": [
   {
@@ -105,6 +105,22 @@
    "tier": "S"
   },
   {
+   "name": "Typhlosion",
+   "crest": "Typhlosion Crest",
+   "held": false,
+   "where": "Active",
+   "dump": 531,
+   "with_crest": 0.391,
+   "without": 0.176,
+   "gain": 0.214,
+   "attacks": [
+    "Eruption",
+    "Shadow Claw"
+   ],
+   "ability": "FLASHFIRE",
+   "tier": "S"
+  },
+  {
    "name": "Thievul",
    "crest": "Thievul Crest",
    "held": false,
@@ -164,7 +180,7 @@
    "gain": 0.0,
    "attacks": [
     "Head Smash",
-    "Zen Headbutt"
+    "Dragon Claw"
    ],
    "ability": "MOLDBREAKER",
    "tier": "S"
@@ -213,8 +229,7 @@
    "gain": 0.081,
    "attacks": [
     "Psychic",
-    "Shadow Ball",
-    "Signal Beam"
+    "Shadow Ball"
    ],
    "ability": "MAGICGUARD",
    "tier": "S"
@@ -244,9 +259,9 @@
    "without": 0.286,
    "gain": 0.0,
    "attacks": [
-    "X-Scissor",
-    "Close Combat",
-    "Night Slash"
+    "Slash",
+    "Night Slash",
+    "Close Combat"
    ],
    "ability": "IMMUNITY",
    "tier": "S"
@@ -295,7 +310,7 @@
    "attacks": [
     "Poison Jab",
     "Night Slash",
-    "X-Scissor"
+    "Fire Fang"
    ],
    "ability": "INFILTRATOR",
    "tier": "S"
@@ -311,10 +326,25 @@
    "gain": 0.115,
    "attacks": [
     "Rock Blast",
-    "Tail Slap",
-    "Bullet Seed"
+    "Tail Slap"
    ],
    "ability": "SKILLLINK",
+   "tier": "S"
+  },
+  {
+   "name": "Furret",
+   "crest": "Furret Crest",
+   "held": true,
+   "where": "Party",
+   "dump": 2,
+   "with_crest": 0.255,
+   "without": 0.217,
+   "gain": 0.038,
+   "attacks": [
+    "Double-Edge",
+    "Shadow Claw"
+   ],
+   "ability": "FRISK",
    "tier": "S"
   },
   {
@@ -394,11 +424,11 @@
    "gain": 0.0,
    "attacks": [
     "Psybeam",
-    "Signal Beam",
-    "Shadow Ball"
+    "Shadow Ball",
+    "Signal Beam"
    ],
    "ability": "TELEPATHY",
-   "tier": "S"
+   "tier": "A"
   },
   {
    "name": "Wyrdeer",
@@ -414,7 +444,23 @@
     "Megahorn"
    ],
    "ability": "INTIMIDATE",
-   "tier": "S"
+   "tier": "A"
+  },
+  {
+   "name": "Simisear",
+   "crest": "Simisear Crest",
+   "held": false,
+   "where": "Overflow",
+   "dump": 363,
+   "with_crest": 0.194,
+   "without": 0.033,
+   "gain": 0.161,
+   "attacks": [
+    "Flare Blitz",
+    "Shadow Claw"
+   ],
+   "ability": "BLAZE",
+   "tier": "A"
   },
   {
    "name": "Whiscash",
@@ -431,7 +477,7 @@
     "Bounce"
    ],
    "ability": "OBLIVIOUS",
-   "tier": "S"
+   "tier": "A"
   },
   {
    "name": "Zoroark (Hisuian Form)",
@@ -447,38 +493,7 @@
     "Sludge Bomb"
    ],
    "ability": "SHEERFORCE",
-   "tier": "S"
-  },
-  {
-   "name": "Typhlosion",
-   "crest": "Typhlosion Crest",
-   "held": false,
-   "where": "Active",
-   "dump": 531,
-   "with_crest": 0.176,
-   "without": 0.176,
-   "gain": 0.0,
-   "attacks": [
-    "Eruption"
-   ],
-   "ability": "FLASHFIRE",
-   "tier": "S"
-  },
-  {
-   "name": "Furret",
-   "crest": "Furret Crest",
-   "held": true,
-   "where": "Party",
-   "dump": 2,
-   "with_crest": 0.17,
-   "without": 0.145,
-   "gain": 0.025,
-   "attacks": [
-    "Double-Edge",
-    "Sucker Punch"
-   ],
-   "ability": "FRISK",
-   "tier": "S"
+   "tier": "A"
   },
   {
    "name": "Magcargo",
@@ -506,8 +521,8 @@
    "gain": 0.055,
    "attacks": [
     "Gunk Shot",
-    "Bullet Seed",
-    "Thief"
+    "Thief",
+    "Bullet Seed"
    ],
    "ability": "GLUTTONY",
    "tier": "A"
@@ -522,7 +537,7 @@
    "without": 0.163,
    "gain": -0.043,
    "attacks": [
-    "Secret Power",
+    "Headbutt",
     "Fire Blast",
     "Thief"
    ],
@@ -539,8 +554,8 @@
    "without": -0.054,
    "gain": 0.173,
    "attacks": [
-    "Megahorn",
     "Double-Edge",
+    "Megahorn",
     "Zen Headbutt"
    ],
    "ability": "SAPSIPPER",
@@ -574,8 +589,8 @@
    "gain": 0.121,
    "attacks": [
     "Play Rough",
-    "Signal Beam",
-    "Thunder"
+    "Thunder",
+    "Signal Beam"
    ],
    "ability": "PLUS",
    "tier": "A"
@@ -590,8 +605,8 @@
    "without": -0.046,
    "gain": 0.159,
    "attacks": [
-    "Signal Beam",
-    "Electro Ball"
+    "Electro Ball",
+    "Signal Beam"
    ],
    "ability": "AFTERMATH",
    "tier": "A"
@@ -671,8 +686,8 @@
    "without": 0.068,
    "gain": 0.022,
    "attacks": [
-    "Signal Beam",
-    "Electro Ball"
+    "Electro Ball",
+    "Signal Beam"
    ],
    "ability": "MINUS",
    "tier": "A"
@@ -750,7 +765,7 @@
    "attacks": [
     "Signal Beam",
     "Surf",
-    "Secret Power"
+    "Facade"
    ],
    "ability": "HYDRATION",
    "tier": "A"
@@ -807,29 +822,14 @@
    "held": false,
    "where": "Overflow",
    "dump": 388,
-   "with_crest": 0.026,
+   "with_crest": 0.022,
    "without": 0.022,
-   "gain": 0.004,
+   "gain": 0.0,
    "attacks": [
-    "Petal Dance",
+    "Leaf Storm",
     "Sludge Bomb"
    ],
    "ability": "SOLARPOWER",
-   "tier": "A"
-  },
-  {
-   "name": "Simisear",
-   "crest": "Simisear Crest",
-   "held": false,
-   "where": "Overflow",
-   "dump": 363,
-   "with_crest": 0.021,
-   "without": 0.033,
-   "gain": -0.012,
-   "attacks": [
-    "Flare Blitz"
-   ],
-   "ability": "BLAZE",
    "tier": "A"
   },
   {
@@ -907,8 +907,8 @@
    "without": -0.045,
    "gain": 0.023,
    "attacks": [
-    "Signal Beam",
-    "Electro Ball"
+    "Electro Ball",
+    "Signal Beam"
    ],
    "ability": "LIGHTNINGROD",
    "tier": "C"
@@ -940,8 +940,8 @@
    "gain": 0.0,
    "attacks": [
     "Leaf Blade",
-    "X-Scissor",
-    "Double-Edge"
+    "Double-Edge",
+    "X-Scissor"
    ],
    "ability": "CHLOROPHYLL",
    "tier": "D"

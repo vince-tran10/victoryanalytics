@@ -56,25 +56,6 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Golisopod (Aevian Form)": {
-  "ability": "Skill Link",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Bone Rush",
-   "Pin Missile",
-   "Swords Dance",
-   "Protect"
-  ],
-  "move_ids": [
-   "PINMISSILE",
-   "ROCKBLAST",
-   "BONERUSH"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
  "Gallade": {
   "ability": "SHARPNESS",
   "nature": "Adamant",
@@ -113,59 +94,21 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Florges": {
-  "ability": "FLOWERVEIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Fairy Feather",
-  "moves": [
-   "Moonblast",
-   "Synthesis",
-   "Giga Drain",
-   "Protect"
-  ],
-  "move_ids": [
-   "MOONBLAST",
-   "SYNTHESIS",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Musharna (Aevian Form)": {
-  "ability": "TOUGHCLAWS",
+ "Golisopod (Aevian Form)": {
+  "ability": "Skill Link",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
+  "item": "Soft Sand",
   "moves": [
-   "Lovely Kiss",
-   "Shadow Claw",
-   "Play Rough",
+   "Bone Rush",
+   "Pin Missile",
+   "Swords Dance",
    "Protect"
   ],
   "move_ids": [
-   "LOVELYKISS",
-   "SHADOWCLAW",
-   "PLAYROUGH"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Scrafty": {
-  "ability": "INTIMIDATE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Crunch",
-   "High Jump Kick",
-   "Fake Out",
-   "Protect"
-  ],
-  "move_ids": [
-   "CRUNCH",
-   "HIJUMPKICK",
-   "HEADSMASH"
+   "PINMISSILE",
+   "ROCKBLAST",
+   "BONERUSH"
   ],
   "role": "attacker",
   "source": "your team"
@@ -189,6 +132,63 @@
   "role": "attacker",
   "source": "game"
  },
+ "Scrafty": {
+  "ability": "INTIMIDATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Crunch",
+   "High Jump Kick",
+   "Fake Out",
+   "Protect"
+  ],
+  "move_ids": [
+   "CRUNCH",
+   "HIJUMPKICK",
+   "HEADSMASH"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Musharna (Aevian Form)": {
+  "ability": "TOUGHCLAWS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Spell Tag",
+  "moves": [
+   "Lovely Kiss",
+   "Shadow Claw",
+   "Play Rough",
+   "Protect"
+  ],
+  "move_ids": [
+   "LOVELYKISS",
+   "SHADOWCLAW",
+   "PLAYROUGH"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Florges": {
+  "ability": "FLOWERVEIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Fairy Feather",
+  "moves": [
+   "Moonblast",
+   "Synthesis",
+   "Giga Drain",
+   "Protect"
+  ],
+  "move_ids": [
+   "MOONBLAST",
+   "SYNTHESIS",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
  "Crabominable": {
   "ability": "IRONFIST",
   "nature": "Adamant",
@@ -204,6 +204,63 @@
    "ICEHAMMER",
    "CRABHAMMER",
    "CLOSECOMBAT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Typhlosion": {
+  "ability": "BLAZE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Charcoal",
+  "moves": [
+   "Eruption",
+   "Extrasensory",
+   "Smokescreen",
+   "Protect"
+  ],
+  "move_ids": [
+   "ERUPTION",
+   "EXTRASENSORY",
+   "SMOKESCREEN"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Crobat": {
+  "ability": "INFILTRATOR",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Poison Barb",
+  "moves": [
+   "Tailwind",
+   "Cross Poison",
+   "Brave Bird",
+   "Protect"
+  ],
+  "move_ids": [
+   "TAILWIND",
+   "CROSSPOISON",
+   "BRAVEBIRD"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Flareon": {
+  "ability": "GUTS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Quick Attack",
+   "Flare Blitz",
+   "Trailblaze",
+   "Protect"
+  ],
+  "move_ids": [
+   "QUICKATTACK",
+   "FLAREBLITZ",
+   "TRAILBLAZE"
   ],
   "role": "attacker",
   "source": "game"
@@ -246,63 +303,6 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Copperajah": {
-  "ability": "Sheer Force",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Metal Coat",
-  "moves": [
-   "Iron Head",
-   "Play Rough",
-   "Double-Edge",
-   "Superpower"
-  ],
-  "move_ids": [
-   "IRONHEAD",
-   "ROLLOUT",
-   "HIGHHORSEPOWER"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Typhlosion": {
-  "ability": "BLAZE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Charcoal",
-  "moves": [
-   "Eruption",
-   "Extrasensory",
-   "Smokescreen",
-   "Protect"
-  ],
-  "move_ids": [
-   "ERUPTION",
-   "EXTRASENSORY",
-   "SMOKESCREEN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Crobat": {
-  "ability": "INFILTRATOR",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Poison Barb",
-  "moves": [
-   "Tailwind",
-   "Cross Poison",
-   "Brave Bird",
-   "Protect"
-  ],
-  "move_ids": [
-   "TAILWIND",
-   "CROSSPOISON",
-   "BRAVEBIRD"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Clefable": {
   "ability": "MAGICGUARD",
   "nature": "Modest",
@@ -322,59 +322,21 @@
   "role": "attacker",
   "source": "your team"
  },
- "Heracross": {
-  "ability": "MOXIE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Belt",
-  "moves": [
-   "Close Combat",
-   "Pin Missile",
-   "Rock Blast",
-   "Protect"
-  ],
-  "move_ids": [
-   "CLOSECOMBAT",
-   "PINMISSILE",
-   "ROCKBLAST"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Flareon": {
-  "ability": "GUTS",
+ "Copperajah": {
+  "ability": "Sheer Force",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
+  "item": "Metal Coat",
   "moves": [
-   "Quick Attack",
-   "Flare Blitz",
-   "Trailblaze",
-   "Protect"
+   "Iron Head",
+   "Play Rough",
+   "Double-Edge",
+   "Superpower"
   ],
   "move_ids": [
-   "QUICKATTACK",
-   "FLAREBLITZ",
-   "TRAILBLAZE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Dragalge": {
-  "ability": "ADAPTABILITY",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Poison Barb",
-  "moves": [
-   "Sludge Bomb",
-   "Shadow Ball",
-   "Dragon Pulse",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLUDGEBOMB",
-   "DRAGONPULSE",
-   "HYDROPUMP"
+   "IRONHEAD",
+   "ROLLOUT",
+   "HIGHHORSEPOWER"
   ],
   "role": "attacker",
   "source": "your team"
@@ -398,6 +360,44 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Toxtricity (Aevian Form)": {
+  "ability": "PUNKROCK",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Charcoal",
+  "moves": [
+   "Torch Song",
+   "Boomburst",
+   "Sludge Bomb",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLUDGEBOMB",
+   "TORCHSONG",
+   "BOOMBURST"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Dragalge": {
+  "ability": "ADAPTABILITY",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Poison Barb",
+  "moves": [
+   "Sludge Bomb",
+   "Shadow Ball",
+   "Dragon Pulse",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLUDGEBOMB",
+   "DRAGONPULSE",
+   "HYDROPUMP"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
  "Flamigo": {
   "ability": "SCRAPPY",
   "nature": "Jolly",
@@ -417,62 +417,24 @@
   "role": "attacker",
   "source": "smogon"
  },
- "Vanilluxe": {
-  "ability": "SNOWWARNING",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Never-Melt Ice",
+ "Heracross": {
+  "ability": "MOXIE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Belt",
   "moves": [
-   "Blizzard",
-   "Mirror Shot",
-   "Snowscape",
+   "Close Combat",
+   "Pin Missile",
+   "Rock Blast",
    "Protect"
   ],
   "move_ids": [
-   "BLIZZARD",
-   "MIRRORSHOT",
-   "SNOWSCAPE"
+   "CLOSECOMBAT",
+   "PINMISSILE",
+   "ROCKBLAST"
   ],
   "role": "attacker",
-  "source": "game"
- },
- "Vikavolt": {
-  "ability": "LEVITATE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silver Powder",
-  "moves": [
-   "Bug Buzz",
-   "Thunderbolt",
-   "Mud Shot",
-   "Protect"
-  ],
-  "move_ids": [
-   "BUGBUZZ",
-   "THUNDERBOLT",
-   "MUDSHOT"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Toxtricity (Aevian Form)": {
-  "ability": "PUNKROCK",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Charcoal",
-  "moves": [
-   "Torch Song",
-   "Boomburst",
-   "Sludge Bomb",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLUDGEBOMB",
-   "TORCHSONG",
-   "BOOMBURST"
-  ],
-  "role": "attacker",
-  "source": "your team"
+  "source": "game+smogon"
  },
  "Arcanine (Hisuian Form)": {
   "ability": "ROCKHEAD",
@@ -493,44 +455,6 @@
   "role": "attacker",
   "source": "your team"
  },
- "Centiskorch": {
-  "ability": "FLASHFIRE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Charcoal",
-  "moves": [
-   "Fire Lash",
-   "Lunge",
-   "Crunch",
-   "Protect"
-  ],
-  "move_ids": [
-   "FIRELASH",
-   "LUNGE",
-   "CRUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Hariyama": {
-  "ability": "GUTS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Knock Off",
-   "Close Combat",
-   "Heavy Slam",
-   "Protect"
-  ],
-  "move_ids": [
-   "KNOCKOFF",
-   "CLOSECOMBAT",
-   "HEAVYSLAM"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Scovillain": {
   "ability": "CHLOROPHYLL",
   "nature": "Adamant",
@@ -550,24 +474,24 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Glalie (Aevian Form)": {
-  "ability": "GRASSYSURGE",
+ "Centiskorch": {
+  "ability": "FLASHFIRE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
+  "item": "Charcoal",
   "moves": [
-   "Grassy Glide",
-   "Wood Hammer",
-   "Rock Slide",
-   "Ice Fang"
+   "Fire Lash",
+   "Lunge",
+   "Crunch",
+   "Protect"
   ],
   "move_ids": [
-   "ROCKSLIDE",
-   "WOODHAMMER",
-   "HELPINGHAND"
+   "FIRELASH",
+   "LUNGE",
+   "CRUNCH"
   ],
   "role": "attacker",
-  "source": "your team"
+  "source": "game"
  },
  "Mabosstiff": {
   "ability": "INTIMIDATE",
@@ -607,21 +531,40 @@
   "role": "attacker",
   "source": "game"
  },
- "Magnezone": {
-  "ability": "ANALYTIC",
+ "Vanilluxe": {
+  "ability": "SNOWWARNING",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
-  "item": "Metal Coat",
+  "item": "Never-Melt Ice",
   "moves": [
-   "Flash Cannon",
-   "Discharge",
-   "Tri Attack",
+   "Blizzard",
+   "Mirror Shot",
+   "Snowscape",
    "Protect"
   ],
   "move_ids": [
-   "FLASHCANNON",
-   "DISCHARGE",
-   "TRIATTACK"
+   "BLIZZARD",
+   "MIRRORSHOT",
+   "SNOWSCAPE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Hariyama": {
+  "ability": "GUTS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Knock Off",
+   "Close Combat",
+   "Heavy Slam",
+   "Protect"
+  ],
+  "move_ids": [
+   "KNOCKOFF",
+   "CLOSECOMBAT",
+   "HEAVYSLAM"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -639,6 +582,97 @@
   "move_ids": [
    "OVERHEAT",
    "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Rapidash": {
+  "ability": "RUNAWAY",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Charcoal",
+  "moves": [
+   "Flare Blitz",
+   "Drill Run",
+   "Megahorn",
+   "Protect"
+  ],
+  "move_ids": [
+   "FLAREBLITZ",
+   "DRILLRUN",
+   "MEGAHORN"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Vikavolt": {
+  "ability": "LEVITATE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silver Powder",
+  "moves": [
+   "Bug Buzz",
+   "Thunderbolt",
+   "Mud Shot",
+   "Protect"
+  ],
+  "move_ids": [
+   "BUGBUZZ",
+   "THUNDERBOLT",
+   "MUDSHOT"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Glalie (Aevian Form)": {
+  "ability": "GRASSYSURGE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
+  "moves": [
+   "Grassy Glide",
+   "Wood Hammer",
+   "Rock Slide",
+   "Ice Fang"
+  ],
+  "move_ids": [
+   "ROCKSLIDE",
+   "WOODHAMMER",
+   "HELPINGHAND"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Frosmoth": {
+  "ability": "ICESCALES",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silver Powder",
+  "moves": [
+   "Bug Buzz",
+   "Quiver Dance",
+   "Stun Spore",
+   "Aurora Beam"
+  ],
+  "move_ids": [
+   "BUGBUZZ",
+   "QUIVERDANCE",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Squawkabilly (White Plumage)": {
+  "ability": "HUSTLE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Sharp Beak",
+  "moves": [
+   "Brave Bird",
+   "Protect"
+  ],
+  "move_ids": [
+   "BRAVEBIRD"
   ],
   "role": "attacker",
   "source": "engine"
@@ -662,268 +696,6 @@
   "role": "support",
   "source": "game"
  },
- "Frosmoth": {
-  "ability": "ICESCALES",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silver Powder",
-  "moves": [
-   "Bug Buzz",
-   "Quiver Dance",
-   "Stun Spore",
-   "Aurora Beam"
-  ],
-  "move_ids": [
-   "BUGBUZZ",
-   "QUIVERDANCE",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Grapploct": {
-  "ability": "LIMBER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Octolock",
-   "Sucker Punch",
-   "Superpower",
-   "Protect"
-  ],
-  "move_ids": [
-   "OCTOLOCK",
-   "SUCKERPUNCH",
-   "SUPERPOWER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Ampharos (Aevian Form)": {
-  "ability": "FILTER",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Hard Stone",
-  "moves": [
-   "Power Gem",
-   "Signal Beam",
-   "Blizzard",
-   "Protect"
-  ],
-  "move_ids": [
-   "POWERGEM",
-   "SIGNALBEAM",
-   "BLIZZARD"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Rapidash": {
-  "ability": "RUNAWAY",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Charcoal",
-  "moves": [
-   "Flare Blitz",
-   "Drill Run",
-   "Megahorn",
-   "Protect"
-  ],
-  "move_ids": [
-   "FLAREBLITZ",
-   "DRILLRUN",
-   "MEGAHORN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Passimian": {
-  "ability": "RECEIVER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Belt",
-  "moves": [
-   "Close Combat",
-   "Bulk Up",
-   "Beat Up",
-   "Protect"
-  ],
-  "move_ids": [
-   "CLOSECOMBAT",
-   "BULKUP",
-   "BEATUP"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Hitmonchan": {
-  "ability": "IRONFIST",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Ice Punch",
-   "Bullet Punch",
-   "High Jump Kick",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICEPUNCH",
-   "BULLETPUNCH",
-   "HIJUMPKICK"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Noivern": {
-  "ability": "INFILTRATOR",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Dragon Fang",
-  "moves": [
-   "Dragon Pulse",
-   "Hurricane",
-   "Tailwind",
-   "Protect"
-  ],
-  "move_ids": [
-   "DRAGONPULSE",
-   "HURRICANE",
-   "TAILWIND"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Drampa": {
-  "ability": "BERSERK",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silk Scarf",
-  "moves": [
-   "Hyper Voice",
-   "Dragon Pulse",
-   "Glare",
-   "Protect"
-  ],
-  "move_ids": [
-   "HYPERVOICE",
-   "DRAGONPULSE",
-   "GLARE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Orbeetle": {
-  "ability": "SWARM",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "Bug Buzz",
-   "Psychic",
-   "Reflect",
-   "Protect"
-  ],
-  "move_ids": [
-   "BUGBUZZ",
-   "PSYCHIC",
-   "REFLECT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Shiinotic": {
-  "ability": "EFFECTSPORE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Fairy Feather",
-  "moves": [
-   "Spore",
-   "Moonblast",
-   "Giga Drain",
-   "Protect"
-  ],
-  "move_ids": [
-   "SPORE",
-   "MOONBLAST",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Bombirdier": {
-  "ability": "ROCKYPAYLOAD",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Sucker Punch",
-   "Roost",
-   "Dual Wingbeat",
-   "Protect"
-  ],
-  "move_ids": [
-   "SUCKERPUNCH",
-   "ROOST",
-   "DUALWINGBEAT"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Squawkabilly (White Plumage)": {
-  "ability": "HUSTLE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Brave Bird",
-   "Protect"
-  ],
-  "move_ids": [
-   "BRAVEBIRD"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Marowak (Alolan Form)": {
-  "ability": "ROCKHEAD",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Bone",
-   "Bonemerang",
-   "Flare Blitz",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWBONE",
-   "BONEMERANG",
-   "FLAREBLITZ"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Decidueye": {
-  "ability": "OVERGROW",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
-  "moves": [
-   "Spirit Shackle",
-   "Leaf Blade",
-   "Roost",
-   "Protect"
-  ],
-  "move_ids": [
-   "SPIRITSHACKLE",
-   "LEAFBLADE",
-   "ROOST"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Dodrio": {
   "ability": "RUNAWAY",
   "nature": "Jolly",
@@ -939,139 +711,6 @@
    "BRAVEBIRD",
    "JUMPKICK",
    "SWORDSDANCE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Sirfetch'd": {
-  "ability": "STEADFAST",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Sharp Beak",
-  "moves": [
-   "Brave Bird",
-   "Knock Off",
-   "First Impression",
-   "Protect"
-  ],
-  "move_ids": [
-   "BRAVEBIRD",
-   "KNOCKOFF",
-   "FIRSTIMPRESSION"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Tauros (Paldean Combat Breed)": {
-  "ability": "INTIMIDATE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Raging Bull",
-   "Zen Headbutt",
-   "Close Combat",
-   "Protect"
-  ],
-  "move_ids": [
-   "RAGINGBULL",
-   "ZENHEADBUTT",
-   "CLOSECOMBAT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Grimmsnarl": {
-  "ability": "PRANKSTER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Fairy Feather",
-  "moves": [
-   "Spirit Break",
-   "Thunder Wave",
-   "Sucker Punch",
-   "Protect"
-  ],
-  "move_ids": [
-   "SPIRITBREAK",
-   "THUNDERWAVE",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Musharna": {
-  "ability": "FOREWARN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic",
-   "Hypnosis",
-   "Moonblast",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHIC",
-   "HYPNOSIS",
-   "MOONBLAST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Beartic": {
-  "ability": "SLUSHRUSH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Icicle Crash",
-   "Aqua Jet",
-   "Superpower",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICICLECRASH",
-   "AQUAJET",
-   "SUPERPOWER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Meowscarada": {
-  "ability": "PROTEAN",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Miracle Seed",
-  "moves": [
-   "Flower Trick",
-   "Knock Off",
-   "Play Rough",
-   "Protect"
-  ],
-  "move_ids": [
-   "FLOWERTRICK",
-   "UTURN",
-   "KNOCKOFF"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Vileplume": {
-  "ability": "EFFECTSPORE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Giga Drain",
-   "Strength Sap",
-   "Moonblast",
-   "Protect"
-  ],
-  "move_ids": [
-   "GIGADRAIN",
-   "STRENGTHSAP",
-   "MOONBLAST"
   ],
   "role": "attacker",
   "source": "game"
@@ -1095,20 +734,96 @@
   "role": "attacker",
   "source": "your team"
  },
- "Simisear": {
-  "ability": "BLAZE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Simisear Crest",
+ "Drampa": {
+  "ability": "BERSERK",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silk Scarf",
   "moves": [
-   "Bite",
-   "Fury Swipes",
+   "Hyper Voice",
+   "Dragon Pulse",
+   "Glare",
+   "Protect"
+  ],
+  "move_ids": [
+   "HYPERVOICE",
+   "DRAGONPULSE",
+   "GLARE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Hitmonchan": {
+  "ability": "IRONFIST",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Ice Punch",
+   "Bullet Punch",
+   "High Jump Kick",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICEPUNCH",
+   "BULLETPUNCH",
+   "HIJUMPKICK"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Magnezone": {
+  "ability": "ANALYTIC",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Metal Coat",
+  "moves": [
+   "Flash Cannon",
+   "Discharge",
+   "Tri Attack",
+   "Protect"
+  ],
+  "move_ids": [
+   "FLASHCANNON",
+   "DISCHARGE",
+   "TRIATTACK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Noivern": {
+  "ability": "INFILTRATOR",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Dragon Fang",
+  "moves": [
+   "Dragon Pulse",
+   "Hurricane",
+   "Tailwind",
+   "Protect"
+  ],
+  "move_ids": [
+   "DRAGONPULSE",
+   "HURRICANE",
+   "TAILWIND"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Marowak (Alolan Form)": {
+  "ability": "ROCKHEAD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Bone",
+   "Bonemerang",
    "Flare Blitz",
    "Protect"
   ],
   "move_ids": [
-   "BITE",
-   "FURYSWIPES",
+   "SHADOWBONE",
+   "BONEMERANG",
    "FLAREBLITZ"
   ],
   "role": "attacker",
@@ -1133,24 +848,214 @@
   "role": "attacker",
   "source": "game"
  },
- "Farigiraf": {
-  "ability": "ARMORTAIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
+ "Simisear": {
+  "ability": "BLAZE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Simisear Crest",
   "moves": [
-   "Psychic",
-   "Baton Pass",
-   "Magma Drift",
+   "Bite",
+   "Fury Swipes",
+   "Flare Blitz",
    "Protect"
   ],
   "move_ids": [
-   "PSYCHIC",
-   "BATONPASS",
-   "MAGMADRIFT"
+   "BITE",
+   "FURYSWIPES",
+   "FLAREBLITZ"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Grapploct": {
+  "ability": "LIMBER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Octolock",
+   "Sucker Punch",
+   "Superpower",
+   "Protect"
+  ],
+  "move_ids": [
+   "OCTOLOCK",
+   "SUCKERPUNCH",
+   "SUPERPOWER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Bombirdier": {
+  "ability": "ROCKYPAYLOAD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Sucker Punch",
+   "Roost",
+   "Dual Wingbeat",
+   "Protect"
+  ],
+  "move_ids": [
+   "SUCKERPUNCH",
+   "ROOST",
+   "DUALWINGBEAT"
   ],
   "role": "attacker",
   "source": "game+smogon"
+ },
+ "Clawitzer": {
+  "ability": "MEGALAUNCHER",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Black Belt",
+  "moves": [
+   "Aura Sphere",
+   "Dark Pulse",
+   "Water Pulse",
+   "Protect"
+  ],
+  "move_ids": [
+   "AURASPHERE",
+   "DARKPULSE",
+   "WATERPULSE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Meowscarada": {
+  "ability": "PROTEAN",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Miracle Seed",
+  "moves": [
+   "Flower Trick",
+   "Knock Off",
+   "Play Rough",
+   "Protect"
+  ],
+  "move_ids": [
+   "FLOWERTRICK",
+   "UTURN",
+   "KNOCKOFF"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Passimian": {
+  "ability": "RECEIVER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Belt",
+  "moves": [
+   "Close Combat",
+   "Bulk Up",
+   "Beat Up",
+   "Protect"
+  ],
+  "move_ids": [
+   "CLOSECOMBAT",
+   "BULKUP",
+   "BEATUP"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Decidueye": {
+  "ability": "OVERGROW",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Spell Tag",
+  "moves": [
+   "Spirit Shackle",
+   "Leaf Blade",
+   "Roost",
+   "Protect"
+  ],
+  "move_ids": [
+   "SPIRITSHACKLE",
+   "LEAFBLADE",
+   "ROOST"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Ampharos (Aevian Form)": {
+  "ability": "FILTER",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Hard Stone",
+  "moves": [
+   "Power Gem",
+   "Signal Beam",
+   "Blizzard",
+   "Protect"
+  ],
+  "move_ids": [
+   "POWERGEM",
+   "SIGNALBEAM",
+   "BLIZZARD"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Orbeetle": {
+  "ability": "SWARM",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Silver Powder",
+  "moves": [
+   "Bug Buzz",
+   "Psychic",
+   "Reflect",
+   "Protect"
+  ],
+  "move_ids": [
+   "BUGBUZZ",
+   "PSYCHIC",
+   "REFLECT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Malamar": {
+  "ability": "CONTRARY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psycho Cut",
+   "Superpower",
+   "Night Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHOCUT",
+   "SUPERPOWER",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Sirfetch'd": {
+  "ability": "STEADFAST",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Sharp Beak",
+  "moves": [
+   "Brave Bird",
+   "Knock Off",
+   "First Impression",
+   "Protect"
+  ],
+  "move_ids": [
+   "BRAVEBIRD",
+   "KNOCKOFF",
+   "FIRSTIMPRESSION"
+  ],
+  "role": "attacker",
+  "source": "game"
  },
  "Wyrdeer": {
   "ability": "INTIMIDATE",
@@ -1171,6 +1076,82 @@
   "role": "attacker",
   "source": "game"
  },
+ "Leavanny (Aevian Form)": {
+  "ability": "INTIMIDATE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silver Powder",
+  "moves": [
+   "X-Scissor",
+   "Dual Chop",
+   "Swords Dance",
+   "Protect"
+  ],
+  "move_ids": [
+   "XSCISSOR",
+   "DUALCHOP",
+   "SWORDSDANCE"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Tauros (Paldean Combat Breed)": {
+  "ability": "INTIMIDATE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Raging Bull",
+   "Zen Headbutt",
+   "Close Combat",
+   "Protect"
+  ],
+  "move_ids": [
+   "RAGINGBULL",
+   "ZENHEADBUTT",
+   "CLOSECOMBAT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Musharna": {
+  "ability": "FOREWARN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psychic",
+   "Hypnosis",
+   "Moonblast",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHIC",
+   "HYPNOSIS",
+   "MOONBLAST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Grimmsnarl": {
+  "ability": "PRANKSTER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Fairy Feather",
+  "moves": [
+   "Spirit Break",
+   "Thunder Wave",
+   "Sucker Punch",
+   "Protect"
+  ],
+  "move_ids": [
+   "SPIRITBREAK",
+   "THUNDERWAVE",
+   "SUCKERPUNCH"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Overqwil": {
   "ability": "INTIMIDATE",
   "nature": "Jolly",
@@ -1190,21 +1171,116 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Malamar": {
-  "ability": "CONTRARY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Twisted Spoon",
+ "Shiinotic": {
+  "ability": "EFFECTSPORE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Fairy Feather",
   "moves": [
-   "Psycho Cut",
-   "Superpower",
-   "Night Slash",
+   "Spore",
+   "Moonblast",
+   "Giga Drain",
    "Protect"
   ],
   "move_ids": [
-   "PSYCHOCUT",
-   "SUPERPOWER",
-   "NIGHTSLASH"
+   "SPORE",
+   "MOONBLAST",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Farfetch'd": {
+  "ability": "KEENEYE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Sharp Beak",
+  "moves": [
+   "Brave Bird",
+   "Night Slash",
+   "Leaf Blade",
+   "Protect"
+  ],
+  "move_ids": [
+   "BRAVEBIRD",
+   "NIGHTSLASH",
+   "LEAFBLADE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Farigiraf": {
+  "ability": "ARMORTAIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psychic",
+   "Baton Pass",
+   "Magma Drift",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHIC",
+   "BATONPASS",
+   "MAGMADRIFT"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Torterra": {
+  "ability": "OVERGROW",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Wood Hammer",
+   "Shell Smash",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "WOODHAMMER",
+   "SHELLSMASH"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Beartic": {
+  "ability": "SLUSHRUSH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Icicle Crash",
+   "Aqua Jet",
+   "Superpower",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICICLECRASH",
+   "AQUAJET",
+   "SUPERPOWER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Appletun": {
+  "ability": "THICKFAT",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Recover",
+   "Apple Acid",
+   "Dragon Pulse",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "APPLEACID",
+   "DRAGONPULSE"
   ],
   "role": "attacker",
   "source": "game"
@@ -1228,116 +1304,21 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Leavanny (Aevian Form)": {
-  "ability": "INTIMIDATE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "X-Scissor",
-   "Dual Chop",
-   "Swords Dance",
-   "Protect"
-  ],
-  "move_ids": [
-   "XSCISSOR",
-   "DUALCHOP",
-   "SWORDSDANCE"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Appletun": {
-  "ability": "THICKFAT",
+ "Vileplume": {
+  "ability": "EFFECTSPORE",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
   "item": "Miracle Seed",
   "moves": [
-   "Recover",
-   "Apple Acid",
-   "Dragon Pulse",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "APPLEACID",
-   "DRAGONPULSE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Torterra": {
-  "ability": "OVERGROW",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
-   "Wood Hammer",
-   "Shell Smash",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "WOODHAMMER",
-   "SHELLSMASH"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Palossand (Icy Aevian Form)": {
-  "ability": "BULLETPROOF",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Ball",
    "Giga Drain",
-   "Aurora Beam",
+   "Strength Sap",
+   "Moonblast",
    "Protect"
   ],
   "move_ids": [
-   "SHADOWBALL",
    "GIGADRAIN",
-   "AURORABEAM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Alcremie": {
-  "ability": "SWEETVEIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Decorate",
-   "Aromatic Mist",
-   "Dazzling Gleam",
-   "Protect"
-  ],
-  "move_ids": [
-   "DECORATE",
-   "AROMATICMIST",
-   "DAZZLINGGLEAM"
-  ],
-  "role": "support",
-  "source": "your team"
- },
- "Ursaring": {
-  "ability": "QUICKFEET",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Facade",
-   "Close Combat",
-   "Play Rough",
-   "Protect"
-  ],
-  "move_ids": [
-   "FACADE",
-   "CLOSECOMBAT",
-   "PLAYROUGH"
+   "STRENGTHSAP",
+   "MOONBLAST"
   ],
   "role": "attacker",
   "source": "game"
@@ -1361,44 +1342,6 @@
   "role": "attacker",
   "source": "your team"
  },
- "Clawitzer": {
-  "ability": "MEGALAUNCHER",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Black Belt",
-  "moves": [
-   "Aura Sphere",
-   "Dark Pulse",
-   "Water Pulse",
-   "Protect"
-  ],
-  "move_ids": [
-   "AURASPHERE",
-   "DARKPULSE",
-   "WATERPULSE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Veluza (Aevian Form)": {
-  "ability": "RECKLESS",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Mystic Water",
-  "moves": [
-   "Wave Crash",
-   "Flare Blitz",
-   "Head Smash",
-   "Protect"
-  ],
-  "move_ids": [
-   "WAVECRASH",
-   "FLAREBLITZ",
-   "HEADSMASH"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
  "Silvally": {
   "ability": "RKSSYSTEM",
   "nature": "Jolly",
@@ -1414,270 +1357,6 @@
    "MULTIATTACK",
    "PARTINGSHOT",
    "CRUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Yanmega": {
-  "ability": "SPEEDBOOST",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "Bug Buzz",
-   "Air Slash",
-   "Ancient Power",
-   "Protect"
-  ],
-  "move_ids": [
-   "BUGBUZZ",
-   "AIRSLASH",
-   "ANCIENTPOWER"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Farfetch'd": {
-  "ability": "KEENEYE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Sharp Beak",
-  "moves": [
-   "Brave Bird",
-   "Night Slash",
-   "Leaf Blade",
-   "Protect"
-  ],
-  "move_ids": [
-   "BRAVEBIRD",
-   "NIGHTSLASH",
-   "LEAFBLADE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Cetitan": {
-  "ability": "SLUSHRUSH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Ice Spinner",
-   "Belly Drum",
-   "Body Slam",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICESPINNER",
-   "BELLYDRUM",
-   "BODYSLAM"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Sunflora": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Poison Barb",
-  "moves": [
-   "Sunny Day",
-   "Sludge Bomb",
-   "Leaf Storm",
-   "Protect"
-  ],
-  "move_ids": [
-   "SUNNYDAY",
-   "SLUDGEBOMB",
-   "LEAFSTORM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Exeggutor": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Leech Seed",
-   "Giga Drain",
-   "Extrasensory",
-   "Protect"
-  ],
-  "move_ids": [
-   "LEECHSEED",
-   "GIGADRAIN",
-   "EXTRASENSORY"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Drifblim": {
-  "ability": "UNBURDEN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Tailwind",
-   "Ominous Wind",
-   "Hurricane",
-   "Protect"
-  ],
-  "move_ids": [
-   "TAILWIND",
-   "OMINOUSWIND",
-   "HURRICANE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Oinkologne": {
-  "ability": "THICKFAT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Double-Edge",
-   "Thief",
-   "Protect"
-  ],
-  "move_ids": [
-   "DOUBLEEDGE",
-   "THIEF"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Dudunsparce": {
-  "ability": "RATTLED",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Roost",
-   "Hyper Drill",
-   "Thief",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROOST",
-   "HYPERDRILL",
-   "THIEF"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Perrserker": {
-  "ability": "TOUGHCLAWS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Metal Coat",
-  "moves": [
-   "Iron Head",
-   "Fake Out",
-   "Night Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "IRONHEAD",
-   "FAKEOUT",
-   "NIGHTSLASH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Drapion (Aevian Form)": {
-  "ability": "FURCOAT",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Icicle Crash",
-   "Knock Off",
-   "Shelter",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICICLECRASH",
-   "KNOCKOFF",
-   "SHELTER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Pinsir": {
-  "ability": "MOXIE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "X-Scissor",
-   "Storm Throw",
-   "Swords Dance",
-   "Protect"
-  ],
-  "move_ids": [
-   "XSCISSOR",
-   "STORMTHROW",
-   "SWORDSDANCE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Tropius": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sharp Beak",
-  "moves": [
-   "Air Slash",
-   "Wide Guard",
-   "Leaf Tornado",
-   "Protect"
-  ],
-  "move_ids": [
-   "AIRSLASH",
-   "WIDEGUARD",
-   "LEAFTORNADO"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Glaceon": {
-  "ability": "SNOWCLOAK",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Blizzard",
-   "Shadow Ball",
-   "Snowscape",
-   "Protect"
-  ],
-  "move_ids": [
-   "BLIZZARD",
-   "SHADOWBALL",
-   "SNOWSCAPE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Roserade": {
-  "ability": "NATURALCURE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Poison Barb",
-  "moves": [
-   "Sludge Bomb",
-   "Giga Drain",
-   "Sleep Powder",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLUDGEBOMB",
-   "GIGADRAIN",
-   "SLEEPPOWDER"
   ],
   "role": "attacker",
   "source": "game"
@@ -1701,6 +1380,137 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Veluza (Aevian Form)": {
+  "ability": "RECKLESS",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Mystic Water",
+  "moves": [
+   "Wave Crash",
+   "Flare Blitz",
+   "Head Smash",
+   "Protect"
+  ],
+  "move_ids": [
+   "WAVECRASH",
+   "FLAREBLITZ",
+   "HEADSMASH"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Ursaring": {
+  "ability": "QUICKFEET",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Facade",
+   "Close Combat",
+   "Play Rough",
+   "Protect"
+  ],
+  "move_ids": [
+   "FACADE",
+   "CLOSECOMBAT",
+   "PLAYROUGH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Yanmega": {
+  "ability": "SPEEDBOOST",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Silver Powder",
+  "moves": [
+   "Bug Buzz",
+   "Air Slash",
+   "Ancient Power",
+   "Protect"
+  ],
+  "move_ids": [
+   "BUGBUZZ",
+   "AIRSLASH",
+   "ANCIENTPOWER"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Oinkologne": {
+  "ability": "THICKFAT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Double-Edge",
+   "Thief",
+   "Protect"
+  ],
+  "move_ids": [
+   "DOUBLEEDGE",
+   "THIEF"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Exeggutor": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Leech Seed",
+   "Giga Drain",
+   "Extrasensory",
+   "Protect"
+  ],
+  "move_ids": [
+   "LEECHSEED",
+   "GIGADRAIN",
+   "EXTRASENSORY"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Dudunsparce": {
+  "ability": "RATTLED",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Roost",
+   "Hyper Drill",
+   "Thief",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROOST",
+   "HYPERDRILL",
+   "THIEF"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Palossand (Icy Aevian Form)": {
+  "ability": "BULLETPROOF",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Ball",
+   "Giga Drain",
+   "Aurora Beam",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHADOWBALL",
+   "GIGADRAIN",
+   "AURORABEAM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Toxicroak": {
   "ability": "DRYSKIN",
   "nature": "Jolly",
@@ -1716,6 +1526,120 @@
    "SUCKERPUNCH",
    "POISONJAB",
    "CROSSCHOP"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Drifblim": {
+  "ability": "UNBURDEN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Tailwind",
+   "Ominous Wind",
+   "Hurricane",
+   "Protect"
+  ],
+  "move_ids": [
+   "TAILWIND",
+   "OMINOUSWIND",
+   "HURRICANE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Alcremie": {
+  "ability": "SWEETVEIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Decorate",
+   "Aromatic Mist",
+   "Dazzling Gleam",
+   "Protect"
+  ],
+  "move_ids": [
+   "DECORATE",
+   "AROMATICMIST",
+   "DAZZLINGGLEAM"
+  ],
+  "role": "support",
+  "source": "your team"
+ },
+ "Perrserker": {
+  "ability": "TOUGHCLAWS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Metal Coat",
+  "moves": [
+   "Iron Head",
+   "Fake Out",
+   "Night Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "IRONHEAD",
+   "FAKEOUT",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Whiscash": {
+  "ability": "OBLIVIOUS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Whiscash Crest",
+  "moves": [
+   "Earthquake",
+   "Zen Headbutt",
+   "Bounce",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "ZENHEADBUTT",
+   "BOUNCE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Talonflame": {
+  "ability": "GALEWINGS",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Flying Gem",
+  "moves": [
+   "Acrobatics",
+   "Flare Blitz",
+   "Tailwind",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROOST",
+   "FLAREBLITZ",
+   "ACROBATICS"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Cetitan": {
+  "ability": "SLUSHRUSH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Ice Spinner",
+   "Belly Drum",
+   "Body Slam",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICESPINNER",
+   "BELLYDRUM",
+   "BODYSLAM"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -1739,6 +1663,44 @@
   "role": "attacker",
   "source": "game"
  },
+ "Tropius": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sharp Beak",
+  "moves": [
+   "Air Slash",
+   "Wide Guard",
+   "Leaf Tornado",
+   "Protect"
+  ],
+  "move_ids": [
+   "AIRSLASH",
+   "WIDEGUARD",
+   "LEAFTORNADO"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Sunflora": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Poison Barb",
+  "moves": [
+   "Sunny Day",
+   "Sludge Bomb",
+   "Leaf Storm",
+   "Protect"
+  ],
+  "move_ids": [
+   "SUNNYDAY",
+   "SLUDGEBOMB",
+   "LEAFSTORM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Venusaur": {
   "ability": "CHLOROPHYLL",
   "nature": "Modest",
@@ -1758,25 +1720,6 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Whiscash": {
-  "ability": "OBLIVIOUS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Whiscash Crest",
-  "moves": [
-   "Earthquake",
-   "Zen Headbutt",
-   "Bounce",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "ZENHEADBUTT",
-   "BOUNCE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Sceptile": {
   "ability": "UNBURDEN",
   "nature": "Timid",
@@ -1792,82 +1735,6 @@
    "LEAFSTORM",
    "DRAGONBREATH",
    "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Ariados": {
-  "ability": "SWARM",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Ariados Crest",
-  "moves": [
-   "Poison Jab",
-   "Megahorn",
-   "Sucker Punch",
-   "Protect"
-  ],
-  "move_ids": [
-   "POISONJAB",
-   "MEGAHORN",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Ninetales": {
-  "ability": "DROUGHT",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Spell Tag",
-  "moves": [
-   "Will-O-Wisp",
-   "Hex",
-   "Heat Wave",
-   "Protect"
-  ],
-  "move_ids": [
-   "WILLOWISP",
-   "HEX",
-   "HEATWAVE"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Muk (Alolan Form)": {
-  "ability": "Poison Touch",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Knock Off",
-   "Shadow Sneak",
-   "Clear Smog",
-   "Protect"
-  ],
-  "move_ids": [
-   "CRUNCH",
-   "GUNKSHOT",
-   "CURSE"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Pawmot": {
-  "ability": "IRONFIST",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Belt",
-  "moves": [
-   "Close Combat",
-   "Double Shock",
-   "Revival Blessing",
-   "Protect"
-  ],
-  "move_ids": [
-   "CLOSECOMBAT",
-   "DOUBLESHOCK",
-   "REVIVALBLESSING"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -1891,214 +1758,24 @@
   "role": "attacker",
   "source": "game"
  },
- "Ribombee": {
-  "ability": "SHIELDDUST",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Fairy Feather",
-  "moves": [
-   "Sticky Web",
-   "Moonblast",
-   "Pollen Puff",
-   "Protect"
-  ],
-  "move_ids": [
-   "STICKYWEB",
-   "MOONBLAST",
-   "POLLENPUFF"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Bellossom": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Quiver Dance",
-   "Giga Drain",
-   "Moonblast",
-   "Protect"
-  ],
-  "move_ids": [
-   "QUIVERDANCE",
-   "GIGADRAIN",
-   "MOONBLAST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Drapion": {
-  "ability": "SNIPER",
+ "Pawmot": {
+  "ability": "IRONFIST",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Poison Barb",
-  "moves": [
-   "Cross Poison",
-   "Night Slash",
-   "Fell Stinger",
-   "Protect"
-  ],
-  "move_ids": [
-   "CROSSPOISON",
-   "NIGHTSLASH",
-   "FELLSTINGER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Noctowl": {
-  "ability": "INSOMNIA",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Noctowl Crest",
-  "moves": [
-   "Roost",
-   "Moonblast",
-   "Confusion",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROOST",
-   "MOONBLAST",
-   "CONFUSION"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Tatsugiri": {
-  "ability": "STORMDRAIN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Mystic Water",
-  "moves": [
-   "Surf",
-   "Nasty Plot",
-   "Dragon Pulse",
-   "Protect"
-  ],
-  "move_ids": [
-   "SURF",
-   "NASTYPLOT",
-   "DRAGONPULSE"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Klinklang": {
-  "ability": "CLEARBODY",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Metal Coat",
-  "moves": [
-   "Shift Gear",
-   "Gear Grind",
-   "Thunder Wave",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHIFTGEAR",
-   "GEARGRIND",
-   "THUNDERWAVE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Lucario": {
-  "ability": "INNERFOCUS",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
   "item": "Black Belt",
   "moves": [
-   "Aura Sphere",
-   "Calm Mind",
-   "Dragon Pulse",
+   "Close Combat",
+   "Double Shock",
+   "Revival Blessing",
    "Protect"
   ],
   "move_ids": [
-   "AURASPHERE",
-   "CALMMIND",
-   "DRAGONPULSE"
+   "CLOSECOMBAT",
+   "DOUBLESHOCK",
+   "REVIVALBLESSING"
   ],
   "role": "attacker",
   "source": "game+smogon"
- },
- "Reuniclus": {
-  "ability": "MAGICGUARD",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Recover",
-   "Shadow Ball",
-   "Psyshock",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "SHADOWBALL",
-   "PSYSHOCK"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Gothitelle": {
-  "ability": "SHADOWTAG",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Thunder Wave",
-   "Psychic",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "THUNDERWAVE",
-   "PSYCHIC",
-   "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Talonflame": {
-  "ability": "GALEWINGS",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Flying Gem",
-  "moves": [
-   "Acrobatics",
-   "Flare Blitz",
-   "Tailwind",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROOST",
-   "FLAREBLITZ",
-   "ACROBATICS"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Venomoth": {
-  "ability": "TINTEDLENS",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "Sleep Powder",
-   "Bug Buzz",
-   "Psychic",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLEEPPOWDER",
-   "BUGBUZZ",
-   "PSYCHIC"
-  ],
-  "role": "attacker",
-  "source": "game"
  },
  "Rampardos": {
   "ability": "MOLDBREAKER",
@@ -2119,135 +1796,21 @@
   "role": "attacker",
   "source": "your team"
  },
- "Mawile": {
-  "ability": "INTIMIDATE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Fairy Feather",
-  "moves": [
-   "Play Rough",
-   "Sucker Punch",
-   "Iron Head",
-   "Protect"
-  ],
-  "move_ids": [
-   "PLAYROUGH",
-   "SUCKERPUNCH",
-   "IRONHEAD"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Druddigon": {
-  "ability": "ROUGHSKIN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Dragon Fang",
-  "moves": [
-   "Dragon Claw",
-   "Sucker Punch",
-   "Glare",
-   "Protect"
-  ],
-  "move_ids": [
-   "DRAGONCLAW",
-   "SUCKERPUNCH",
-   "GLARE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Grumpig": {
-  "ability": "THICKFAT",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic",
-   "Teeter Dance",
-   "Magma Drift",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHIC",
-   "TEETERDANCE",
-   "MAGMADRIFT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Stoutland": {
-  "ability": "INTIMIDATE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Fairy Feather",
-  "moves": [
-   "Play Rough",
-   "Crunch",
-   "Work Up",
-   "Protect"
-  ],
-  "move_ids": [
-   "PLAYROUGH",
-   "CRUNCH",
-   "WORKUP"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Mantine": {
-  "ability": "WATERABSORB",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sharp Beak",
-  "moves": [
-   "Air Slash",
-   "Hydro Pump",
-   "Mud Barrage",
-   "Protect"
-  ],
-  "move_ids": [
-   "AIRSLASH",
-   "HYDROPUMP",
-   "MUDBARRAGE"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Skuntank": {
-  "ability": "AFTERMATH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Sucker Punch",
-   "Poison Gas",
-   "Double-Edge",
-   "Protect"
-  ],
-  "move_ids": [
-   "SUCKERPUNCH",
-   "POISONGAS",
-   "DOUBLEEDGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Nidoking": {
-  "ability": "SHEERFORCE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
+ "Roserade": {
+  "ability": "NATURALCURE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
   "item": "Poison Barb",
   "moves": [
-   "Poison Jab",
-   "Megahorn",
-   "Drill Run",
+   "Sludge Bomb",
+   "Giga Drain",
+   "Sleep Powder",
    "Protect"
   ],
   "move_ids": [
-   "POISONJAB",
-   "MEGAHORN",
-   "DRILLRUN"
+   "SLUDGEBOMB",
+   "GIGADRAIN",
+   "SLEEPPOWDER"
   ],
   "role": "attacker",
   "source": "game"
@@ -2271,114 +1834,116 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Kilowattrel": {
-  "ability": "WINDPOWER",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Sharp Beak",
+ "Tatsugiri": {
+  "ability": "STORMDRAIN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Mystic Water",
   "moves": [
-   "Hurricane",
-   "Roost",
-   "Volt Switch",
+   "Surf",
+   "Nasty Plot",
+   "Dragon Pulse",
    "Protect"
   ],
   "move_ids": [
-   "HURRICANE",
-   "ROOST",
-   "VOLTSWITCH"
+   "SURF",
+   "NASTYPLOT",
+   "DRAGONPULSE"
   ],
   "role": "attacker",
   "source": "game+smogon"
  },
- "Lunatone (Lunatone Dominant Fusion)": {
-  "ability": "LUNARIDOL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic",
-   "Shadow Ball",
-   "Moonblast",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHIC",
-   "SHADOWBALL",
-   "MOONBLAST"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Tyrantrum": {
-  "ability": "ROCKHEAD",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
-   "Dragon Claw",
-   "Rock Slide",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "DRAGONCLAW",
-   "ROCKSLIDE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Electrode (Hisuian Form)": {
-  "ability": "AFTERMATH",
+ "Ninetales": {
+  "ability": "DROUGHT",
   "nature": "Timid",
   "evs": "252 SpA / 252 Spe",
-  "item": "Electrode Crest",
+  "item": "Spell Tag",
   "moves": [
-   "Chloroblast",
-   "Thunder Wave",
+   "Will-O-Wisp",
+   "Hex",
+   "Heat Wave",
    "Protect"
   ],
   "move_ids": [
-   "CHLOROBLAST",
-   "THUNDERWAVE"
+   "WILLOWISP",
+   "HEX",
+   "HEATWAVE"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Pinsir": {
+  "ability": "MOXIE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silver Powder",
+  "moves": [
+   "X-Scissor",
+   "Storm Throw",
+   "Swords Dance",
+   "Protect"
+  ],
+  "move_ids": [
+   "XSCISSOR",
+   "STORMTHROW",
+   "SWORDSDANCE"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Muk": {
-  "ability": "POISONTOUCH",
+ "Muk (Alolan Form)": {
+  "ability": "Poison Touch",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Knock Off",
+   "Shadow Sneak",
+   "Clear Smog",
+   "Protect"
+  ],
+  "move_ids": [
+   "CRUNCH",
+   "GUNKSHOT",
+   "CURSE"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Drapion": {
+  "ability": "SNIPER",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
   "item": "Poison Barb",
   "moves": [
-   "Gunk Shot",
-   "Acid Armor",
-   "Lunge",
+   "Cross Poison",
+   "Night Slash",
+   "Fell Stinger",
    "Protect"
   ],
   "move_ids": [
-   "GUNKSHOT",
-   "ACIDARMOR",
-   "LUNGE"
+   "CROSSPOISON",
+   "NIGHTSLASH",
+   "FELLSTINGER"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Mamoswine": {
-  "ability": "THICKFAT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
+ "Lucario": {
+  "ability": "INNERFOCUS",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Black Belt",
   "moves": [
-   "Earthquake",
-   "Icicle Crash",
-   "Peck",
+   "Aura Sphere",
+   "Calm Mind",
+   "Dragon Pulse",
    "Protect"
   ],
   "move_ids": [
-   "EARTHQUAKE",
-   "ICICLECRASH",
-   "PECK"
+   "AURASPHERE",
+   "CALMMIND",
+   "DRAGONPULSE"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -2402,116 +1967,192 @@
   "role": "support",
   "source": "game"
  },
- "Dubwool": {
-  "ability": "FLUFFY",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Bounce",
-   "Double-Edge",
-   "Payback",
-   "Protect"
-  ],
-  "move_ids": [
-   "BOUNCE",
-   "DOUBLEEDGE",
-   "PAYBACK"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Primeape": {
-  "ability": "VITALSPIRIT",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Belt",
-  "moves": [
-   "Close Combat",
-   "Punishment",
-   "Outrage",
-   "Protect"
-  ],
-  "move_ids": [
-   "CLOSECOMBAT",
-   "PUNISHMENT",
-   "OUTRAGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Arboliva": {
-  "ability": "SEEDSOWER",
+ "Lunatone (Lunatone Dominant Fusion)": {
+  "ability": "LUNARIDOL",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
+  "item": "Twisted Spoon",
   "moves": [
-   "Strength Sap",
-   "Energy Ball",
-   "Weather Ball",
+   "Psychic",
+   "Shadow Ball",
+   "Moonblast",
    "Protect"
   ],
   "move_ids": [
-   "STRENGTHSAP",
-   "ENERGYBALL",
-   "WEATHERBALL"
+   "PSYCHIC",
+   "SHADOWBALL",
+   "MOONBLAST"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Ribombee": {
+  "ability": "SHIELDDUST",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Fairy Feather",
+  "moves": [
+   "Sticky Web",
+   "Moonblast",
+   "Pollen Puff",
+   "Protect"
+  ],
+  "move_ids": [
+   "STICKYWEB",
+   "MOONBLAST",
+   "POLLENPUFF"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Drapion (Aevian Form)": {
+  "ability": "FURCOAT",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Icicle Crash",
+   "Knock Off",
+   "Shelter",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICICLECRASH",
+   "KNOCKOFF",
+   "SHELTER"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Butterfree": {
-  "ability": "COMPOUNDEYES",
+ "Glaceon": {
+  "ability": "SNOWCLOAK",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
-  "item": "Silver Powder",
+  "item": "Never-Melt Ice",
   "moves": [
-   "Sleep Powder",
-   "Bug Buzz",
-   "Air Slash",
+   "Blizzard",
+   "Shadow Ball",
+   "Snowscape",
    "Protect"
   ],
   "move_ids": [
-   "SLEEPPOWDER",
-   "BUGBUZZ",
-   "AIRSLASH"
+   "BLIZZARD",
+   "SHADOWBALL",
+   "SNOWSCAPE"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Lurantis": {
-  "ability": "LEAFGUARD",
+ "Ariados": {
+  "ability": "SWARM",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
+  "item": "Ariados Crest",
   "moves": [
-   "Night Slash",
-   "X-Scissor",
-   "Petal Blizzard",
+   "Poison Jab",
+   "Megahorn",
+   "Sucker Punch",
    "Protect"
   ],
   "move_ids": [
-   "NIGHTSLASH",
-   "XSCISSOR",
-   "PETALBLIZZARD"
+   "POISONJAB",
+   "MEGAHORN",
+   "SUCKERPUNCH"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Altaria": {
-  "ability": "CLOUDNINE",
+ "Gothitelle": {
+  "ability": "SHADOWTAG",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Thunder Wave",
+   "Psychic",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "THUNDERWAVE",
+   "PSYCHIC",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Reuniclus": {
+  "ability": "MAGICGUARD",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Recover",
+   "Shadow Ball",
+   "Psyshock",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "SHADOWBALL",
+   "PSYSHOCK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Druddigon": {
+  "ability": "ROUGHSKIN",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Dragon Fang",
   "moves": [
-   "Roost",
    "Dragon Claw",
-   "Pluck",
+   "Sucker Punch",
+   "Glare",
    "Protect"
   ],
   "move_ids": [
-   "ROOST",
    "DRAGONCLAW",
-   "PLUCK"
+   "SUCKERPUNCH",
+   "GLARE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Nidoking": {
+  "ability": "SHEERFORCE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Poison Barb",
+  "moves": [
+   "Poison Jab",
+   "Megahorn",
+   "Drill Run",
+   "Protect"
+  ],
+  "move_ids": [
+   "POISONJAB",
+   "MEGAHORN",
+   "DRILLRUN"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Mamoswine": {
+  "ability": "THICKFAT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Icicle Crash",
+   "Peck",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "ICICLECRASH",
+   "PECK"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -2535,78 +2176,192 @@
   "role": "attacker",
   "source": "your team"
  },
- "Arctozolt": {
-  "ability": "STATIC",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Magnet",
+ "Noctowl": {
+  "ability": "INSOMNIA",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Noctowl Crest",
   "moves": [
-   "Bolt Beak",
-   "Icicle Spear",
-   "Thunder Fang",
+   "Roost",
+   "Moonblast",
+   "Confusion",
    "Protect"
   ],
   "move_ids": [
-   "BOLTBEAK",
-   "ICICLESPEAR",
-   "THUNDERFANG"
+   "ROOST",
+   "MOONBLAST",
+   "CONFUSION"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Oranguru": {
-  "ability": "INNERFOCUS",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Trick Room",
-   "Psychic",
-   "Safeguard",
-   "Protect"
-  ],
-  "move_ids": [
-   "NASTYPLOT",
-   "PSYCHIC",
-   "TRICKROOM"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Cursola": {
-  "ability": "PERISHBODY",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Strength Sap",
-   "Shadow Ball",
-   "Power Gem",
-   "Protect"
-  ],
-  "move_ids": [
-   "STRENGTHSAP",
-   "SHADOWBALL",
-   "POWERGEM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Oricorio (Pom-Pom Style)": {
-  "ability": "DANCER",
+ "Kilowattrel": {
+  "ability": "WINDPOWER",
   "nature": "Timid",
   "evs": "252 SpA / 252 Spe",
-  "item": "Silk Scarf",
+  "item": "Sharp Beak",
   "moves": [
-   "Revelation Dance",
-   "Air Slash",
-   "Baton Pass",
+   "Hurricane",
+   "Roost",
+   "Volt Switch",
    "Protect"
   ],
   "move_ids": [
-   "REVELATIONDANCE",
+   "HURRICANE",
+   "ROOST",
+   "VOLTSWITCH"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Klinklang": {
+  "ability": "CLEARBODY",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Metal Coat",
+  "moves": [
+   "Shift Gear",
+   "Gear Grind",
+   "Thunder Wave",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHIFTGEAR",
+   "GEARGRIND",
+   "THUNDERWAVE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Grumpig": {
+  "ability": "THICKFAT",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psychic",
+   "Teeter Dance",
+   "Magma Drift",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHIC",
+   "TEETERDANCE",
+   "MAGMADRIFT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Skuntank": {
+  "ability": "AFTERMATH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Sucker Punch",
+   "Poison Gas",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_ids": [
+   "SUCKERPUNCH",
+   "POISONGAS",
+   "DOUBLEEDGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Tyrantrum": {
+  "ability": "ROCKHEAD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Dragon Claw",
+   "Rock Slide",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "DRAGONCLAW",
+   "ROCKSLIDE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Venomoth": {
+  "ability": "TINTEDLENS",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Silver Powder",
+  "moves": [
+   "Sleep Powder",
+   "Bug Buzz",
+   "Psychic",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLEEPPOWDER",
+   "BUGBUZZ",
+   "PSYCHIC"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Mantine": {
+  "ability": "WATERABSORB",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sharp Beak",
+  "moves": [
+   "Air Slash",
+   "Hydro Pump",
+   "Mud Barrage",
+   "Protect"
+  ],
+  "move_ids": [
    "AIRSLASH",
-   "BATONPASS"
+   "HYDROPUMP",
+   "MUDBARRAGE"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Bellossom": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Quiver Dance",
+   "Giga Drain",
+   "Moonblast",
+   "Protect"
+  ],
+  "move_ids": [
+   "QUIVERDANCE",
+   "GIGADRAIN",
+   "MOONBLAST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Stoutland": {
+  "ability": "INTIMIDATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Fairy Feather",
+  "moves": [
+   "Play Rough",
+   "Crunch",
+   "Work Up",
+   "Protect"
+  ],
+  "move_ids": [
+   "PLAYROUGH",
+   "CRUNCH",
+   "WORKUP"
   ],
   "role": "attacker",
   "source": "game"
@@ -2630,59 +2385,21 @@
   "role": "attacker",
   "source": "your team"
  },
- "Swanna": {
-  "ability": "KEENEYE",
+ "Primeape": {
+  "ability": "VITALSPIRIT",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
+  "item": "Black Belt",
   "moves": [
-   "Roost",
-   "Brave Bird",
-   "Surf",
+   "Close Combat",
+   "Punishment",
+   "Outrage",
    "Protect"
   ],
   "move_ids": [
-   "ROOST",
-   "BRAVEBIRD",
-   "SURF"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Scolipede": {
-  "ability": "SPEEDBOOST",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "X-Scissor",
-   "Cross Poison",
-   "Bulldoze",
-   "Protect"
-  ],
-  "move_ids": [
-   "XSCISSOR",
-   "CROSSPOISON",
-   "BULLDOZE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Leafeon": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Miracle Seed",
-  "moves": [
-   "Leaf Blade",
-   "Swords Dance",
-   "X-Scissor",
-   "Protect"
-  ],
-  "move_ids": [
-   "LEAFBLADE",
-   "SWORDSDANCE",
-   "XSCISSOR"
+   "CLOSECOMBAT",
+   "PUNISHMENT",
+   "OUTRAGE"
   ],
   "role": "attacker",
   "source": "game"
@@ -2706,283 +2423,59 @@
   "role": "attacker",
   "source": "game"
  },
- "Arbok": {
+ "Altaria": {
+  "ability": "CLOUDNINE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Dragon Fang",
+  "moves": [
+   "Roost",
+   "Dragon Claw",
+   "Pluck",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROOST",
+   "DRAGONCLAW",
+   "PLUCK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Mawile": {
   "ability": "INTIMIDATE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Poison Barb",
+  "item": "Fairy Feather",
   "moves": [
-   "Gunk Shot",
-   "Glare",
-   "Ice Fang",
+   "Play Rough",
+   "Sucker Punch",
+   "Iron Head",
    "Protect"
   ],
   "move_ids": [
-   "GUNKSHOT",
-   "GLARE",
-   "ICEFANG"
+   "PLAYROUGH",
+   "SUCKERPUNCH",
+   "IRONHEAD"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "game+smogon"
  },
- "Nidoqueen": {
-  "ability": "SHEERFORCE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Toxic Spikes",
-   "Crunch",
-   "Drill Run",
-   "Protect"
-  ],
-  "move_ids": [
-   "TOXICSPIKES",
-   "CRUNCH",
-   "DRILLRUN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Abomasnow": {
-  "ability": "SNOWWARNING",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
-  "moves": [
-   "Wood Hammer",
-   "Ice Shard",
-   "Grass Whistle",
-   "Protect"
-  ],
-  "move_ids": [
-   "WOODHAMMER",
-   "ICESHARD",
-   "GRASSWHISTLE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Mismagius": {
-  "ability": "LEVITATE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
+ "Cursola": {
+  "ability": "PERISHBODY",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
   "item": "Spell Tag",
   "moves": [
+   "Strength Sap",
    "Shadow Ball",
-   "Mystical Fire",
    "Power Gem",
    "Protect"
   ],
   "move_ids": [
+   "STRENGTHSAP",
    "SHADOWBALL",
-   "MYSTICALFIRE",
    "POWERGEM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Espeon": {
-  "ability": "MAGICBOUNCE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Ball",
-   "Psychic",
-   "Morning Sun",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWBALL",
-   "PSYCHIC",
-   "MORNINGSUN"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Carnivine": {
-  "ability": "LEVITATE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Crunch",
-   "Power Whip",
-   "Sleep Powder",
-   "Protect"
-  ],
-  "move_ids": [
-   "CRUNCH",
-   "POWERWHIP",
-   "SLEEPPOWDER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Crustle": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Rock Blast",
-   "X-Scissor",
-   "Rock Polish",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROCKBLAST",
-   "XSCISSOR",
-   "ROCKPOLISH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Medicham": {
-  "ability": "PUREPOWER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Ice Punch",
-   "High Jump Kick",
-   "Zen Headbutt",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICEPUNCH",
-   "HIJUMPKICK",
-   "ZENHEADBUTT"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Oricorio (Sensu Style)": {
-  "ability": "DANCER",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Revelation Dance",
-   "Hurricane",
-   "Roost",
-   "Protect"
-  ],
-  "move_ids": [
-   "REVELATIONDANCE",
-   "HURRICANE",
-   "ROOST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Raticate (Alolan Form)": {
-  "ability": "HUSTLE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Sucker Punch",
-   "Double-Edge",
-   "Protect"
-  ],
-  "move_ids": [
-   "SUCKERPUNCH",
-   "DOUBLEEDGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Victreebel": {
-  "ability": "GLUTTONY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
-  "moves": [
-   "Leaf Blade",
-   "Sleep Powder",
-   "Sludge Bomb",
-   "Protect"
-  ],
-  "move_ids": [
-   "LEAFBLADE",
-   "SLEEPPOWDER",
-   "SLUDGEBOMB"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Swellow": {
-  "ability": "GUTS",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Brave Bird",
-   "Facade",
-   "Protect"
-  ],
-  "move_ids": [
-   "BRAVEBIRD",
-   "FACADE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Ninetales (Alolan Form)": {
-  "ability": "SNOWWARNING",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Light Clay",
-  "moves": [
-   "Blizzard",
-   "Aurora Veil",
-   "Freeze-Dry",
-   "Protect"
-  ],
-  "move_ids": [
-   "AURORAVEIL",
-   "MOONBLAST",
-   "BLIZZARD"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Gastrodon (West Aevian Form)": {
-  "ability": "STORMDRAIN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Fairy Feather",
-  "moves": [
-   "Strange Steam",
-   "Sludge Bomb",
-   "Earth Power",
-   "Protect"
-  ],
-  "move_ids": [
-   "STRANGESTEAM",
-   "SLUDGEBOMB",
-   "EARTHPOWER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Armaldo": {
-  "ability": "BATTLEARMOR",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
-  "moves": [
-   "X-Scissor",
-   "Rapid Spin",
-   "Aqua Jet",
-   "Protect"
-  ],
-  "move_ids": [
-   "XSCISSOR",
-   "RAPIDSPIN",
-   "AQUAJET"
   ],
   "role": "attacker",
   "source": "game"
@@ -3006,304 +2499,376 @@
   "role": "attacker",
   "source": "your team"
  },
- "Ampharos": {
-  "ability": "STATIC",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Dragon Fang",
+ "Mismagius": {
+  "ability": "LEVITATE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Spell Tag",
   "moves": [
-   "Dragon Pulse",
+   "Shadow Ball",
+   "Mystical Fire",
    "Power Gem",
-   "Discharge",
    "Protect"
   ],
   "move_ids": [
-   "DRAGONPULSE",
-   "POWERGEM",
-   "DISCHARGE"
+   "SHADOWBALL",
+   "MYSTICALFIRE",
+   "POWERGEM"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Seviper": {
-  "ability": "SHEDSKIN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Poison Barb",
+ "Dubwool": {
+  "ability": "FLUFFY",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Sharp Beak",
   "moves": [
-   "Poison Jab",
-   "Crunch",
-   "Ice Fang",
+   "Bounce",
+   "Double-Edge",
+   "Payback",
    "Protect"
   ],
   "move_ids": [
-   "POISONJAB",
-   "CRUNCH",
-   "ICEFANG"
+   "BOUNCE",
+   "DOUBLEEDGE",
+   "PAYBACK"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Breloom": {
-  "ability": "TECHNICIAN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
+ "Espeon": {
+  "ability": "MAGICBOUNCE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Spell Tag",
   "moves": [
-   "Spore",
-   "Bullet Seed",
-   "Rock Tomb",
+   "Shadow Ball",
+   "Psychic",
+   "Morning Sun",
    "Protect"
   ],
   "move_ids": [
-   "SPORE",
-   "BULLETSEED",
-   "ROCKTOMB"
+   "SHADOWBALL",
+   "PSYCHIC",
+   "MORNINGSUN"
   ],
   "role": "attacker",
   "source": "game+smogon"
  },
- "Wormadam": {
-  "ability": "OVERCOAT",
+ "Butterfree": {
+  "ability": "COMPOUNDEYES",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
+  "item": "Silver Powder",
   "moves": [
-   "Psychic",
+   "Sleep Powder",
    "Bug Buzz",
-   "Quiver Dance",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHIC",
-   "BUGBUZZ",
-   "QUIVERDANCE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Xatu": {
-  "ability": "MAGICBOUNCE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic",
-   "Roost",
    "Air Slash",
    "Protect"
   ],
   "move_ids": [
-   "PSYCHIC",
-   "ROOST",
+   "SLEEPPOWDER",
+   "BUGBUZZ",
    "AIRSLASH"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Turtonator": {
-  "ability": "SHELLARMOR",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Charcoal",
-  "moves": [
-   "Shell Trap",
-   "Dragon Pulse",
-   "Shell Smash",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHELLTRAP",
-   "DRAGONPULSE",
-   "SHELLSMASH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Volbeat": {
-  "ability": "PRANKSTER",
+ "Swanna": {
+  "ability": "KEENEYE",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Silver Powder",
+  "item": "Sharp Beak",
   "moves": [
-   "Lunge",
-   "Play Rough",
-   "Zen Headbutt",
+   "Roost",
+   "Brave Bird",
+   "Surf",
    "Protect"
   ],
   "move_ids": [
-   "LUNGE",
-   "PLAYROUGH",
-   "ZENHEADBUTT"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Beheeyem": {
-  "ability": "ANALYTIC",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Ball",
-   "Signal Beam",
-   "Recover",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWBALL",
-   "SIGNALBEAM",
-   "RECOVER"
+   "ROOST",
+   "BRAVEBIRD",
+   "SURF"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Aurorus": {
-  "ability": "REFRIGERATE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Aurora Veil",
-   "Ice Beam",
-   "Ancient Power",
-   "Protect"
-  ],
-  "move_ids": [
-   "BLIZZARD",
-   "AURORAVEIL",
-   "ANCIENTPOWER"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Grafaiai": {
-  "ability": "PRANKSTER",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Glasses",
-  "moves": [
-   "Parting Shot",
-   "Knock Off",
-   "Gunk Shot",
-   "Protect"
-  ],
-  "move_ids": [
-   "PARTINGSHOT",
-   "KNOCKOFF",
-   "GUNKSHOT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Spritzee": {
-  "ability": "AROMAVEIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Fairy Feather",
-  "moves": [
-   "Moonblast",
-   "Psychic",
-   "Protect"
-  ],
-  "move_ids": [
-   "MOONBLAST",
-   "PSYCHIC"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Luxray": {
-  "ability": "INTIMIDATE",
+ "Nidoqueen": {
+  "ability": "SHEERFORCE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Black Glasses",
   "moves": [
+   "Toxic Spikes",
    "Crunch",
-   "Ice Fang",
-   "Quick Attack",
+   "Drill Run",
    "Protect"
   ],
   "move_ids": [
+   "TOXICSPIKES",
    "CRUNCH",
-   "ICEFANG",
-   "QUICKATTACK"
+   "DRILLRUN"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Eelektross": {
-  "ability": "LEVITATE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Magnet",
-  "moves": [
-   "Wild Charge",
-   "Crunch",
-   "Crush Claw",
-   "Protect"
-  ],
-  "move_ids": [
-   "WILDCHARGE",
-   "CRUNCH",
-   "CRUSHCLAW"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Floette": {
-  "ability": "FLOWERVEIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Wish",
-   "Magical Leaf",
-   "Moonblast",
-   "Protect"
-  ],
-  "move_ids": [
-   "WISH",
-   "MAGICALLEAF",
-   "MOONBLAST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Kricketune": {
-  "ability": "SWARM",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
-  "moves": [
-   "Fury Cutter",
-   "Night Slash",
-   "Bug Bite",
-   "Protect"
-  ],
-  "move_ids": [
-   "FURYCUTTER",
-   "NIGHTSLASH",
-   "BUGBITE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Garbodor": {
-  "ability": "STENCH",
+ "Muk": {
+  "ability": "POISONTOUCH",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Poison Barb",
   "moves": [
    "Gunk Shot",
-   "Body Slam",
-   "Toxic",
+   "Acid Armor",
+   "Lunge",
    "Protect"
   ],
   "move_ids": [
    "GUNKSHOT",
-   "BODYSLAM",
-   "TOXIC"
+   "ACIDARMOR",
+   "LUNGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Electrode (Hisuian Form)": {
+  "ability": "AFTERMATH",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Electrode Crest",
+  "moves": [
+   "Chloroblast",
+   "Thunder Wave",
+   "Protect"
+  ],
+  "move_ids": [
+   "CHLOROBLAST",
+   "THUNDERWAVE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Raticate (Alolan Form)": {
+  "ability": "HUSTLE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Sucker Punch",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_ids": [
+   "SUCKERPUNCH",
+   "DOUBLEEDGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Gastrodon (West Aevian Form)": {
+  "ability": "STORMDRAIN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Fairy Feather",
+  "moves": [
+   "Strange Steam",
+   "Sludge Bomb",
+   "Earth Power",
+   "Protect"
+  ],
+  "move_ids": [
+   "STRANGESTEAM",
+   "SLUDGEBOMB",
+   "EARTHPOWER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Oranguru": {
+  "ability": "INNERFOCUS",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Trick Room",
+   "Psychic",
+   "Safeguard",
+   "Protect"
+  ],
+  "move_ids": [
+   "NASTYPLOT",
+   "PSYCHIC",
+   "TRICKROOM"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Medicham": {
+  "ability": "PUREPOWER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Ice Punch",
+   "High Jump Kick",
+   "Zen Headbutt",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICEPUNCH",
+   "HIJUMPKICK",
+   "ZENHEADBUTT"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Swellow": {
+  "ability": "GUTS",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Sharp Beak",
+  "moves": [
+   "Brave Bird",
+   "Facade",
+   "Protect"
+  ],
+  "move_ids": [
+   "BRAVEBIRD",
+   "FACADE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Arboliva": {
+  "ability": "SEEDSOWER",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Strength Sap",
+   "Energy Ball",
+   "Weather Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "STRENGTHSAP",
+   "ENERGYBALL",
+   "WEATHERBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Oricorio (Pom-Pom Style)": {
+  "ability": "DANCER",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Revelation Dance",
+   "Air Slash",
+   "Baton Pass",
+   "Protect"
+  ],
+  "move_ids": [
+   "REVELATIONDANCE",
+   "AIRSLASH",
+   "BATONPASS"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Leafeon": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Miracle Seed",
+  "moves": [
+   "Leaf Blade",
+   "Swords Dance",
+   "X-Scissor",
+   "Protect"
+  ],
+  "move_ids": [
+   "LEAFBLADE",
+   "SWORDSDANCE",
+   "XSCISSOR"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Crustle": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Rock Blast",
+   "X-Scissor",
+   "Rock Polish",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROCKBLAST",
+   "XSCISSOR",
+   "ROCKPOLISH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Lurantis": {
+  "ability": "LEAFGUARD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Night Slash",
+   "X-Scissor",
+   "Petal Blizzard",
+   "Protect"
+  ],
+  "move_ids": [
+   "NIGHTSLASH",
+   "XSCISSOR",
+   "PETALBLIZZARD"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Arbok": {
+  "ability": "INTIMIDATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Poison Barb",
+  "moves": [
+   "Gunk Shot",
+   "Glare",
+   "Ice Fang",
+   "Protect"
+  ],
+  "move_ids": [
+   "GUNKSHOT",
+   "GLARE",
+   "ICEFANG"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Carnivine": {
+  "ability": "LEVITATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Crunch",
+   "Power Whip",
+   "Sleep Powder",
+   "Protect"
+  ],
+  "move_ids": [
+   "CRUNCH",
+   "POWERWHIP",
+   "SLEEPPOWDER"
   ],
   "role": "attacker",
   "source": "game"
@@ -3327,43 +2892,43 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Fearow": {
-  "ability": "SNIPER",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Fearow Crest",
+ "Ampharos": {
+  "ability": "STATIC",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Dragon Fang",
   "moves": [
-   "Drill Peck",
-   "Drill Run",
-   "Fury Attack",
+   "Dragon Pulse",
+   "Power Gem",
+   "Discharge",
    "Protect"
   ],
   "move_ids": [
-   "DRILLPECK",
-   "DRILLRUN",
-   "FURYATTACK"
+   "DRAGONPULSE",
+   "POWERGEM",
+   "DISCHARGE"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Slowbro (Galarian Form)": {
-  "ability": "REGENERATOR",
+ "Arctozolt": {
+  "ability": "STATIC",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Twisted Spoon",
+  "item": "Magnet",
   "moves": [
-   "Slack Off",
-   "Zen Headbutt",
-   "Shell Side Arm",
+   "Bolt Beak",
+   "Icicle Spear",
+   "Thunder Fang",
    "Protect"
   ],
   "move_ids": [
-   "SLACKOFF",
-   "ZENHEADBUTT",
-   "SHELLSIDEARM"
+   "BOLTBEAK",
+   "ICICLESPEAR",
+   "THUNDERFANG"
   ],
   "role": "attacker",
-  "source": "game+smogon"
+  "source": "game"
  },
  "Golurk": {
   "ability": "IRONFIST",
@@ -3384,211 +2949,154 @@
   "role": "attacker",
   "source": "your team"
  },
- "Mismagius (Aevian Form)": {
-  "ability": "MAGICBOUNCE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Spell Tag",
-  "moves": [
-   "Hexing Slash",
-   "Bullet Seed",
-   "X-Scissor",
-   "Protect"
-  ],
-  "move_ids": [
-   "HEXINGSLASH",
-   "BULLETSEED",
-   "XSCISSOR"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Cryogonal": {
-  "ability": "LEVITATE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Reflect",
-   "Frost Breath",
-   "Ancient Power",
-   "Protect"
-  ],
-  "move_ids": [
-   "REFLECT",
-   "FROSTBREATH",
-   "ANCIENTPOWER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Gogoat": {
-  "ability": "SAPSIPPER",
+ "Abomasnow": {
+  "ability": "SNOWWARNING",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Miracle Seed",
   "moves": [
-   "Horn Leech",
-   "Milk Drink",
-   "Bounce",
+   "Wood Hammer",
+   "Ice Shard",
+   "Grass Whistle",
    "Protect"
   ],
   "move_ids": [
-   "HORNLEECH",
-   "MILKDRINK",
-   "BOUNCE"
+   "WOODHAMMER",
+   "ICESHARD",
+   "GRASSWHISTLE"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Leavanny": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
+ "Oricorio (Sensu Style)": {
+  "ability": "DANCER",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Revelation Dance",
+   "Hurricane",
+   "Roost",
+   "Protect"
+  ],
+  "move_ids": [
+   "REVELATIONDANCE",
+   "HURRICANE",
+   "ROOST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Victreebel": {
+  "ability": "GLUTTONY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
   "item": "Miracle Seed",
   "moves": [
    "Leaf Blade",
-   "X-Scissor",
-   "Swords Dance",
+   "Sleep Powder",
+   "Sludge Bomb",
    "Protect"
   ],
   "move_ids": [
    "LEAFBLADE",
-   "XSCISSOR",
-   "SWORDSDANCE"
+   "SLEEPPOWDER",
+   "SLUDGEBOMB"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Absol": {
-  "ability": "SUPERLUCK",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Night Slash",
-   "Swords Dance",
-   "Shadow Claw",
-   "Protect"
-  ],
-  "move_ids": [
-   "NIGHTSLASH",
-   "SWORDSDANCE",
-   "SHADOWCLAW"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Magcargo": {
-  "ability": "WEAKARMOR",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Soft Sand",
-  "moves": [
-   "Earth Power",
-   "Flame Burst",
-   "Yawn",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHPOWER",
-   "FLAMEBURST",
-   "YAWN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Dachsbun": {
-  "ability": "WELLBAKEDBODY",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Fairy Feather",
-  "moves": [
-   "Yawn",
-   "Play Rough",
-   "Crunch",
-   "Protect"
-  ],
-  "move_ids": [
-   "YAWN",
-   "PLAYROUGH",
-   "CRUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Chimecho": {
-  "ability": "LEVITATE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
+ "Xatu": {
+  "ability": "MAGICBOUNCE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
   "item": "Twisted Spoon",
   "moves": [
-   "Perish Song",
-   "Extrasensory",
-   "Shadow Ball",
+   "Psychic",
+   "Roost",
+   "Air Slash",
    "Protect"
   ],
   "move_ids": [
-   "PERISHSONG",
-   "EXTRASENSORY",
-   "SHADOWBALL"
+   "PSYCHIC",
+   "ROOST",
+   "AIRSLASH"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Oricorio": {
-  "ability": "DANCER",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Sharp Beak",
+ "Breloom": {
+  "ability": "TECHNICIAN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
   "moves": [
-   "Hurricane",
-   "Revelation Dance",
-   "Baton Pass",
+   "Spore",
+   "Bullet Seed",
+   "Rock Tomb",
    "Protect"
   ],
   "move_ids": [
-   "HURRICANE",
-   "REVELATIONDANCE",
-   "BATONPASS"
+   "SPORE",
+   "BULLETSEED",
+   "ROCKTOMB"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "game+smogon"
  },
- "Sawsbuck": {
-  "ability": "CHLOROPHYLL",
+ "Scolipede": {
+  "ability": "SPEEDBOOST",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
+  "item": "Silver Powder",
   "moves": [
-   "Headbutt",
-   "Horn Leech",
-   "Jump Kick",
+   "X-Scissor",
+   "Cross Poison",
+   "Bulldoze",
    "Protect"
   ],
   "move_ids": [
-   "HEADBUTT",
-   "HORNLEECH",
-   "JUMPKICK"
+   "XSCISSOR",
+   "CROSSPOISON",
+   "BULLDOZE"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Vivillon": {
-  "ability": "COMPOUNDEYES",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Sharp Beak",
+ "Seviper": {
+  "ability": "SHEDSKIN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Poison Barb",
   "moves": [
-   "Sleep Powder",
-   "Hurricane",
-   "Bug Buzz",
+   "Poison Jab",
+   "Crunch",
+   "Ice Fang",
    "Protect"
   ],
   "move_ids": [
-   "SLEEPPOWDER",
-   "HURRICANE",
-   "BUGBUZZ"
+   "POISONJAB",
+   "CRUNCH",
+   "ICEFANG"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Turtonator": {
+  "ability": "SHELLARMOR",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Charcoal",
+  "moves": [
+   "Shell Trap",
+   "Dragon Pulse",
+   "Shell Smash",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHELLTRAP",
+   "DRAGONPULSE",
+   "SHELLSMASH"
   ],
   "role": "attacker",
   "source": "game"
@@ -3612,79 +3120,100 @@
   "role": "attacker",
   "source": "your rules"
  },
- "Eiscue": {
-  "ability": "ICEFACE",
+ "Eelektross": {
+  "ability": "LEVITATE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
+  "item": "Magnet",
+  "moves": [
+   "Wild Charge",
+   "Crunch",
+   "Crush Claw",
+   "Protect"
+  ],
+  "move_ids": [
+   "WILDCHARGE",
+   "CRUNCH",
+   "CRUSHCLAW"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Fearow": {
+  "ability": "SNIPER",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Fearow Crest",
+  "moves": [
+   "Drill Peck",
+   "Drill Run",
+   "Fury Attack",
+   "Protect"
+  ],
+  "move_ids": [
+   "DRILLPECK",
+   "DRILLRUN",
+   "FURYATTACK"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Grafaiai": {
+  "ability": "PRANKSTER",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Glasses",
+  "moves": [
+   "Parting Shot",
+   "Knock Off",
+   "Gunk Shot",
+   "Protect"
+  ],
+  "move_ids": [
+   "PARTINGSHOT",
+   "KNOCKOFF",
+   "GUNKSHOT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Aurorus": {
+  "ability": "REFRIGERATE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
   "item": "Never-Melt Ice",
   "moves": [
    "Aurora Veil",
-   "Icicle Crash",
-   "Double-Edge",
+   "Ice Beam",
+   "Ancient Power",
    "Protect"
   ],
   "move_ids": [
+   "BLIZZARD",
    "AURORAVEIL",
-   "ICICLECRASH",
-   "DOUBLEEDGE"
+   "ANCIENTPOWER"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "your team"
  },
- "Vespiquen": {
-  "ability": "PRESSURE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
+ "Oricorio": {
+  "ability": "DANCER",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Sharp Beak",
   "moves": [
-   "Heal Order",
-   "Attack Order",
-   "Air Slash",
+   "Hurricane",
+   "Revelation Dance",
+   "Baton Pass",
    "Protect"
   ],
   "move_ids": [
-   "HEALORDER",
-   "ATTACKORDER",
-   "AIRSLASH"
+   "HURRICANE",
+   "REVELATIONDANCE",
+   "BATONPASS"
   ],
   "role": "attacker",
   "source": "game"
- },
- "Audino": {
-  "ability": "HEALER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Double-Edge",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "DOUBLEEDGE",
-   "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Tangrowth": {
-  "ability": "REGENERATOR",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Giga Drain",
-   "Sleep Powder",
-   "Sludge Bomb",
-   "Protect"
-  ],
-  "move_ids": [
-   "GIGADRAIN",
-   "SLEEPPOWDER",
-   "SLUDGEBOMB"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
  },
  "Jolteon": {
   "ability": "VOLTABSORB",
@@ -3701,25 +3230,6 @@
    "SHADOWBALL",
    "YAWN",
    "THUNDER"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Lokix": {
-  "ability": "TINTEDLENS",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silver Powder",
-  "moves": [
-   "First Impression",
-   "Sucker Punch",
-   "Axe Kick",
-   "Protect"
-  ],
-  "move_ids": [
-   "FIRSTIMPRESSION",
-   "SUCKERPUNCH",
-   "AXEKICK"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -3743,6 +3253,196 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Kricketune": {
+  "ability": "SWARM",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "Fury Cutter",
+   "Night Slash",
+   "Bug Bite",
+   "Protect"
+  ],
+  "move_ids": [
+   "FURYCUTTER",
+   "NIGHTSLASH",
+   "BUGBITE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Absol": {
+  "ability": "SUPERLUCK",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Night Slash",
+   "Swords Dance",
+   "Shadow Claw",
+   "Protect"
+  ],
+  "move_ids": [
+   "NIGHTSLASH",
+   "SWORDSDANCE",
+   "SHADOWCLAW"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Sawsbuck": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Headbutt",
+   "Horn Leech",
+   "Jump Kick",
+   "Protect"
+  ],
+  "move_ids": [
+   "HEADBUTT",
+   "HORNLEECH",
+   "JUMPKICK"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Ninetales (Alolan Form)": {
+  "ability": "SNOWWARNING",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Light Clay",
+  "moves": [
+   "Blizzard",
+   "Aurora Veil",
+   "Freeze-Dry",
+   "Protect"
+  ],
+  "move_ids": [
+   "AURORAVEIL",
+   "MOONBLAST",
+   "BLIZZARD"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Luxray": {
+  "ability": "INTIMIDATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Crunch",
+   "Ice Fang",
+   "Quick Attack",
+   "Protect"
+  ],
+  "move_ids": [
+   "CRUNCH",
+   "ICEFANG",
+   "QUICKATTACK"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Vivillon": {
+  "ability": "COMPOUNDEYES",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Sharp Beak",
+  "moves": [
+   "Sleep Powder",
+   "Hurricane",
+   "Bug Buzz",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLEEPPOWDER",
+   "HURRICANE",
+   "BUGBUZZ"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Roserade (Aevian Form)": {
+  "ability": "TECHNICIAN",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Soft Sand",
+  "moves": [
+   "Mud Barrage",
+   "Vacuum Wave",
+   "Taunt",
+   "Protect"
+  ],
+  "move_ids": [
+   "MUDBARRAGE",
+   "VACUUMWAVE",
+   "SPIKES"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Floette": {
+  "ability": "FLOWERVEIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Wish",
+   "Magical Leaf",
+   "Moonblast",
+   "Protect"
+  ],
+  "move_ids": [
+   "WISH",
+   "MAGICALLEAF",
+   "MOONBLAST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Armaldo": {
+  "ability": "BATTLEARMOR",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "X-Scissor",
+   "Rapid Spin",
+   "Aqua Jet",
+   "Protect"
+  ],
+  "move_ids": [
+   "XSCISSOR",
+   "RAPIDSPIN",
+   "AQUAJET"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Mismagius (Aevian Form)": {
+  "ability": "MAGICBOUNCE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Spell Tag",
+  "moves": [
+   "Hexing Slash",
+   "Bullet Seed",
+   "X-Scissor",
+   "Protect"
+  ],
+  "move_ids": [
+   "HEXINGSLASH",
+   "BULLETSEED",
+   "XSCISSOR"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Mr. Mime": {
   "ability": "SOUNDPROOF",
   "nature": "Timid",
@@ -3758,6 +3458,342 @@
    "MAGICALLEAF",
    "PSYCHIC",
    "REFLECT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Volbeat": {
+  "ability": "PRANKSTER",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silver Powder",
+  "moves": [
+   "Lunge",
+   "Play Rough",
+   "Zen Headbutt",
+   "Protect"
+  ],
+  "move_ids": [
+   "LUNGE",
+   "PLAYROUGH",
+   "ZENHEADBUTT"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Garbodor": {
+  "ability": "STENCH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Poison Barb",
+  "moves": [
+   "Gunk Shot",
+   "Body Slam",
+   "Toxic",
+   "Protect"
+  ],
+  "move_ids": [
+   "GUNKSHOT",
+   "BODYSLAM",
+   "TOXIC"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Cryogonal": {
+  "ability": "LEVITATE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Reflect",
+   "Frost Breath",
+   "Ancient Power",
+   "Protect"
+  ],
+  "move_ids": [
+   "REFLECT",
+   "FROSTBREATH",
+   "ANCIENTPOWER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Spritzee": {
+  "ability": "AROMAVEIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Fairy Feather",
+  "moves": [
+   "Moonblast",
+   "Psychic",
+   "Protect"
+  ],
+  "move_ids": [
+   "MOONBLAST",
+   "PSYCHIC"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Magcargo": {
+  "ability": "WEAKARMOR",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Soft Sand",
+  "moves": [
+   "Earth Power",
+   "Flame Burst",
+   "Yawn",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHPOWER",
+   "FLAMEBURST",
+   "YAWN"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Salazzle": {
+  "ability": "CORROSION",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Poison Barb",
+  "moves": [
+   "Sludge Bomb",
+   "Toxic",
+   "Dragon Pulse",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLUDGEBOMB",
+   "TOXIC",
+   "DRAGONPULSE"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Zangoose": {
+  "ability": "TOXICBOOST",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Facade",
+   "Close Combat",
+   "Night Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "FACADE",
+   "CLOSECOMBAT",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Chimecho": {
+  "ability": "LEVITATE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Perish Song",
+   "Extrasensory",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "PERISHSONG",
+   "EXTRASENSORY",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Bruxish": {
+  "ability": "STRONGJAW",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psychic Fangs",
+   "Wave Crash",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHICFANGS",
+   "WAVECRASH"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Slowbro (Galarian Form)": {
+  "ability": "REGENERATOR",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Slack Off",
+   "Zen Headbutt",
+   "Shell Side Arm",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLACKOFF",
+   "ZENHEADBUTT",
+   "SHELLSIDEARM"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Gogoat": {
+  "ability": "SAPSIPPER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
+  "moves": [
+   "Horn Leech",
+   "Milk Drink",
+   "Bounce",
+   "Protect"
+  ],
+  "move_ids": [
+   "HORNLEECH",
+   "MILKDRINK",
+   "BOUNCE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Boltund": {
+  "ability": "STRONGJAW",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Magnet",
+  "moves": [
+   "Thunder Fang",
+   "Fire Fang",
+   "Crunch",
+   "Protect"
+  ],
+  "move_ids": [
+   "THUNDERFANG",
+   "FIREFANG",
+   "CRUNCH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Beheeyem": {
+  "ability": "ANALYTIC",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Ball",
+   "Signal Beam",
+   "Recover",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHADOWBALL",
+   "SIGNALBEAM",
+   "RECOVER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Dachsbun": {
+  "ability": "WELLBAKEDBODY",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Fairy Feather",
+  "moves": [
+   "Yawn",
+   "Play Rough",
+   "Crunch",
+   "Protect"
+  ],
+  "move_ids": [
+   "YAWN",
+   "PLAYROUGH",
+   "CRUNCH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Wormadam": {
+  "ability": "OVERCOAT",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psychic",
+   "Bug Buzz",
+   "Quiver Dance",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHIC",
+   "BUGBUZZ",
+   "QUIVERDANCE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Audino": {
+  "ability": "HEALER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Double-Edge",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "DOUBLEEDGE",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Slowking": {
+  "ability": "REGENERATOR",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Mystic Water",
+  "moves": [
+   "Surf",
+   "Psychic",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "CHILLYRECEPTION",
+   "PSYCHIC",
+   "SURF"
+  ],
+  "role": "attacker",
+  "source": "your rules"
+ },
+ "Leavanny": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Miracle Seed",
+  "moves": [
+   "Leaf Blade",
+   "X-Scissor",
+   "Swords Dance",
+   "Protect"
+  ],
+  "move_ids": [
+   "LEAFBLADE",
+   "XSCISSOR",
+   "SWORDSDANCE"
   ],
   "role": "attacker",
   "source": "game"
@@ -3800,80 +3836,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Roserade (Aevian Form)": {
-  "ability": "TECHNICIAN",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Soft Sand",
-  "moves": [
-   "Mud Barrage",
-   "Vacuum Wave",
-   "Taunt",
-   "Protect"
-  ],
-  "move_ids": [
-   "MUDBARRAGE",
-   "VACUUMWAVE",
-   "SPIKES"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Zangoose": {
-  "ability": "TOXICBOOST",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Facade",
-   "Close Combat",
-   "Night Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "FACADE",
-   "CLOSECOMBAT",
-   "NIGHTSLASH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Bruxish": {
-  "ability": "STRONGJAW",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic Fangs",
-   "Wave Crash",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHICFANGS",
-   "WAVECRASH"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Boltund": {
-  "ability": "STRONGJAW",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Magnet",
-  "moves": [
-   "Thunder Fang",
-   "Fire Fang",
-   "Crunch",
-   "Protect"
-  ],
-  "move_ids": [
-   "THUNDERFANG",
-   "FIREFANG",
-   "CRUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Umbreon": {
   "ability": "SYNCHRONIZE",
   "nature": "Adamant",
@@ -3893,209 +3855,40 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Brambleghast": {
-  "ability": "WINDRIDER",
+ "Lokix": {
+  "ability": "TINTEDLENS",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
+  "item": "Silver Powder",
   "moves": [
-   "Rapid Spin",
-   "Power Whip",
-   "Shadow Sneak",
-   "Protect"
-  ],
-  "move_ids": [
-   "RAPIDSPIN",
-   "POWERWHIP",
-   "SHADOWSNEAK"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Cradily": {
-  "ability": "STORMDRAIN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Recover",
-   "Rock Blast",
-   "Bullet Seed",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "ROCKBLAST",
-   "BULLETSEED"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Hitmontop": {
-  "ability": "TECHNICIAN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Belt",
-  "moves": [
-   "Mach Punch",
-   "Drill Run",
+   "First Impression",
    "Sucker Punch",
+   "Axe Kick",
    "Protect"
   ],
   "move_ids": [
-   "MACHPUNCH",
-   "DRILLRUN",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Mightyena": {
-  "ability": "INTIMIDATE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Sucker Punch",
-   "Ice Fang",
-   "Protect"
-  ],
-  "move_ids": [
+   "FIRSTIMPRESSION",
    "SUCKERPUNCH",
-   "ICEFANG"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Salazzle": {
-  "ability": "CORROSION",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Poison Barb",
-  "moves": [
-   "Sludge Bomb",
-   "Toxic",
-   "Dragon Pulse",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLUDGEBOMB",
-   "TOXIC",
-   "DRAGONPULSE"
+   "AXEKICK"
   ],
   "role": "attacker",
   "source": "game+smogon"
  },
- "Ludicolo": {
-  "ability": "SWIFTSWIM",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Giga Drain",
-   "Surf",
-   "Rain Dance",
-   "Protect"
-  ],
-  "move_ids": [
-   "GIGADRAIN",
-   "SURF",
-   "RAINDANCE"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Cramorant": {
-  "ability": "GULPMISSILE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Mystic Water",
-  "moves": [
-   "Roost",
-   "Dive",
-   "Drill Peck",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROOST",
-   "DIVE",
-   "DRILLPECK"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Cofagrigus": {
-  "ability": "MUMMY",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Ball",
-   "Trick Room",
-   "Infestation",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWBALL",
-   "TRICKROOM",
-   "INFESTATION"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Walrein": {
-  "ability": "THICKFAT",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Mystic Water",
-  "moves": [
-   "Surf",
-   "Blizzard",
-   "Curse",
-   "Protect"
-  ],
-  "move_ids": [
-   "SURF",
-   "BLIZZARD",
-   "CURSE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Exploud": {
-  "ability": "SCRAPPY",
+ "Vespiquen": {
+  "ability": "PRESSURE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Charcoal",
+  "item": "Silver Powder",
   "moves": [
-   "Fire Fang",
-   "Crunch",
-   "Ice Fang",
+   "Heal Order",
+   "Attack Order",
+   "Air Slash",
    "Protect"
   ],
   "move_ids": [
-   "FIREFANG",
-   "CRUNCH",
-   "ICEFANG"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Swalot": {
-  "ability": "LIQUIDOOZE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Swalot Crest",
-  "moves": [
-   "Acid Armor",
-   "Body Slam",
-   "Gunk Shot",
-   "Protect"
-  ],
-  "move_ids": [
-   "ACIDARMOR",
-   "BODYSLAM",
-   "GUNKSHOT"
+   "HEALORDER",
+   "ATTACKORDER",
+   "AIRSLASH"
   ],
   "role": "attacker",
   "source": "game"
@@ -4119,157 +3912,79 @@
   "role": "attacker",
   "source": "game"
  },
- "Slowking": {
+ "Hitmontop": {
+  "ability": "TECHNICIAN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Belt",
+  "moves": [
+   "Mach Punch",
+   "Drill Run",
+   "Sucker Punch",
+   "Protect"
+  ],
+  "move_ids": [
+   "MACHPUNCH",
+   "DRILLRUN",
+   "SUCKERPUNCH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Tangrowth": {
   "ability": "REGENERATOR",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Mystic Water",
-  "moves": [
-   "Surf",
-   "Psychic",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "CHILLYRECEPTION",
-   "PSYCHIC",
-   "SURF"
-  ],
-  "role": "attacker",
-  "source": "your rules"
- },
- "Forretress": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Metal Coat",
-  "moves": [
-   "Gyro Ball",
-   "Spikes",
-   "Lunge",
-   "Protect"
-  ],
-  "move_ids": [
-   "GYROBALL",
-   "SPIKES",
-   "LUNGE"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Tentacruel": {
-  "ability": "LIQUIDOOZE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Poison Barb",
-  "moves": [
-   "Sludge Bomb",
-   "Haze",
-   "Hex",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLUDGEBOMB",
-   "HAZE",
-   "HEX"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Greedent": {
-  "ability": "CHEEKPOUCH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Stuff Cheeks",
-   "Payback",
-   "Body Slam",
-   "Protect"
-  ],
-  "move_ids": [
-   "STUFFCHEEKS",
-   "PAYBACK",
-   "BODYSLAM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Sandslash (Alolan Form)": {
-  "ability": "SLUSHRUSH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Icicle Crash",
-   "Snowscape",
-   "Iron Head",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICICLECRASH",
-   "SNOWSCAPE",
-   "IRONHEAD"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Miltank": {
-  "ability": "THICKFAT",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Milk Drink",
-   "Body Slam",
-   "Hammer Arm",
-   "Protect"
-  ],
-  "move_ids": [
-   "MILKDRINK",
-   "BODYSLAM",
-   "HAMMERARM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Meganium": {
-  "ability": "OVERGROW",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
   "item": "Miracle Seed",
   "moves": [
-   "Reflect",
    "Giga Drain",
-   "Ancient Power",
+   "Sleep Powder",
+   "Sludge Bomb",
    "Protect"
   ],
   "move_ids": [
-   "REFLECT",
    "GIGADRAIN",
-   "ANCIENTPOWER"
+   "SLEEPPOWDER",
+   "SLUDGEBOMB"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "game+smogon"
  },
- "Clodsire": {
-  "ability": "Unaware",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Sitrus Berry",
+ "Furret": {
+  "ability": "FRISK",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Furret Crest",
   "moves": [
-   "Earthquake",
-   "Toxic",
-   "Recover",
+   "Follow Me",
+   "Baton Pass",
+   "Helping Hand",
    "Protect"
   ],
   "move_ids": [
-   "EARTHQUAKE",
-   "RECOVER",
-   "TOXIC"
+   "SUPERFANG",
+   "BATONPASS",
+   "SUCKERPUNCH"
   ],
   "role": "support",
   "source": "your team"
+ },
+ "Mightyena": {
+  "ability": "INTIMIDATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Sucker Punch",
+   "Ice Fang",
+   "Protect"
+  ],
+  "move_ids": [
+   "SUCKERPUNCH",
+   "ICEFANG"
+  ],
+  "role": "attacker",
+  "source": "engine"
  },
  "Meowstic": {
   "ability": "KEENEYE",
@@ -4286,6 +4001,82 @@
    "PSYSHOCK",
    "MISTYTERRAIN",
    "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Eiscue": {
+  "ability": "ICEFACE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Aurora Veil",
+   "Icicle Crash",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_ids": [
+   "AURORAVEIL",
+   "ICICLECRASH",
+   "DOUBLEEDGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Cradily": {
+  "ability": "STORMDRAIN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Recover",
+   "Rock Blast",
+   "Bullet Seed",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "ROCKBLAST",
+   "BULLETSEED"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Ludicolo": {
+  "ability": "SWIFTSWIM",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Giga Drain",
+   "Surf",
+   "Rain Dance",
+   "Protect"
+  ],
+  "move_ids": [
+   "GIGADRAIN",
+   "SURF",
+   "RAINDANCE"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Toedscruel": {
+  "ability": "MYCELIUMMIGHT",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Soft Sand",
+  "moves": [
+   "Earth Power",
+   "Spore",
+   "Sludge Bomb",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHPOWER",
+   "SPORE",
+   "SLUDGEBOMB"
   ],
   "role": "attacker",
   "source": "game"
@@ -4309,195 +4100,81 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Slaking": {
-  "ability": "TRUANT",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Glasses",
-  "moves": [
-   "Night Slash",
-   "Mega Kick",
-   "Shadow Claw",
-   "Protect"
-  ],
-  "move_ids": [
-   "NIGHTSLASH",
-   "MEGAKICK",
-   "SHADOWCLAW"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Maractus": {
-  "ability": "WATERABSORB",
+ "Palossand (Rocky Aevian Form)": {
+  "ability": "CLEARBODY",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
+  "item": "Hard Stone",
   "moves": [
-   "Synthesis",
-   "Giga Drain",
-   "Irritation",
+   "Power Gem",
+   "Shadow Ball",
+   "Mud Barrage",
    "Protect"
   ],
   "move_ids": [
-   "SYNTHESIS",
-   "GIGADRAIN",
-   "IRRITATION"
+   "POWERGEM",
+   "SHADOWBALL",
+   "MUDBARRAGE"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Swalot": {
+  "ability": "LIQUIDOOZE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Swalot Crest",
+  "moves": [
+   "Acid Armor",
+   "Body Slam",
+   "Gunk Shot",
+   "Protect"
+  ],
+  "move_ids": [
+   "ACIDARMOR",
+   "BODYSLAM",
+   "GUNKSHOT"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Furret": {
-  "ability": "FRISK",
+ "Brambleghast": {
+  "ability": "WINDRIDER",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Furret Crest",
+  "item": "Silk Scarf",
   "moves": [
-   "Follow Me",
-   "Baton Pass",
-   "Helping Hand",
+   "Rapid Spin",
+   "Power Whip",
+   "Shadow Sneak",
    "Protect"
   ],
   "move_ids": [
-   "SUPERFANG",
-   "BATONPASS",
-   "SUCKERPUNCH"
-  ],
-  "role": "support",
-  "source": "your team"
- },
- "Gumshoos": {
-  "ability": "STAKEOUT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Payback",
-   "Yawn",
-   "Ice Fang",
-   "Protect"
-  ],
-  "move_ids": [
-   "PAYBACK",
-   "YAWN",
-   "ICEFANG"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Toedscruel": {
-  "ability": "MYCELIUMMIGHT",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Soft Sand",
-  "moves": [
-   "Earth Power",
-   "Spore",
-   "Sludge Bomb",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHPOWER",
-   "SPORE",
-   "SLUDGEBOMB"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Hypno": {
-  "ability": "INSOMNIA",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Poison Gas",
-   "Ice Punch",
-   "Zen Headbutt",
-   "Protect"
-  ],
-  "move_ids": [
-   "POISONGAS",
-   "ICEPUNCH",
-   "ZENHEADBUTT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Tauros": {
-  "ability": "INTIMIDATE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Zen Headbutt",
-   "Rock Climb",
-   "Work Up",
-   "Protect"
-  ],
-  "move_ids": [
-   "ZENHEADBUTT",
-   "ROCKCLIMB",
-   "WORKUP"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Donphan": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
-   "Thunder Fang",
-   "Ice Shard",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "THUNDERFANG",
-   "ICESHARD"
+   "RAPIDSPIN",
+   "POWERWHIP",
+   "SHADOWSNEAK"
   ],
   "role": "attacker",
   "source": "game+smogon"
  },
- "Avalugg": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
+ "Walrein": {
+  "ability": "THICKFAT",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Mystic Water",
   "moves": [
+   "Surf",
    "Blizzard",
-   "Avalanche",
-   "Rapid Spin",
+   "Curse",
    "Protect"
   ],
   "move_ids": [
-   "RECOVER",
-   "AVALANCHE",
-   "RAPIDSPIN"
+   "SURF",
+   "BLIZZARD",
+   "CURSE"
   ],
   "role": "attacker",
-  "source": "your team"
- },
- "Mandibuzz": {
-  "ability": "OVERCOAT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Tailwind",
-   "Knock Off",
-   "Roost",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROOST",
-   "TOXIC",
-   "KNOCKOFF"
-  ],
-  "role": "support",
-  "source": "your team"
+  "source": "game"
  },
  "Drednaw": {
   "ability": "STRONGJAW",
@@ -4518,100 +4195,62 @@
   "role": "attacker",
   "source": "game"
  },
- "Jumpluff": {
-  "ability": "CHLOROPHYLL",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Miracle Seed",
-  "moves": [
-   "Sleep Powder",
-   "Bullet Seed",
-   "Acrobatics",
-   "Protect"
-  ],
-  "move_ids": [
-   "SLEEPPOWDER",
-   "BULLETSEED",
-   "ACROBATICS"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Probopass": {
-  "ability": "STURDY",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Hard Stone",
-  "moves": [
-   "Power Gem",
-   "Thunder Wave",
-   "Discharge",
-   "Protect"
-  ],
-  "move_ids": [
-   "POWERGEM",
-   "THUNDERWAVE",
-   "DISCHARGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Eldegoss": {
-  "ability": "COTTONDOWN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Miracle Seed",
-  "moves": [
-   "Giga Drain",
-   "Leech Seed",
-   "Hyper Voice",
-   "Protect"
-  ],
-  "move_ids": [
-   "GIGADRAIN",
-   "LEECHSEED",
-   "HYPERVOICE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Electabuzz": {
-  "ability": "STATIC",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Magnet",
-  "moves": [
-   "Thunder Wave",
-   "Thunderbolt",
-   "Signal Beam",
-   "Protect"
-  ],
-  "move_ids": [
-   "THUNDERWAVE",
-   "THUNDERBOLT",
-   "SIGNALBEAM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Parasect": {
-  "ability": "DRYSKIN",
+ "Clodsire": {
+  "ability": "Unaware",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
+  "item": "Sitrus Berry",
   "moves": [
-   "Spore",
-   "X-Scissor",
-   "Bullet Seed",
+   "Earthquake",
+   "Toxic",
+   "Recover",
    "Protect"
   ],
   "move_ids": [
-   "SPORE",
-   "XSCISSOR",
-   "BULLETSEED"
+   "EARTHQUAKE",
+   "RECOVER",
+   "TOXIC"
+  ],
+  "role": "support",
+  "source": "your team"
+ },
+ "Donphan": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Thunder Fang",
+   "Ice Shard",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "THUNDERFANG",
+   "ICESHARD"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "game+smogon"
+ },
+ "Cramorant": {
+  "ability": "GULPMISSILE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Mystic Water",
+  "moves": [
+   "Roost",
+   "Dive",
+   "Drill Peck",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROOST",
+   "DIVE",
+   "DRILLPECK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
  },
  "Rhydon": {
   "ability": "LIGHTNINGROD",
@@ -4628,44 +4267,6 @@
    "MEGAHORN",
    "DRILLRUN",
    "HAMMERARM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Palossand (Rocky Aevian Form)": {
-  "ability": "CLEARBODY",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Hard Stone",
-  "moves": [
-   "Power Gem",
-   "Shadow Ball",
-   "Mud Barrage",
-   "Protect"
-  ],
-  "move_ids": [
-   "POWERGEM",
-   "SHADOWBALL",
-   "MUDBARRAGE"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Oricorio (Pa'u Style)": {
-  "ability": "DANCER",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Feather Dance",
-   "Air Cutter",
-   "Revelation Dance",
-   "Protect"
-  ],
-  "move_ids": [
-   "FEATHERDANCE",
-   "AIRCUTTER",
-   "REVELATIONDANCE"
   ],
   "role": "attacker",
   "source": "game"
@@ -4689,148 +4290,135 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Phantump": {
-  "ability": "HARVEST",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
+ "Tentacruel": {
+  "ability": "LIQUIDOOZE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Poison Barb",
   "moves": [
-   "Hexing Slash",
-   "Wood Hammer",
+   "Sludge Bomb",
+   "Haze",
+   "Hex",
    "Protect"
   ],
   "move_ids": [
-   "HEXINGSLASH",
-   "WOODHAMMER"
+   "SLUDGEBOMB",
+   "HAZE",
+   "HEX"
   ],
   "role": "attacker",
-  "source": "engine"
+  "source": "game+smogon"
  },
- "Dusclops": {
-  "ability": "PRESSURE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
+ "Cofagrigus": {
+  "ability": "MUMMY",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
   "item": "Spell Tag",
   "moves": [
-   "Will-O-Wisp",
-   "Shadow Punch",
-   "Fire Punch",
+   "Shadow Ball",
+   "Trick Room",
+   "Infestation",
    "Protect"
   ],
   "move_ids": [
-   "WILLOWISP",
-   "SHADOWPUNCH",
-   "FIREPUNCH"
+   "SHADOWBALL",
+   "TRICKROOM",
+   "INFESTATION"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Furfrou": {
-  "ability": "FURCOAT",
+ "Exploud": {
+  "ability": "SCRAPPY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Charcoal",
+  "moves": [
+   "Fire Fang",
+   "Crunch",
+   "Ice Fang",
+   "Protect"
+  ],
+  "move_ids": [
+   "FIREFANG",
+   "CRUNCH",
+   "ICEFANG"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Meganium": {
+  "ability": "OVERGROW",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Reflect",
+   "Giga Drain",
+   "Ancient Power",
+   "Protect"
+  ],
+  "move_ids": [
+   "REFLECT",
+   "GIGADRAIN",
+   "ANCIENTPOWER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Greedent": {
+  "ability": "CHEEKPOUCH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Stuff Cheeks",
+   "Payback",
+   "Body Slam",
+   "Protect"
+  ],
+  "move_ids": [
+   "STUFFCHEEKS",
+   "PAYBACK",
+   "BODYSLAM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Slaking": {
+  "ability": "TRUANT",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
   "item": "Black Glasses",
   "moves": [
-   "Thunder Wave",
-   "Sucker Punch",
-   "Headbutt",
-   "Protect"
-  ],
-  "move_ids": [
-   "THUNDERWAVE",
-   "SUCKERPUNCH",
-   "HEADBUTT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Veluza": {
-  "ability": "SHARPNESS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Mystic Water",
-  "moves": [
-   "Aqua Cutter",
-   "Psycho Cut",
-   "Protect"
-  ],
-  "move_ids": [
-   "AQUACUTTER",
-   "PSYCHOCUT"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Wigglytuff": {
-  "ability": "CUTECHARM",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silk Scarf",
-  "moves": [
-   "Sing",
-   "Hyper Voice",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "SING",
-   "HYPERVOICE",
-   "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Runerigus": {
-  "ability": "WANDERINGSPIRIT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
+   "Night Slash",
+   "Mega Kick",
    "Shadow Claw",
    "Protect"
   ],
   "move_ids": [
-   "EARTHQUAKE",
+   "NIGHTSLASH",
+   "MEGAKICK",
    "SHADOWCLAW"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Shiftry": {
-  "ability": "WINDRIDER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
+ "Probopass": {
+  "ability": "STURDY",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Hard Stone",
   "moves": [
-   "Leaf Blade",
-   "Growth",
-   "Fake Out",
+   "Power Gem",
+   "Thunder Wave",
+   "Discharge",
    "Protect"
   ],
   "move_ids": [
-   "LEAFBLADE",
-   "GROWTH",
-   "FAKEOUT"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Unfezant": {
-  "ability": "BIGPECKS",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Metal Coat",
-  "moves": [
-   "Steel Wing",
-   "Facade",
-   "Tailwind",
-   "Protect"
-  ],
-  "move_ids": [
-   "STEELWING",
-   "FACADE",
-   "TAILWIND"
+   "POWERGEM",
+   "THUNDERWAVE",
+   "DISCHARGE"
   ],
   "role": "attacker",
   "source": "game"
@@ -4854,6 +4442,154 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Miltank": {
+  "ability": "THICKFAT",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Milk Drink",
+   "Body Slam",
+   "Hammer Arm",
+   "Protect"
+  ],
+  "move_ids": [
+   "MILKDRINK",
+   "BODYSLAM",
+   "HAMMERARM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Electabuzz": {
+  "ability": "STATIC",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Magnet",
+  "moves": [
+   "Thunder Wave",
+   "Thunderbolt",
+   "Signal Beam",
+   "Protect"
+  ],
+  "move_ids": [
+   "THUNDERWAVE",
+   "THUNDERBOLT",
+   "SIGNALBEAM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Tauros": {
+  "ability": "INTIMIDATE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Zen Headbutt",
+   "Rock Climb",
+   "Work Up",
+   "Protect"
+  ],
+  "move_ids": [
+   "ZENHEADBUTT",
+   "ROCKCLIMB",
+   "WORKUP"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Runerigus": {
+  "ability": "WANDERINGSPIRIT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Shadow Claw",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "SHADOWCLAW"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Veluza": {
+  "ability": "SHARPNESS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Mystic Water",
+  "moves": [
+   "Aqua Cutter",
+   "Psycho Cut",
+   "Protect"
+  ],
+  "move_ids": [
+   "AQUACUTTER",
+   "PSYCHOCUT"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Jumpluff": {
+  "ability": "CHLOROPHYLL",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Miracle Seed",
+  "moves": [
+   "Sleep Powder",
+   "Bullet Seed",
+   "Acrobatics",
+   "Protect"
+  ],
+  "move_ids": [
+   "SLEEPPOWDER",
+   "BULLETSEED",
+   "ACROBATICS"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Sandslash (Alolan Form)": {
+  "ability": "SLUSHRUSH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Icicle Crash",
+   "Snowscape",
+   "Iron Head",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICICLECRASH",
+   "SNOWSCAPE",
+   "IRONHEAD"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Mandibuzz": {
+  "ability": "OVERCOAT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Tailwind",
+   "Knock Off",
+   "Roost",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROOST",
+   "TOXIC",
+   "KNOCKOFF"
+  ],
+  "role": "support",
+  "source": "your team"
+ },
  "Blissey": {
   "ability": "SERENEGRACE",
   "nature": "Modest",
@@ -4869,139 +4605,6 @@
    "SOFTBOILED",
    "SHADOWBALL",
    "MAGMADRIFT"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Chatot": {
-  "ability": "KEENEYE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Chatter",
-   "Hyper Voice",
-   "Boomburst",
-   "Protect"
-  ],
-  "move_ids": [
-   "CHATTER",
-   "HYPERVOICE",
-   "BOOMBURST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Dustox": {
-  "ability": "COMPOUNDEYES",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
-  "moves": [
-   "Leech Life",
-   "Sludge Bomb",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "LEECHLIFE",
-   "SLUDGEBOMB",
-   "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Golisopod": {
-  "ability": "EMERGENCYEXIT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
-  "moves": [
-   "First Impression",
-   "Aqua Jet",
-   "Sucker Punch",
-   "Protect"
-  ],
-  "move_ids": [
-   "FIRSTIMPRESSION",
-   "AQUAJET",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Beautifly": {
-  "ability": "SWARM",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silver Powder",
-  "moves": [
-   "Quiver Dance",
-   "Bug Buzz",
-   "Giga Drain",
-   "Protect"
-  ],
-  "move_ids": [
-   "QUIVERDANCE",
-   "BUGBUZZ",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Toucannon": {
-  "ability": "SKILLLINK",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Rock Blast",
-   "Bullet Seed",
-   "Beak Blast",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROCKBLAST",
-   "BULLETSEED",
-   "BEAKBLAST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Mothim": {
-  "ability": "TINTEDLENS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
-  "moves": [
-   "Lunge",
-   "Psychic",
-   "Air Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "LUNGE",
-   "PSYCHIC",
-   "AIRSLASH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Sandaconda": {
-  "ability": "SHEDSKIN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Coil",
-   "Drill Run",
-   "Fire Fang",
-   "Protect"
-  ],
-  "move_ids": [
-   "COIL",
-   "DRILLRUN",
-   "FIREFANG"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -5025,211 +4628,78 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Porygon": {
-  "ability": "DOWNLOAD",
+ "Hypno": {
+  "ability": "INSOMNIA",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Poison Gas",
+   "Ice Punch",
+   "Zen Headbutt",
+   "Protect"
+  ],
+  "move_ids": [
+   "POISONGAS",
+   "ICEPUNCH",
+   "ZENHEADBUTT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Maractus": {
+  "ability": "WATERABSORB",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
-  "item": "Silk Scarf",
+  "item": "Miracle Seed",
   "moves": [
-   "Tri Attack",
-   "Shadow Ball",
-   "Discharge",
+   "Synthesis",
+   "Giga Drain",
+   "Irritation",
    "Protect"
   ],
   "move_ids": [
-   "TRIATTACK",
-   "SHADOWBALL",
-   "DISCHARGE"
+   "SYNTHESIS",
+   "GIGADRAIN",
+   "IRRITATION"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Pincurchin": {
-  "ability": "ELECTRICSURGE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Magnet",
-  "moves": [
-   "Recover",
-   "Zing Zap",
-   "Sucker Punch",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "ZINGZAP",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Kingler": {
-  "ability": "HYPERCUTTER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Mystic Water",
-  "moves": [
-   "Crabhammer",
-   "X-Scissor",
-   "Hammer Arm",
-   "Protect"
-  ],
-  "move_ids": [
-   "CRABHAMMER",
-   "XSCISSOR",
-   "HAMMERARM"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Weezing": {
-  "ability": "LEVITATE",
+ "Gumshoos": {
+  "ability": "STAKEOUT",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Black Glasses",
   "moves": [
-   "Pain Split",
-   "Assurance",
-   "Sludge Bomb",
+   "Payback",
+   "Yawn",
+   "Ice Fang",
    "Protect"
   ],
   "move_ids": [
-   "PAINSPLIT",
-   "ASSURANCE",
-   "SLUDGEBOMB"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Simisage": {
-  "ability": "OVERGROW",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Simisage Crest",
-  "moves": [
-   "Low Kick",
-   "Seed Bomb",
-   "Spiky Shield",
-   "Protect"
-  ],
-  "move_ids": [
-   "LOWKICK",
-   "SEEDBOMB",
-   "SPIKYSHIELD"
+   "PAYBACK",
+   "YAWN",
+   "ICEFANG"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Wormadam (Trash Cloak)": {
-  "ability": "ANTICIPATION",
+ "Dusclops": {
+  "ability": "PRESSURE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Metal Coat",
-  "moves": [
-   "Iron Head",
-   "Sucker Punch",
-   "Bug Bite",
-   "Protect"
-  ],
-  "move_ids": [
-   "IRONHEAD",
-   "SUCKERPUNCH",
-   "BUGBITE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Linoone": {
-  "ability": "PICKUP",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Double-Edge",
-   "Shadow Claw",
-   "Extreme Speed",
-   "Protect"
-  ],
-  "move_ids": [
-   "DOUBLEEDGE",
-   "SHADOWCLAW",
-   "EXTREMESPEED"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Raticate": {
-  "ability": "GUTS",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Facade",
-   "Crunch",
-   "Double-Edge",
-   "Protect"
-  ],
-  "move_ids": [
-   "FACADE",
-   "CRUNCH",
-   "DOUBLEEDGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Jynx": {
-  "ability": "OBLIVIOUS",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Lovely Kiss",
-   "Psychic",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "LOVELYKISS",
-   "PSYCHIC",
-   "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Jellicent": {
-  "ability": "CURSEDBODY",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
   "item": "Spell Tag",
   "moves": [
-   "Shadow Ball",
-   "Surf",
-   "Recover",
+   "Will-O-Wisp",
+   "Shadow Punch",
+   "Fire Punch",
    "Protect"
   ],
   "move_ids": [
-   "SHADOWBALL",
-   "SURF",
-   "RECOVER"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Kecleon": {
-  "ability": "PROTEAN",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
-  "moves": [
-   "Sucker Punch",
-   "Shadow Sneak",
-   "Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "SUCKERPUNCH",
-   "SHADOWSNEAK",
-   "SLASH"
+   "WILLOWISP",
+   "SHADOWPUNCH",
+   "FIREPUNCH"
   ],
   "role": "attacker",
   "source": "game"
@@ -5253,59 +4723,399 @@
   "role": "attacker",
   "source": "game"
  },
- "Avalugg (Hisuian Form)": {
+ "Kingler": {
+  "ability": "HYPERCUTTER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Mystic Water",
+  "moves": [
+   "Crabhammer",
+   "X-Scissor",
+   "Hammer Arm",
+   "Protect"
+  ],
+  "move_ids": [
+   "CRABHAMMER",
+   "XSCISSOR",
+   "HAMMERARM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Sandaconda": {
+  "ability": "SHEDSKIN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Coil",
+   "Drill Run",
+   "Fire Fang",
+   "Protect"
+  ],
+  "move_ids": [
+   "COIL",
+   "DRILLRUN",
+   "FIREFANG"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Phantump": {
+  "ability": "HARVEST",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Spell Tag",
+  "moves": [
+   "Hexing Slash",
+   "Wood Hammer",
+   "Protect"
+  ],
+  "move_ids": [
+   "HEXINGSLASH",
+   "WOODHAMMER"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Furfrou": {
+  "ability": "FURCOAT",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Glasses",
+  "moves": [
+   "Thunder Wave",
+   "Sucker Punch",
+   "Headbutt",
+   "Protect"
+  ],
+  "move_ids": [
+   "THUNDERWAVE",
+   "SUCKERPUNCH",
+   "HEADBUTT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Jynx": {
+  "ability": "OBLIVIOUS",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Lovely Kiss",
+   "Psychic",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "LOVELYKISS",
+   "PSYCHIC",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Eldegoss": {
+  "ability": "COTTONDOWN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Miracle Seed",
+  "moves": [
+   "Giga Drain",
+   "Leech Seed",
+   "Hyper Voice",
+   "Protect"
+  ],
+  "move_ids": [
+   "GIGADRAIN",
+   "LEECHSEED",
+   "HYPERVOICE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Shiftry": {
+  "ability": "WINDRIDER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
+  "moves": [
+   "Leaf Blade",
+   "Growth",
+   "Fake Out",
+   "Protect"
+  ],
+  "move_ids": [
+   "LEAFBLADE",
+   "GROWTH",
+   "FAKEOUT"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Linoone": {
+  "ability": "PICKUP",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Double-Edge",
+   "Shadow Claw",
+   "Extreme Speed",
+   "Protect"
+  ],
+  "move_ids": [
+   "DOUBLEEDGE",
+   "SHADOWCLAW",
+   "EXTREMESPEED"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Wigglytuff": {
+  "ability": "CUTECHARM",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silk Scarf",
+  "moves": [
+   "Sing",
+   "Hyper Voice",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "SING",
+   "HYPERVOICE",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Avalugg": {
   "ability": "STURDY",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
+  "item": "Never-Melt Ice",
   "moves": [
-   "Rock Slide",
+   "Blizzard",
    "Avalanche",
+   "Rapid Spin",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "AVALANCHE",
+   "RAPIDSPIN"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Unfezant": {
+  "ability": "BIGPECKS",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Metal Coat",
+  "moves": [
+   "Steel Wing",
+   "Facade",
+   "Tailwind",
+   "Protect"
+  ],
+  "move_ids": [
+   "STEELWING",
+   "FACADE",
+   "TAILWIND"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Forretress": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Metal Coat",
+  "moves": [
+   "Gyro Ball",
+   "Spikes",
+   "Lunge",
+   "Protect"
+  ],
+  "move_ids": [
+   "GYROBALL",
+   "SPIKES",
+   "LUNGE"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Chatot": {
+  "ability": "KEENEYE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Sharp Beak",
+  "moves": [
+   "Chatter",
+   "Hyper Voice",
+   "Boomburst",
+   "Protect"
+  ],
+  "move_ids": [
+   "CHATTER",
+   "HYPERVOICE",
+   "BOOMBURST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Raticate": {
+  "ability": "GUTS",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Facade",
+   "Crunch",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_ids": [
+   "FACADE",
+   "CRUNCH",
+   "DOUBLEEDGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Jellicent": {
+  "ability": "CURSEDBODY",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Ball",
+   "Surf",
    "Recover",
    "Protect"
   ],
   "move_ids": [
-   "ROCKSLIDE",
-   "AVALANCHE",
+   "SHADOWBALL",
+   "SURF",
    "RECOVER"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Comfey": {
-  "ability": "TRIAGE",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Fairy Feather",
+ "Golisopod": {
+  "ability": "EMERGENCYEXIT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
   "moves": [
-   "Draining Kiss",
-   "Giga Drain",
-   "Leech Seed",
+   "First Impression",
+   "Aqua Jet",
+   "Sucker Punch",
    "Protect"
   ],
   "move_ids": [
-   "DRAININGKISS",
-   "GIGADRAIN",
-   "LEECHSEED"
+   "FIRSTIMPRESSION",
+   "AQUAJET",
+   "SUCKERPUNCH"
   ],
   "role": "attacker",
-  "source": "game+smogon"
+  "source": "game"
  },
- "Coalossal": {
-  "ability": "STEAMENGINE",
+ "Parasect": {
+  "ability": "DRYSKIN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "Spore",
+   "X-Scissor",
+   "Bullet Seed",
+   "Protect"
+  ],
+  "move_ids": [
+   "SPORE",
+   "XSCISSOR",
+   "BULLETSEED"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Toucannon": {
+  "ability": "SKILLLINK",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Hard Stone",
   "moves": [
-   "Stone Edge",
-   "Tar Shot",
-   "Heat Crash",
+   "Rock Blast",
+   "Bullet Seed",
+   "Beak Blast",
    "Protect"
   ],
   "move_ids": [
-   "STONEEDGE",
-   "TARSHOT",
-   "HEATCRASH"
+   "ROCKBLAST",
+   "BULLETSEED",
+   "BEAKBLAST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Oricorio (Pa'u Style)": {
+  "ability": "DANCER",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Sharp Beak",
+  "moves": [
+   "Feather Dance",
+   "Air Cutter",
+   "Revelation Dance",
+   "Protect"
+  ],
+  "move_ids": [
+   "FEATHERDANCE",
+   "AIRCUTTER",
+   "REVELATIONDANCE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Mothim": {
+  "ability": "TINTEDLENS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "Lunge",
+   "Psychic",
+   "Air Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "LUNGE",
+   "PSYCHIC",
+   "AIRSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Porygon": {
+  "ability": "DOWNLOAD",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silk Scarf",
+  "moves": [
+   "Tri Attack",
+   "Shadow Ball",
+   "Discharge",
+   "Protect"
+  ],
+  "move_ids": [
+   "TRIATTACK",
+   "SHADOWBALL",
+   "DISCHARGE"
   ],
   "role": "attacker",
   "source": "game"
@@ -5328,24 +5138,100 @@
   "role": "attacker",
   "source": "your team"
  },
- "Empoleon": {
-  "ability": "TORRENT",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Mystic Water",
+ "Pincurchin": {
+  "ability": "ELECTRICSURGE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Magnet",
   "moves": [
-   "Surf",
-   "Roost",
-   "Grass Knot",
+   "Recover",
+   "Zing Zap",
+   "Sucker Punch",
    "Protect"
   ],
   "move_ids": [
-   "SURF",
-   "ROOST",
-   "GRASSKNOT"
+   "RECOVER",
+   "ZINGZAP",
+   "SUCKERPUNCH"
   ],
   "role": "attacker",
   "source": "game+smogon"
+ },
+ "Simisage": {
+  "ability": "OVERGROW",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Simisage Crest",
+  "moves": [
+   "Low Kick",
+   "Seed Bomb",
+   "Spiky Shield",
+   "Protect"
+  ],
+  "move_ids": [
+   "LOWKICK",
+   "SEEDBOMB",
+   "SPIKYSHIELD"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Beautifly": {
+  "ability": "SWARM",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silver Powder",
+  "moves": [
+   "Quiver Dance",
+   "Bug Buzz",
+   "Giga Drain",
+   "Protect"
+  ],
+  "move_ids": [
+   "QUIVERDANCE",
+   "BUGBUZZ",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Dustox": {
+  "ability": "COMPOUNDEYES",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "Leech Life",
+   "Sludge Bomb",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "LEECHLIFE",
+   "SLUDGEBOMB",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Kecleon": {
+  "ability": "PROTEAN",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Sucker Punch",
+   "Shadow Sneak",
+   "Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "SUCKERPUNCH",
+   "SHADOWSNEAK",
+   "SLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
  },
  "Starmie": {
   "ability": "ANALYTIC",
@@ -5366,119 +5252,24 @@
   "role": "attacker",
   "source": "game"
  },
- "Kangaskhan": {
-  "ability": "SCRAPPY",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
+ "Weezing": {
+  "ability": "LEVITATE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
   "moves": [
-   "Fake Out",
-   "Sucker Punch",
-   "Power-Up Punch",
+   "Pain Split",
+   "Assurance",
+   "Sludge Bomb",
    "Protect"
   ],
   "move_ids": [
-   "FAKEOUT",
-   "SUCKERPUNCH",
-   "POWERUPPUNCH"
+   "PAINSPLIT",
+   "ASSURANCE",
+   "SLUDGEBOMB"
   ],
   "role": "attacker",
   "source": "game+smogon"
- },
- "Cacturne": {
-  "ability": "SANDVEIL",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
-  "moves": [
-   "Needle Arm",
-   "Pin Missile",
-   "Sand Attack",
-   "Protect"
-  ],
-  "move_ids": [
-   "NEEDLEARM",
-   "PINMISSILE",
-   "SANDATTACK"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Shedinja": {
-  "ability": "WONDERGUARD",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Sneak",
-   "X-Scissor",
-   "Shadow Claw",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWSNEAK",
-   "XSCISSOR",
-   "SHADOWCLAW"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Stunfisk (Galarian Form)": {
-  "ability": "MIMICRY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
-   "Yawn",
-   "Snap Trap",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "YAWN",
-   "SNAPTRAP"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
- "Manectric": {
-  "ability": "STATIC",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Magnet",
-  "moves": [
-   "Discharge",
-   "Thunder Wave",
-   "Frost Breath",
-   "Protect"
-  ],
-  "move_ids": [
-   "DISCHARGE",
-   "THUNDERWAVE",
-   "FROSTBREATH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Cherrim": {
-  "ability": "FLOWERGIFT",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Giga Drain",
-   "Synthesis",
-   "Helping Hand",
-   "Protect"
-  ],
-  "move_ids": [
-   "GIGADRAIN",
-   "SYNTHESIS",
-   "HELPINGHAND"
-  ],
-  "role": "support",
-  "source": "game"
  },
  "Dugtrio (Alolan Form)": {
   "ability": "TANGLINGHAIR",
@@ -5499,116 +5290,21 @@
   "role": "attacker",
   "source": "game"
  },
- "Glalie": {
-  "ability": "INNERFOCUS",
+ "Cacturne": {
+  "ability": "SANDVEIL",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Black Glasses",
+  "item": "Miracle Seed",
   "moves": [
-   "Crunch",
-   "Ice Shard",
-   "Snowscape",
+   "Needle Arm",
+   "Pin Missile",
+   "Sand Attack",
    "Protect"
   ],
   "move_ids": [
-   "CRUNCH",
-   "ICESHARD",
-   "SNOWSCAPE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Persian (Alolan Form)": {
-  "ability": "FURCOAT",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Hard Stone",
-  "moves": [
-   "Hypnosis",
-   "Power Gem",
-   "Shadow Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "HYPNOSIS",
-   "POWERGEM",
-   "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Aerodactyl": {
-  "ability": "ROCKHEAD",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Hard Stone",
-  "moves": [
-   "Rock Slide",
-   "Ice Fang",
-   "Iron Head",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROCKSLIDE",
-   "ICEFANG",
-   "IRONHEAD"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Carbink": {
-  "ability": "CLEARBODY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Light Screen",
-   "Stone Edge",
-   "Moonblast",
-   "Protect"
-  ],
-  "move_ids": [
-   "LIGHTSCREEN",
-   "STONEEDGE",
-   "MOONBLAST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Ledian": {
-  "ability": "IRONFIST",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Tailwind",
-   "Psybeam",
-   "Bug Buzz",
-   "Protect"
-  ],
-  "move_ids": [
-   "TAILWIND",
-   "PSYBEAM",
-   "BUGBUZZ"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Liepard": {
-  "ability": "LIMBER",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Glasses",
-  "moves": [
-   "Thunder Wave",
-   "Night Slash",
-   "Play Rough",
-   "Protect"
-  ],
-  "move_ids": [
-   "THUNDERWAVE",
-   "NIGHTSLASH",
-   "PLAYROUGH"
+   "NEEDLEARM",
+   "PINMISSILE",
+   "SANDATTACK"
   ],
   "role": "attacker",
   "source": "game"
@@ -5632,6 +5328,139 @@
   "role": "attacker",
   "source": "game"
  },
+ "Barbaracle": {
+  "ability": "TOUGHCLAWS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Mystic Water",
+  "moves": [
+   "Shell Smash",
+   "Razor Shell",
+   "Stone Edge",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHELLSMASH",
+   "RAZORSHELL",
+   "STONEEDGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Avalugg (Hisuian Form)": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Rock Slide",
+   "Avalanche",
+   "Recover",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROCKSLIDE",
+   "AVALANCHE",
+   "RECOVER"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Coalossal": {
+  "ability": "STEAMENGINE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Stone Edge",
+   "Tar Shot",
+   "Heat Crash",
+   "Protect"
+  ],
+  "move_ids": [
+   "STONEEDGE",
+   "TARSHOT",
+   "HEATCRASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Kangaskhan": {
+  "ability": "SCRAPPY",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
+  "moves": [
+   "Fake Out",
+   "Sucker Punch",
+   "Power-Up Punch",
+   "Protect"
+  ],
+  "move_ids": [
+   "FAKEOUT",
+   "SUCKERPUNCH",
+   "POWERUPPUNCH"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Liepard": {
+  "ability": "LIMBER",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Glasses",
+  "moves": [
+   "Thunder Wave",
+   "Night Slash",
+   "Play Rough",
+   "Protect"
+  ],
+  "move_ids": [
+   "THUNDERWAVE",
+   "NIGHTSLASH",
+   "PLAYROUGH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Persian (Alolan Form)": {
+  "ability": "FURCOAT",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Hard Stone",
+  "moves": [
+   "Hypnosis",
+   "Power Gem",
+   "Shadow Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "HYPNOSIS",
+   "POWERGEM",
+   "SHADOWBALL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Empoleon": {
+  "ability": "TORRENT",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Mystic Water",
+  "moves": [
+   "Surf",
+   "Roost",
+   "Grass Knot",
+   "Protect"
+  ],
+  "move_ids": [
+   "SURF",
+   "ROOST",
+   "GRASSKNOT"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Sharpedo": {
   "ability": "SPEEDBOOST",
   "nature": "Jolly",
@@ -5647,6 +5476,101 @@
    "CRUNCH",
    "BOUNCE",
    "PSYCHICFANGS"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Gastrodon": {
+  "ability": "STORMDRAIN",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Earth Power",
+   "Muddy Water",
+   "Yawn",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "EARTHPOWER",
+   "SCALD"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Stunfisk (Galarian Form)": {
+  "ability": "MIMICRY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Yawn",
+   "Snap Trap",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "YAWN",
+   "SNAPTRAP"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Sandslash": {
+  "ability": "SANDRUSH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Swords Dance",
+   "Night Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "SWORDSDANCE",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Comfey": {
+  "ability": "TRIAGE",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Fairy Feather",
+  "moves": [
+   "Draining Kiss",
+   "Giga Drain",
+   "Leech Seed",
+   "Protect"
+  ],
+  "move_ids": [
+   "DRAININGKISS",
+   "GIGADRAIN",
+   "LEECHSEED"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Wormadam (Trash Cloak)": {
+  "ability": "ANTICIPATION",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Metal Coat",
+  "moves": [
+   "Iron Head",
+   "Sucker Punch",
+   "Bug Bite",
+   "Protect"
+  ],
+  "move_ids": [
+   "IRONHEAD",
+   "SUCKERPUNCH",
+   "BUGBITE"
   ],
   "role": "attacker",
   "source": "game"
@@ -5670,6 +5594,25 @@
   "role": "attacker",
   "source": "game+smogon"
  },
+ "Aerodactyl": {
+  "ability": "ROCKHEAD",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Hard Stone",
+  "moves": [
+   "Rock Slide",
+   "Ice Fang",
+   "Iron Head",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROCKSLIDE",
+   "ICEFANG",
+   "IRONHEAD"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Swoobat": {
   "ability": "UNAWARE",
   "nature": "Timid",
@@ -5689,116 +5632,21 @@
   "role": "attacker",
   "source": "game"
  },
- "Heliolisk": {
-  "ability": "DRYSKIN",
+ "Manectric": {
+  "ability": "STATIC",
   "nature": "Timid",
   "evs": "252 SpA / 252 Spe",
   "item": "Magnet",
   "moves": [
-   "Thunder",
-   "Surf",
-   "Thunderbolt",
+   "Discharge",
+   "Thunder Wave",
+   "Frost Breath",
    "Protect"
   ],
   "move_ids": [
-   "THUNDER",
-   "SURF",
-   "THUNDERBOLT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Watchog": {
-  "ability": "ANALYTIC",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Hypnosis",
-   "Super Fang",
-   "Crunch",
-   "Protect"
-  ],
-  "move_ids": [
-   "HYPNOSIS",
-   "SUPERFANG",
-   "CRUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Paras (Aevian Form)": {
-  "ability": "RESUSCITATION",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Claw",
-   "X-Scissor",
-   "Cross Poison",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWCLAW",
-   "XSCISSOR",
-   "CROSSPOISON"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Barbaracle": {
-  "ability": "TOUGHCLAWS",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Mystic Water",
-  "moves": [
-   "Shell Smash",
-   "Razor Shell",
-   "Stone Edge",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHELLSMASH",
-   "RAZORSHELL",
-   "STONEEDGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Thievul": {
-  "ability": "UNBURDEN",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Thievul Crest",
-  "moves": [
-   "Parting Shot",
-   "Snarl",
-   "Mud Barrage",
-   "Protect"
-  ],
-  "move_ids": [
-   "PARTINGSHOT",
-   "SNARL",
-   "MUDBARRAGE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Sandslash": {
-  "ability": "SANDRUSH",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
-   "Swords Dance",
-   "Night Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "SWORDSDANCE",
-   "NIGHTSLASH"
+   "DISCHARGE",
+   "THUNDERWAVE",
+   "FROSTBREATH"
   ],
   "role": "attacker",
   "source": "game"
@@ -5822,6 +5670,289 @@
   "role": "attacker",
   "source": "game"
  },
+ "Heliolisk": {
+  "ability": "DRYSKIN",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Magnet",
+  "moves": [
+   "Thunder",
+   "Surf",
+   "Thunderbolt",
+   "Protect"
+  ],
+  "move_ids": [
+   "THUNDER",
+   "SURF",
+   "THUNDERBOLT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Cherrim": {
+  "ability": "FLOWERGIFT",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Giga Drain",
+   "Synthesis",
+   "Helping Hand",
+   "Protect"
+  ],
+  "move_ids": [
+   "GIGADRAIN",
+   "SYNTHESIS",
+   "HELPINGHAND"
+  ],
+  "role": "support",
+  "source": "game"
+ },
+ "Watchog": {
+  "ability": "ANALYTIC",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Hypnosis",
+   "Super Fang",
+   "Crunch",
+   "Protect"
+  ],
+  "move_ids": [
+   "HYPNOSIS",
+   "SUPERFANG",
+   "CRUNCH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Carbink": {
+  "ability": "CLEARBODY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Light Screen",
+   "Stone Edge",
+   "Moonblast",
+   "Protect"
+  ],
+  "move_ids": [
+   "LIGHTSCREEN",
+   "STONEEDGE",
+   "MOONBLAST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Glalie": {
+  "ability": "INNERFOCUS",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Glasses",
+  "moves": [
+   "Crunch",
+   "Ice Shard",
+   "Snowscape",
+   "Protect"
+  ],
+  "move_ids": [
+   "CRUNCH",
+   "ICESHARD",
+   "SNOWSCAPE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Paras (Aevian Form)": {
+  "ability": "RESUSCITATION",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Claw",
+   "X-Scissor",
+   "Cross Poison",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHADOWCLAW",
+   "XSCISSOR",
+   "CROSSPOISON"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Thievul": {
+  "ability": "UNBURDEN",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Thievul Crest",
+  "moves": [
+   "Parting Shot",
+   "Snarl",
+   "Mud Barrage",
+   "Protect"
+  ],
+  "move_ids": [
+   "PARTINGSHOT",
+   "SNARL",
+   "MUDBARRAGE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Ledian": {
+  "ability": "IRONFIST",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Tailwind",
+   "Psybeam",
+   "Bug Buzz",
+   "Protect"
+  ],
+  "move_ids": [
+   "TAILWIND",
+   "PSYBEAM",
+   "BUGBUZZ"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Graveler": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Stone Edge",
+   "Earthquake",
+   "Hammer Arm",
+   "Protect"
+  ],
+  "move_ids": [
+   "STONEEDGE",
+   "EARTHQUAKE",
+   "HAMMERARM"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Basculin (Blue-Striped)": {
+  "ability": "MOLDBREAKER",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Mystic Water",
+  "moves": [
+   "Wave Crash",
+   "Thrash",
+   "Protect"
+  ],
+  "move_ids": [
+   "WAVECRASH",
+   "THRASH"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Shedinja": {
+  "ability": "WONDERGUARD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Sneak",
+   "X-Scissor",
+   "Shadow Claw",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHADOWSNEAK",
+   "XSCISSOR",
+   "SHADOWCLAW"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Marowak": {
+  "ability": "ROCKHEAD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Bonemerang",
+   "Double-Edge",
+   "Growl",
+   "Protect"
+  ],
+  "move_ids": [
+   "BONEMERANG",
+   "DOUBLEEDGE",
+   "GROWL"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Quagsire": {
+  "ability": "UNAWARE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Soft Sand",
+  "moves": [
+   "Earthquake",
+   "Recover",
+   "Aqua Tail",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "RECOVER",
+   "AQUATAIL"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
+ "Seaking": {
+  "ability": "SWIFTSWIM",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Mystic Water",
+  "moves": [
+   "Waterfall",
+   "Megahorn",
+   "Soak",
+   "Protect"
+  ],
+  "move_ids": [
+   "WATERFALL",
+   "MEGAHORN",
+   "SOAK"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Emolga": {
+  "ability": "STATIC",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Sharp Beak",
+  "moves": [
+   "Acrobatics",
+   "Nuzzle",
+   "Roost",
+   "Protect"
+  ],
+  "move_ids": [
+   "ACROBATICS",
+   "NUZZLE",
+   "ROOST"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Minior": {
   "ability": "SHIELDSDOWN",
   "nature": "Adamant",
@@ -5837,6 +5968,44 @@
    "SHELLSMASH",
    "ROCKBLAST",
    "DOUBLEEDGE"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Kabutops": {
+  "ability": "SWIFTSWIM",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "X-Scissor",
+   "Aqua Jet",
+   "Night Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "XSCISSOR",
+   "AQUAJET",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Barraskewda": {
+  "ability": "SWIFTSWIM",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Mystic Water",
+  "moves": [
+   "Liquidation",
+   "Crunch",
+   "Ice Fang",
+   "Protect"
+  ],
+  "move_ids": [
+   "LIQUIDATION",
+   "CRUNCH",
+   "ICEFANG"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -5860,43 +6029,43 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Seaking": {
-  "ability": "SWIFTSWIM",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
+ "Froslass (Aevian Form)": {
+  "ability": "ADAPTABILITY",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
   "item": "Mystic Water",
   "moves": [
-   "Waterfall",
-   "Megahorn",
-   "Soak",
+   "Hydro Pump",
+   "Muddy Water",
+   "Giga Drain",
    "Protect"
   ],
   "move_ids": [
-   "WATERFALL",
-   "MEGAHORN",
-   "SOAK"
+   "SOAK",
+   "HYDROPUMP",
+   "GIGADRAIN"
+  ],
+  "role": "attacker",
+  "source": "your rules"
+ },
+ "Qwilfish": {
+  "ability": "INTIMIDATE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Poison Barb",
+  "moves": [
+   "Toxic Spikes",
+   "Barb Barrage",
+   "Aqua Tail",
+   "Protect"
+  ],
+  "move_ids": [
+   "TOXICSPIKES",
+   "BARBBARRAGE",
+   "AQUATAIL"
   ],
   "role": "attacker",
   "source": "game"
- },
- "Gastrodon": {
-  "ability": "STORMDRAIN",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Earth Power",
-   "Muddy Water",
-   "Yawn",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "EARTHPOWER",
-   "SCALD"
-  ],
-  "role": "attacker",
-  "source": "your team"
  },
  "Spidops": {
   "ability": "STAKEOUT",
@@ -5936,96 +6105,24 @@
   "role": "attacker",
   "source": "game"
  },
- "Basculin (Blue-Striped)": {
-  "ability": "MOLDBREAKER",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
+ "Arctovish": {
+  "ability": "WATERABSORB",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
   "item": "Mystic Water",
   "moves": [
-   "Wave Crash",
-   "Thrash",
+   "Fishious Rend",
+   "Crunch",
+   "Aurora Veil",
    "Protect"
   ],
   "move_ids": [
-   "WAVECRASH",
-   "THRASH"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Delibird": {
-  "ability": "HUSTLE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Frost Breath",
-   "Drill Peck",
-   "Protect"
-  ],
-  "move_ids": [
-   "FROSTBREATH",
-   "DRILLPECK"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Graveler": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Stone Edge",
-   "Earthquake",
-   "Hammer Arm",
-   "Protect"
-  ],
-  "move_ids": [
-   "STONEEDGE",
-   "EARTHQUAKE",
-   "HAMMERARM"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Marowak": {
-  "ability": "ROCKHEAD",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Bonemerang",
-   "Double-Edge",
-   "Growl",
-   "Protect"
-  ],
-  "move_ids": [
-   "BONEMERANG",
-   "DOUBLEEDGE",
-   "GROWL"
+   "FISHIOUSREND",
+   "CRUNCH",
+   "AURORAVEIL"
   ],
   "role": "attacker",
   "source": "game"
- },
- "Froslass (Aevian Form)": {
-  "ability": "ADAPTABILITY",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Mystic Water",
-  "moves": [
-   "Hydro Pump",
-   "Muddy Water",
-   "Giga Drain",
-   "Protect"
-  ],
-  "move_ids": [
-   "SOAK",
-   "HYDROPUMP",
-   "GIGADRAIN"
-  ],
-  "role": "attacker",
-  "source": "your rules"
  },
  "Cyclizar": {
   "ability": "REGENERATOR",
@@ -6046,81 +6143,41 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Qwilfish": {
-  "ability": "INTIMIDATE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Poison Barb",
+ "Bastiodon": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Metal Coat",
   "moves": [
-   "Toxic Spikes",
-   "Barb Barrage",
-   "Aqua Tail",
+   "Metal Burst",
+   "Metal Sound",
+   "Rock Blast",
    "Protect"
   ],
   "move_ids": [
-   "TOXICSPIKES",
-   "BARBBARRAGE",
-   "AQUATAIL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Emolga": {
-  "ability": "STATIC",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Acrobatics",
-   "Nuzzle",
-   "Roost",
-   "Protect"
-  ],
-  "move_ids": [
-   "ACROBATICS",
-   "NUZZLE",
-   "ROOST"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Barraskewda": {
-  "ability": "SWIFTSWIM",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Mystic Water",
-  "moves": [
-   "Liquidation",
-   "Crunch",
-   "Ice Fang",
-   "Protect"
-  ],
-  "move_ids": [
-   "LIQUIDATION",
-   "CRUNCH",
-   "ICEFANG"
+   "METALBURST",
+   "METALSOUND",
+   "ROCKBLAST"
   ],
   "role": "attacker",
   "source": "game+smogon"
  },
- "Kabutops": {
-  "ability": "SWIFTSWIM",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
+ "Delibird": {
+  "ability": "HUSTLE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Never-Melt Ice",
   "moves": [
-   "X-Scissor",
-   "Aqua Jet",
-   "Night Slash",
+   "Frost Breath",
+   "Drill Peck",
    "Protect"
   ],
   "move_ids": [
-   "XSCISSOR",
-   "AQUAJET",
-   "NIGHTSLASH"
+   "FROSTBREATH",
+   "DRILLPECK"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "engine"
  },
  "Castform": {
   "ability": "FORECAST",
@@ -6141,44 +6198,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Bastiodon": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Metal Coat",
-  "moves": [
-   "Metal Burst",
-   "Metal Sound",
-   "Rock Blast",
-   "Protect"
-  ],
-  "move_ids": [
-   "METALBURST",
-   "METALSOUND",
-   "ROCKBLAST"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Quagsire": {
-  "ability": "UNAWARE",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Soft Sand",
-  "moves": [
-   "Earthquake",
-   "Recover",
-   "Aqua Tail",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "RECOVER",
-   "AQUATAIL"
-  ],
-  "role": "attacker",
-  "source": "your team"
- },
  "Wormadam (Sandy Cloak)": {
   "ability": "ANTICIPATION",
   "nature": "Adamant",
@@ -6198,97 +6217,21 @@
   "role": "attacker",
   "source": "game"
  },
- "Archeops": {
-  "ability": "DEFEATIST",
+ "Morpeko": {
+  "ability": "HUNGERSWITCH",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Hard Stone",
+  "item": "Magnet",
   "moves": [
-   "Rock Slide",
-   "U-turn",
-   "Tailwind",
+   "Aura Wheel",
+   "Fake Out",
+   "Agility",
    "Protect"
   ],
   "move_ids": [
-   "ROCKSLIDE",
-   "UTURN",
-   "TAILWIND"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Shelmet": {
-  "ability": "HYDRATION",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Double-Edge",
-   "Bug Buzz",
-   "Bug Bite",
-   "Protect"
-  ],
-  "move_ids": [
-   "DOUBLEEDGE",
-   "BUGBUZZ",
-   "BUGBITE"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Swirlix": {
-  "ability": "SWEETVEIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Fairy Feather",
-  "moves": [
-   "Draining Kiss",
-   "Surf",
-   "Energy Ball",
-   "Protect"
-  ],
-  "move_ids": [
-   "DRAININGKISS",
-   "SURF",
-   "ENERGYBALL"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Arctovish": {
-  "ability": "WATERABSORB",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Mystic Water",
-  "moves": [
-   "Fishious Rend",
-   "Crunch",
-   "Aurora Veil",
-   "Protect"
-  ],
-  "move_ids": [
-   "FISHIOUSREND",
-   "CRUNCH",
-   "AURORAVEIL"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Electrode": {
-  "ability": "AFTERMATH",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Electrode Crest",
-  "moves": [
-   "Electroweb",
-   "Thunder Wave",
-   "Signal Beam",
-   "Protect"
-  ],
-  "move_ids": [
-   "ELECTROWEB",
-   "THUNDERWAVE",
-   "SIGNALBEAM"
+   "AURAWHEEL",
+   "FAKEOUT",
+   "AGILITY"
   ],
   "role": "attacker",
   "source": "game"
@@ -6312,114 +6255,40 @@
   "role": "attacker",
   "source": "game"
  },
- "Ambipom": {
-  "ability": "TECHNICIAN",
+ "Floatzel": {
+  "ability": "SWIFTSWIM",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
+  "item": "Mystic Water",
   "moves": [
-   "Fake Out",
-   "Sand Attack",
-   "Dual Chop",
+   "Aqua Jet",
+   "Crunch",
+   "Liquidation",
    "Protect"
   ],
   "move_ids": [
-   "FAKEOUT",
-   "SANDATTACK",
-   "DUALCHOP"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Banette": {
-  "ability": "INSOMNIA",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Sneak",
-   "Destiny Bond",
-   "Knock Off",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWSNEAK",
-   "DESTINYBOND",
-   "KNOCKOFF"
+   "AQUAJET",
+   "CRUNCH",
+   "LIQUIDATION"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Lapras": {
-  "ability": "WATERABSORB",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Never-Melt Ice",
-  "moves": [
-   "Ice Shard",
-   "Drill Run",
-   "Confuse Ray",
-   "Protect"
-  ],
-  "move_ids": [
-   "ICESHARD",
-   "DRILLRUN",
-   "CONFUSERAY"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Gimmighoul": {
-  "ability": "RATTLED",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Shadow Ball",
-   "Facade",
-   "Protect"
-  ],
-  "move_ids": [
-   "SHADOWBALL",
-   "FACADE"
-  ],
-  "role": "attacker",
-  "source": "engine"
- },
- "Morpeko": {
-  "ability": "HUNGERSWITCH",
+ "Archeops": {
+  "ability": "DEFEATIST",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Magnet",
+  "item": "Hard Stone",
   "moves": [
-   "Aura Wheel",
-   "Fake Out",
-   "Agility",
+   "Rock Slide",
+   "U-turn",
+   "Tailwind",
    "Protect"
   ],
   "move_ids": [
-   "AURAWHEEL",
-   "FAKEOUT",
-   "AGILITY"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Kadabra": {
-  "ability": "INNERFOCUS",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic",
-   "Shadow Ball",
-   "Calm Mind",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHIC",
-   "SHADOWBALL",
-   "CALMMIND"
+   "ROCKSLIDE",
+   "UTURN",
+   "TAILWIND"
   ],
   "role": "attacker",
   "source": "game"
@@ -6443,62 +6312,62 @@
   "role": "attacker",
   "source": "game"
  },
- "Floatzel": {
-  "ability": "SWIFTSWIM",
+ "Ambipom": {
+  "ability": "TECHNICIAN",
   "nature": "Jolly",
   "evs": "252 Atk / 252 Spe",
-  "item": "Mystic Water",
+  "item": "Silk Scarf",
   "moves": [
-   "Aqua Jet",
-   "Crunch",
-   "Liquidation",
+   "Fake Out",
+   "Sand Attack",
+   "Dual Chop",
    "Protect"
   ],
   "move_ids": [
-   "AQUAJET",
-   "CRUNCH",
-   "LIQUIDATION"
+   "FAKEOUT",
+   "SANDATTACK",
+   "DUALCHOP"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Lapras": {
+  "ability": "WATERABSORB",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Never-Melt Ice",
+  "moves": [
+   "Ice Shard",
+   "Drill Run",
+   "Confuse Ray",
+   "Protect"
+  ],
+  "move_ids": [
+   "ICESHARD",
+   "DRILLRUN",
+   "CONFUSERAY"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Karrablast": {
-  "ability": "NOGUARD",
+ "Banette": {
+  "ability": "INSOMNIA",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Silver Powder",
+  "item": "Spell Tag",
   "moves": [
-   "X-Scissor",
-   "Iron Head",
+   "Shadow Sneak",
+   "Destiny Bond",
    "Knock Off",
    "Protect"
   ],
   "move_ids": [
-   "XSCISSOR",
-   "IRONHEAD",
+   "SHADOWSNEAK",
+   "DESTINYBOND",
    "KNOCKOFF"
   ],
   "role": "attacker",
-  "source": "engine"
- },
- "Shuckle": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Sticky Web",
-   "Rock Blast",
-   "Bug Bite",
-   "Protect"
-  ],
-  "move_ids": [
-   "STICKYWEB",
-   "ROCKBLAST",
-   "BUGBITE"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
+  "source": "game"
  },
  "Octillery": {
   "ability": "SUCTIONCUPS",
@@ -6519,20 +6388,39 @@
   "role": "attacker",
   "source": "game"
  },
- "Minun": {
-  "ability": "VOLTABSORB",
+ "Swirlix": {
+  "ability": "SWEETVEIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Fairy Feather",
+  "moves": [
+   "Draining Kiss",
+   "Surf",
+   "Energy Ball",
+   "Protect"
+  ],
+  "move_ids": [
+   "DRAININGKISS",
+   "SURF",
+   "ENERGYBALL"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Electrode": {
+  "ability": "AFTERMATH",
   "nature": "Timid",
   "evs": "252 SpA / 252 Spe",
-  "item": "Minun Crest",
+  "item": "Electrode Crest",
   "moves": [
-   "Nasty Plot",
-   "Grass Knot",
+   "Electroweb",
+   "Thunder Wave",
    "Signal Beam",
    "Protect"
   ],
   "move_ids": [
-   "NASTYPLOT",
-   "GRASSKNOT",
+   "ELECTROWEB",
+   "THUNDERWAVE",
    "SIGNALBEAM"
   ],
   "role": "attacker",
@@ -6557,25 +6445,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Pumpkaboo": {
-  "ability": "INSOMNIA",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
-  "moves": [
-   "Razor Leaf",
-   "Shadow Sneak",
-   "Leech Seed",
-   "Protect"
-  ],
-  "move_ids": [
-   "RAZORLEAF",
-   "SHADOWSNEAK",
-   "LEECHSEED"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Carracosta": {
   "ability": "SOLIDROCK",
   "nature": "Adamant",
@@ -6595,49 +6464,66 @@
   "role": "attacker",
   "source": "game"
  },
- "Stonjourner": {
-  "ability": "POWERSPOT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
+ "Kadabra": {
+  "ability": "INNERFOCUS",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Twisted Spoon",
   "moves": [
-   "Rock Slide",
-   "Heavy Slam",
-   "Wide Guard",
+   "Psychic",
+   "Shadow Ball",
+   "Calm Mind",
    "Protect"
   ],
   "move_ids": [
-   "ROCKSLIDE",
-   "HEAVYSLAM",
-   "WIDEGUARD"
+   "PSYCHIC",
+   "SHADOWBALL",
+   "CALMMIND"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Zoroark (Hisuian Form)": {
-  "ability": "ILLUSION",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Zoroark Crest",
+ "Shelmet": {
+  "ability": "HYDRATION",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
   "moves": [
-   "Bitter Malice",
-   "Nasty Plot",
-   "Taunt",
+   "Double-Edge",
+   "Bug Buzz",
+   "Bug Bite",
    "Protect"
   ],
   "move_ids": [
-   "HYPERVOICE",
-   "SHADOWBALL",
-   "NASTYPLOT"
+   "DOUBLEEDGE",
+   "BUGBUZZ",
+   "BUGBITE"
   ],
   "role": "attacker",
-  "source": "your team"
+  "source": "engine"
  },
- "Plusle": {
-  "ability": "LIGHTNINGROD",
+ "Gimmighoul": {
+  "ability": "RATTLED",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Shadow Ball",
+   "Facade",
+   "Protect"
+  ],
+  "move_ids": [
+   "SHADOWBALL",
+   "FACADE"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Minun": {
+  "ability": "VOLTABSORB",
   "nature": "Timid",
   "evs": "252 SpA / 252 Spe",
-  "item": "Plusle Crest",
+  "item": "Minun Crest",
   "moves": [
    "Nasty Plot",
    "Grass Knot",
@@ -6690,61 +6576,118 @@
   "role": "attacker",
   "source": "game"
  },
- "Machoke": {
-  "ability": "GUTS",
+ "Swampert": {
+  "ability": "TORRENT",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
   "item": "Hard Stone",
   "moves": [
-   "Tickle",
-   "Rock Tomb",
-   "Bullet Punch",
+   "Helping Hand",
+   "Rock Slide",
+   "Deluge",
    "Protect"
   ],
   "move_ids": [
-   "TICKLE",
-   "ROCKTOMB",
-   "BULLETPUNCH"
+   "EARTHQUAKE",
+   "ROCKSLIDE",
+   "HAMMERARM"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "your team"
  },
- "Bronzong": {
-  "ability": "LEVITATE",
+ "Shuckle": {
+  "ability": "STURDY",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Metal Coat",
+  "item": "Hard Stone",
   "moves": [
-   "Heavy Slam",
-   "Trick Room",
-   "Bulldoze",
+   "Sticky Web",
+   "Rock Blast",
+   "Bug Bite",
    "Protect"
   ],
   "move_ids": [
-   "HEAVYSLAM",
-   "TRICKROOM",
-   "BULLDOZE"
+   "STICKYWEB",
+   "ROCKBLAST",
+   "BUGBITE"
   ],
   "role": "attacker",
   "source": "game+smogon"
  },
- "Alomomola": {
-  "ability": "REGENERATOR",
-  "nature": "Bold",
-  "evs": "252 HP / 252 Def",
-  "item": "Sitrus Berry",
+ "Pumpkaboo": {
+  "ability": "INSOMNIA",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
   "moves": [
-   "Wish",
-   "Wide Guard",
-   "Helping Hand",
+   "Razor Leaf",
+   "Shadow Sneak",
+   "Leech Seed",
    "Protect"
   ],
   "move_ids": [
-   "WISH",
-   "AQUAJET",
-   "WAKEUPSLAP"
+   "RAZORLEAF",
+   "SHADOWSNEAK",
+   "LEECHSEED"
   ],
-  "role": "support",
+  "role": "attacker",
+  "source": "game"
+ },
+ "Stonjourner": {
+  "ability": "POWERSPOT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Rock Slide",
+   "Heavy Slam",
+   "Wide Guard",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROCKSLIDE",
+   "HEAVYSLAM",
+   "WIDEGUARD"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Karrablast": {
+  "ability": "NOGUARD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silver Powder",
+  "moves": [
+   "X-Scissor",
+   "Iron Head",
+   "Knock Off",
+   "Protect"
+  ],
+  "move_ids": [
+   "XSCISSOR",
+   "IRONHEAD",
+   "KNOCKOFF"
+  ],
+  "role": "attacker",
+  "source": "engine"
+ },
+ "Zoroark (Hisuian Form)": {
+  "ability": "ILLUSION",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Zoroark Crest",
+  "moves": [
+   "Bitter Malice",
+   "Nasty Plot",
+   "Taunt",
+   "Protect"
+  ],
+  "move_ids": [
+   "HYPERVOICE",
+   "SHADOWBALL",
+   "NASTYPLOT"
+  ],
+  "role": "attacker",
   "source": "your team"
  },
  "Boldore": {
@@ -6761,6 +6704,25 @@
   ],
   "role": "attacker",
   "source": "engine"
+ },
+ "Simipour": {
+  "ability": "TORRENT",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Simipour Crest",
+  "moves": [
+   "Bite",
+   "Fury Swipes",
+   "Aqua Tail",
+   "Protect"
+  ],
+  "move_ids": [
+   "BITE",
+   "FURYSWIPES",
+   "AQUATAIL"
+  ],
+  "role": "attacker",
+  "source": "game"
  },
  "Purugly": {
   "ability": "THICKFAT",
@@ -6781,23 +6743,80 @@
   "role": "attacker",
   "source": "game"
  },
- "Swampert": {
-  "ability": "TORRENT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
+ "Persian": {
+  "ability": "TECHNICIAN",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Silk Scarf",
   "moves": [
-   "Helping Hand",
-   "Rock Slide",
-   "Deluge",
+   "Fake Out",
+   "Night Slash",
+   "Screech",
    "Protect"
   ],
   "move_ids": [
-   "EARTHQUAKE",
-   "ROCKSLIDE",
-   "HAMMERARM"
+   "FAKEOUT",
+   "NIGHTSLASH",
+   "SCREECH"
   ],
   "role": "attacker",
+  "source": "game"
+ },
+ "Seismitoad": {
+  "ability": "POISONTOUCH",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Black Belt",
+  "moves": [
+   "Rain Dance",
+   "Drain Punch",
+   "Surf",
+   "Protect"
+  ],
+  "move_ids": [
+   "RAINDANCE",
+   "DRAINPUNCH",
+   "SURF"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Corsola": {
+  "ability": "NATURALCURE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Hard Stone",
+  "moves": [
+   "Power Gem",
+   "Earth Power",
+   "Mirror Coat",
+   "Protect"
+  ],
+  "move_ids": [
+   "POWERGEM",
+   "EARTHPOWER",
+   "MIRRORCOAT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Alomomola": {
+  "ability": "REGENERATOR",
+  "nature": "Bold",
+  "evs": "252 HP / 252 Def",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Wish",
+   "Wide Guard",
+   "Helping Hand",
+   "Protect"
+  ],
+  "move_ids": [
+   "WISH",
+   "AQUAJET",
+   "WAKEUPSLAP"
+  ],
+  "role": "support",
   "source": "your team"
  },
  "Lumineon": {
@@ -6836,78 +6855,40 @@
   "role": "attacker",
   "source": "game"
  },
- "Simipour": {
-  "ability": "TORRENT",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Simipour Crest",
+ "Plusle": {
+  "ability": "LIGHTNINGROD",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Plusle Crest",
   "moves": [
-   "Bite",
-   "Fury Swipes",
-   "Aqua Tail",
+   "Nasty Plot",
+   "Grass Knot",
+   "Signal Beam",
    "Protect"
   ],
   "move_ids": [
-   "BITE",
-   "FURYSWIPES",
-   "AQUATAIL"
+   "NASTYPLOT",
+   "GRASSKNOT",
+   "SIGNALBEAM"
   ],
   "role": "attacker",
   "source": "game"
  },
- "Seismitoad": {
-  "ability": "POISONTOUCH",
+ "Machoke": {
+  "ability": "GUTS",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Black Belt",
-  "moves": [
-   "Rain Dance",
-   "Drain Punch",
-   "Surf",
-   "Protect"
-  ],
-  "move_ids": [
-   "RAINDANCE",
-   "DRAINPUNCH",
-   "SURF"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Persian": {
-  "ability": "TECHNICIAN",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Silk Scarf",
-  "moves": [
-   "Fake Out",
-   "Night Slash",
-   "Screech",
-   "Protect"
-  ],
-  "move_ids": [
-   "FAKEOUT",
-   "NIGHTSLASH",
-   "SCREECH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Corsola": {
-  "ability": "NATURALCURE",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
   "item": "Hard Stone",
   "moves": [
-   "Power Gem",
-   "Earth Power",
-   "Mirror Coat",
+   "Tickle",
+   "Rock Tomb",
+   "Bullet Punch",
    "Protect"
   ],
   "move_ids": [
-   "POWERGEM",
-   "EARTHPOWER",
-   "MIRRORCOAT"
+   "TICKLE",
+   "ROCKTOMB",
+   "BULLETPUNCH"
   ],
   "role": "attacker",
   "source": "game"
@@ -6926,46 +6907,29 @@
   "move_ids": [
    "SIGNALBEAM",
    "SURF",
-   "SECRETPOWER"
+   "FACADE"
   ],
   "role": "attacker",
   "source": "your team"
  },
- "Charcadet": {
-  "ability": "FLASHFIRE",
+ "Bronzong": {
+  "ability": "LEVITATE",
   "nature": "Adamant",
   "evs": "252 HP / 252 Atk",
-  "item": "Charcoal",
+  "item": "Metal Coat",
   "moves": [
-   "Overheat",
-   "Flame Charge",
+   "Heavy Slam",
+   "Trick Room",
+   "Bulldoze",
    "Protect"
   ],
   "move_ids": [
-   "OVERHEAT",
-   "FLAMECHARGE"
+   "HEAVYSLAM",
+   "TRICKROOM",
+   "BULLDOZE"
   ],
   "role": "attacker",
-  "source": "engine"
- },
- "Stunfisk": {
-  "ability": "STATIC",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Mystic Water",
-  "moves": [
-   "Muddy Water",
-   "Thunder Wave",
-   "Discharge",
-   "Protect"
-  ],
-  "move_ids": [
-   "MUDDYWATER",
-   "THUNDERWAVE",
-   "DISCHARGE"
-  ],
-  "role": "attacker",
-  "source": "game"
+  "source": "game+smogon"
  },
  "Dugtrio": {
   "ability": "SANDVEIL",
@@ -7003,24 +6967,22 @@
   "role": "attacker",
   "source": "engine"
  },
- "Dedenne": {
-  "ability": "PLUS",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Dedenne Crest",
+ "Charcadet": {
+  "ability": "FLASHFIRE",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Charcoal",
   "moves": [
-   "Electroweb",
-   "Charm",
-   "Play Rough",
+   "Overheat",
+   "Flame Charge",
    "Protect"
   ],
   "move_ids": [
-   "ELECTROWEB",
-   "CHARM",
-   "PLAYROUGH"
+   "OVERHEAT",
+   "FLAMECHARGE"
   ],
   "role": "attacker",
-  "source": "game"
+  "source": "engine"
  },
  "Graveler (Alolan Form)": {
   "ability": "GALVANIZE",
@@ -7041,40 +7003,21 @@
   "role": "attacker",
   "source": "game"
  },
- "Amoonguss": {
-  "ability": "Regenerator",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Spore",
-   "Rage Powder",
-   "Clear Smog",
-   "Protect"
-  ],
-  "move_ids": [
-   "SPORE",
-   "SYNTHESIS",
-   "CLEARSMOG"
-  ],
-  "role": "support",
-  "source": "your team"
- },
- "Masquerain": {
-  "ability": "INTIMIDATE",
+ "Stunfisk": {
+  "ability": "STATIC",
   "nature": "Modest",
   "evs": "252 HP / 252 SpA",
   "item": "Mystic Water",
   "moves": [
-   "Water Pulse",
+   "Muddy Water",
+   "Thunder Wave",
    "Discharge",
-   "Aqua Ring",
    "Protect"
   ],
   "move_ids": [
-   "WATERPULSE",
-   "DISCHARGE",
-   "AQUARING"
+   "MUDDYWATER",
+   "THUNDERWAVE",
+   "DISCHARGE"
   ],
   "role": "attacker",
   "source": "game"
@@ -7097,6 +7040,63 @@
   ],
   "role": "attacker",
   "source": "game"
+ },
+ "Dedenne": {
+  "ability": "PLUS",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Dedenne Crest",
+  "moves": [
+   "Electroweb",
+   "Charm",
+   "Play Rough",
+   "Protect"
+  ],
+  "move_ids": [
+   "ELECTROWEB",
+   "CHARM",
+   "PLAYROUGH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Masquerain": {
+  "ability": "INTIMIDATE",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Mystic Water",
+  "moves": [
+   "Water Pulse",
+   "Discharge",
+   "Aqua Ring",
+   "Protect"
+  ],
+  "move_ids": [
+   "WATERPULSE",
+   "DISCHARGE",
+   "AQUARING"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Amoonguss": {
+  "ability": "Regenerator",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Spore",
+   "Rage Powder",
+   "Clear Smog",
+   "Protect"
+  ],
+  "move_ids": [
+   "SPORE",
+   "SYNTHESIS",
+   "CLEARSMOG"
+  ],
+  "role": "support",
+  "source": "your team"
  },
  "Lopunny": {
   "ability": "LIMBER",
@@ -7174,6 +7174,25 @@
   "role": "support",
   "source": "game"
  },
+ "Dewgong": {
+  "ability": "THICKFAT",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Mystic Water",
+  "moves": [
+   "Dive",
+   "Perish Song",
+   "Fake Out",
+   "Protect"
+  ],
+  "move_ids": [
+   "DIVE",
+   "PERISHSONG",
+   "FAKEOUT"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Wailord": {
   "ability": "WATERVEIL",
   "nature": "Adamant",
@@ -7189,6 +7208,25 @@
    "BOUNCE",
    "NOBLEROAR",
    "HEAVYSLAM"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Onix": {
+  "ability": "STURDY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Hard Stone",
+  "moves": [
+   "Rock Tomb",
+   "Bind",
+   "Curse",
+   "Protect"
+  ],
+  "move_ids": [
+   "ROCKTOMB",
+   "BIND",
+   "CURSE"
   ],
   "role": "attacker",
   "source": "game"
@@ -7229,44 +7267,6 @@
   "role": "attacker",
   "source": "engine"
  },
- "Dewgong": {
-  "ability": "THICKFAT",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Mystic Water",
-  "moves": [
-   "Dive",
-   "Perish Song",
-   "Fake Out",
-   "Protect"
-  ],
-  "move_ids": [
-   "DIVE",
-   "PERISHSONG",
-   "FAKEOUT"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Onix": {
-  "ability": "STURDY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Hard Stone",
-  "moves": [
-   "Rock Tomb",
-   "Bind",
-   "Curse",
-   "Protect"
-  ],
-  "move_ids": [
-   "ROCKTOMB",
-   "BIND",
-   "CURSE"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Pyukumuku": {
   "ability": "INNARDSOUT",
   "nature": "Adamant",
@@ -7286,23 +7286,6 @@
   "role": "support",
   "source": "game"
  },
- "Ditto": {
-  "ability": "IMPOSTER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Silk Scarf",
-  "moves": [
-   "Transform",
-   "False Swipe",
-   "Protect"
-  ],
-  "move_ids": [
-   "TRANSFORM",
-   "FALSESWIPE"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Wishiwashi": {
   "ability": "SCHOOLING",
   "nature": "Modest",
@@ -7319,6 +7302,23 @@
   ],
   "role": "attacker",
   "source": "game"
+ },
+ "Ditto": {
+  "ability": "IMPOSTER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Silk Scarf",
+  "moves": [
+   "Transform",
+   "False Swipe",
+   "Protect"
+  ],
+  "move_ids": [
+   "TRANSFORM",
+   "FALSESWIPE"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
  },
  "Unown": {
   "ability": "LEVITATE",

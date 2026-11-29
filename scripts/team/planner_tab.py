@@ -15,6 +15,10 @@ E = html.escape
 OUT = sys.argv[1]
 if not os.path.exists('team/planner.json'): sys.exit(0)
 P = json.load(open('team/planner.json'))
+try:
+    _ST2 = json.load(open('team/state.json'))
+except Exception:
+    _ST2 = {}
 TITLE = {'spector': 'Spector (day)', 'spector2': 'Spector (night)', 'jenner9': 'Spirit Jenner', 'erick': 'Erick', 'amanda': 'Amanda', 'karrina': 'Karrina'}
 def pill(t): return f'<span class="tp ty-{t.lower()}">{t.title()}</span>'
 def fx(m): return '0' if m == 0 else '¼' if m == .25 else '½' if m == .5 else '2×' if m == 2 else '4×' if m == 4 else ''
@@ -47,8 +51,10 @@ if _alt.get('six') and _alt['six'] != [m_['name'] for m_ in P['six']] and (P.get
 if P.get('hype_hi', 1) > 1:   # 25 Nov: Concert Venue Hype, damage as a range
     h += '<div class="pans">Damage ranges: Hype 1 (lowest rolls) to Hype 4 (highest rolls)</div><div class="pans">A hard counter must hold against their Hype 4 damage</div>'
 _sf = P.get('speed_fix')
-if _sf: h += (f'<div class="pans cok">Speed answer: {E(disp(_sf["member"]))}\'s {E(_sf["move"])}' + (f' (teach it, replaces {E(_sf["replaces"])})' if _sf.get('replaces') else '')
-              + f'</div><div class="pans cok">Works on {E(", ".join(_sf["on"]))}</div>')
+# v2.1 (29 Nov Vincent): the locked six keeps Protect everywhere — don't show 'replaces Protect' teach suggestions
+if _sf and not (_ST2.get('locked_core') or _ST2.get('party_order')):
+    h += (f'<div class="pans cok">Speed answer: {E(disp(_sf["member"]))}\'s {E(_sf["move"])}' + (f' (teach it, replaces {E(_sf["replaces"])})' if _sf.get('replaces') else '')
+          + f'</div><div class="pans cok">Works on {E(", ".join(_sf["on"]))}</div>')
 _mg = P.get('model_gaps') or []
 h += ('<div class="pans cok">✓ Model check: every move, Mega and ability of theirs is modelled</div>' if not _mg
       else ''.join(f'<div class="pans cno">✗ Not modelled: {E(x)}</div>' for x in _mg)) + '</article>'
@@ -203,6 +209,10 @@ css = '''<style id="plan-css">
 .pwhy .pbad { color: #b3261e } .pans.cok { color: #1f8a4c } .pans.cno { color: #b3261e } .pwin li.pw-nt b { color: var(--muted) } .pwhy .pgood { color: #1f8a4c } .bc.pft.pin { box-shadow: inset 0 0 0 2px var(--accent) }
 .plc ul.bl { padding: 0; margin: 0; list-style: none; display: grid; gap: 6px } .pho summary { cursor: pointer; font-weight: 700 } .pho ol { margin: 6px 0 0; padding-left: 20px; font-size: 13px; display: grid; gap: 3px }
 #splan + .pgrid, .pgrid { display: grid; gap: 14px }
+.rating-card { background: linear-gradient(135deg, var(--panel-2), var(--panel)) }
+.rate-row { display: flex; gap: 8px; flex-wrap: wrap; margin: 4px 0 }
+.rchip { background: var(--panel); padding: 6px 10px; border-radius: 10px; font-size: 13px }
+.rchip b { color: var(--accent) }
 </style>'''
 # ---- 24 Nov (Vincent): their party in order, and for each one YOUR dedicated hard counter in the same slot (leads counter their leads)
 _FB = P.get('fbuild') or {}; _MEM = {m['name']: m for m in P['six']}
@@ -378,25 +388,52 @@ css += '''<style id="ctr-css">.ctrl { list-style: none; margin: 0; padding: 0; d
 .fn-stage { margin-left: 6px; font-size: 10.5px; padding: 1px 6px; border-radius: 99px; background: rgba(127,127,127,.18); font-weight: 600 }
 .fn-green { color: #1f8a4c } .fn-red { color: #b3261e } .fn-orange { color: #b45309 }
 </style>'''
-# v2.1 (29 Nov Vincent): 4-step win-con script per fight on the Team tab
+# v2.1 (29 Nov Vincent): 4-step win-con script per fight on the Team tab — sourced from state.win_con_script
 _FK = P.get('fight') or ''
-_WCS = {
-  'clown': ['Lead Ninetales-Alola: set Aurora Veil (Dark Crystal Cavern enables it without Hail)',
-           'Switch to Talonflame on turn 2: Tailwind (Gale Wings priority), then click Flying Gem Acrobatics on Giratina',
-           'Break Bar 1 & 2: Meowscarada Knock Off (removes Toxic Orb from Porygon-Z\'s slot if read), Arcanine-H Head Smash into Blacephalon post-break',
-           'Endgame: Protect-stall Porygon-Z while Toxic Orb poisons itself (Wonder Guard blocks our hits anyway)'],
-  'flora': ['Lead Talonflame: Tailwind for the back half',
-           'Arcanine-H Flare Blitz into grass-leaning threats',
-           'Meowscarada Flower Trick / Knock Off the setup piece',
-           'Toxtricity-A Torch Song closes with +SpA ramp'],
-  'florin': ['Lead Talonflame: Tailwind',
-           'Ninetales-A Blizzard under Snow Warning',
-           'Furret Follow Me into Baton Pass; Toxtricity-A inherits Spe boost',
-           'Toxtricity-A Boomburst endgame'],
-}
-_wh = ''.join(f'<li>{E(x)}</li>' for x in _WCS.get(_FK, []))
+_WCS = (_ST2.get('win_con_script') or {}).get(_FK, [])
+_wh = ''.join(f'<li>{E(x)}</li>' for x in _WCS)
 if _wh:
     HB = f'<article class="plc"><h3>Win-condition script</h3><ol class="ctr-plan">{_wh}</ol></article>' + HB
+# Party-order callout + Rating badge + Remote PC card
+_PO = _ST2.get('party_order') or []
+_ROLES = {
+  'Ninetales (Alolan Form)': 'Slot 1 — Universal Singles & Doubles Turn-1 Lead · Snow Warning overwrites enemy weather; 8-turn Aurora Veil (enabled on Dark Crystal Cavern without Hail).',
+  'Meowscarada': 'Slot 2 — Fast Universal Doubles Partner & Singles Breaker · 226 Spe; Protean; zero friendly fire; Knock Off strips items; Flower Trick ignores defense boosts.',
+  'Furret': 'Slot 3 — Mid-Game Redirection & Shield-Break Pivot · Furret Crest keeps entry Substitute; Follow Me / Helping Hand / Baton Pass.',
+  'Toxtricity (Aevian Form)': 'Slot 4 — Mid-Game Special Snowballer · enters behind Aurora Veil or Furret redirect; Punk Rock Boomburst safe because every ally runs Protect.',
+  'Talonflame': 'Slot 5 — Priority Revenge Killer & +1 Tailwind Speed Control · Gale Wings priority Tailwind + Acrobatics; Flying Gem on bosses.',
+  'Arcanine (Hisuian Form)': 'Slot 6 — Late-Game Heavy Closer & Designated Remote PC Swap Slot · Rock Head Head Smash recoilless; Extreme Speed priority.',
+}
+_po_h = ''.join(f'<li class="mu-six"><div class="mu-h"><b>{i+1}. {E(disp(n))}</b></div><div class="pans">{E(_ROLES.get(n, ""))}</div></li>' for i, n in enumerate(_PO))
+_doubles_note = '<div class="pans">Situational: swap Furret into Slot 2 before Doubles fights ONLY if the opponent leads fast Fire/Steel attackers that threaten Ninetales + Meowscarada turn 1.</div>'
+if _po_h:
+    HB = (f'<article class="plc"><h3>Party order (locked)</h3><div class="pmuted">All 6 are Build done ✓ — level to 65, no mints, no EV changes.</div>'
+          f'<ul class="ctrl">{_po_h}</ul>{_doubles_note}</article>') + HB
+# Rating badge
+_R = _ST2.get('rating') or {}
+if _R:
+    HB = (f'<article class="plc rating-card"><h3>Chapter {_R.get("chapter","10")} Rating</h3>'
+          f'<div class="rate-row"><span class="rchip">Offense <b>{_R.get("ch_offense")}/10</b></span>'
+          f'<span class="rchip">Defense <b>{_R.get("ch_defense")}/10</b></span>'
+          f'<span class="rchip">Overall <b>{_R.get("ch_overall")}/10</b></span></div>'
+          f'<div class="pmuted">General (all chapters): Offense <b>{_R.get("gen_offense")}/10</b> · Defense <b>{_R.get("gen_defense")}/10</b> '
+          f'(jumps to <b>{_R.get("gen_defense_with_swap")}/10</b> with a Gastrodon/Swampert Remote-PC swap)</div></article>') + HB
+# Remote PC Defensive Swap Card
+HB += ('<article class="plc"><h3>Remote PC Defensive Swap</h3>'
+       '<div class="pmuted">Keep the 6 above as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
+       '<ul class="ctrl">'
+       '<li class="mu-six"><div class="mu-h"><b>Swap Out</b></div><div class="pans">Slot 6 Arcanine-Hisui (or Slot 5 Talonflame vs 4× Rock)</div></li>'
+       '<li class="mu-six"><div class="mu-h"><b>Swap In #1 — Gastrodon (#502, Lv 60)</b></div>'
+       '<ul class="ctr-b"><li><b>Ability</b> Storm Drain</li><li><b>Item</b> Mystic Water</li><li><b>Nature</b> Modest</li><li><b>EVs</b> 252 HP / 252 SpA</li></ul>'
+       '<div class="ctr-mv"><span>Scald</span><span>Earth Power</span><span>Ice Beam</span><span>Recover</span></div>'
+       '<div class="pans">Complete Water immunity + Rock resist + recovery.</div></li>'
+       '<li class="mu-six"><div class="mu-h"><b>Swap In #2 — Swampert (#526, Lv 60)</b></div>'
+       '<ul class="ctr-b"><li><b>Ability</b> Torrent</li><li><b>Item</b> Mystic Water</li><li><b>Nature</b> Adamant</li><li><b>EVs</b> 252 HP / 252 Atk</li></ul>'
+       '<div class="ctr-mv"><span>Helping Hand</span><span>Rock Slide</span><span>Deluge</span><span>Protect</span></div>'
+       '<div class="pans">Rock resist + Electric immunity + Doubles Helping Hand / Rock Slide spread.</div></li>'
+       '<li class="mu-six"><div class="mu-h"><b>Backup #3 — Whiscash (#536)</b></div>'
+       '<div class="pans">Whiscash Crest: Grass immunity + Water/Ground coverage.</div></li>'
+       '</ul></article>')
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
 _BENCH_PROFILES = {

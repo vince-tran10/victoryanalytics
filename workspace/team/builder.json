@@ -965,13 +965,13 @@
    "Attacker",
    ""
   ],
-  "Typhlosion": [
-   "Lead",
-   "outspeeds 89%"
-  ],
   "Marowak-Alola": [
    "Attacker",
    ""
+  ],
+  "Typhlosion": [
+   "Lead",
+   "outspeeds 89%"
   ],
   "Vanilluxe": [
    "Support",
@@ -1137,13 +1137,13 @@
    "Attacker",
    ""
   ],
-  "Camerupt": [
-   "Support",
-   "Yawn"
-  ],
   "Fearow": [
    "Lead",
    "outspeeds 90%"
+  ],
+  "Camerupt": [
+   "Support",
+   "Yawn"
   ],
   "Bellossom": [
    "Closer",
@@ -1185,13 +1185,13 @@
    "Attacker",
    ""
   ],
-  "Oranguru": [
-   "Support",
-   "Trick Room"
-  ],
   "Beartic": [
    "Attacker",
    ""
+  ],
+  "Oranguru": [
+   "Support",
+   "Trick Room"
   ],
   "Exeggutor": [
    "Attacker",
@@ -1249,13 +1249,13 @@
    "Mid game",
    "Regenerator"
   ],
-  "Appletun": [
-   "Mid game",
-   "Recover"
-  ],
   "Slowbro": [
    "Mid game",
    "Regenerator"
+  ],
+  "Appletun": [
+   "Mid game",
+   "Recover"
   ],
   "Scolipede": [
    "Attacker",
@@ -1341,13 +1341,13 @@
    "Lead",
    "outspeeds 96%"
   ],
-  "Diggersby": [
-   "Attacker",
-   ""
-  ],
   "Tatsugiri": [
    "Closer",
    "Nasty Plot"
+  ],
+  "Diggersby": [
+   "Attacker",
+   ""
   ],
   "Oricorio (Pom-Pom Style)": [
    "Attacker",
@@ -1437,9 +1437,9 @@
    "Lead",
    "outspeeds 88%"
   ],
-  "Toxicroak": [
-   "Lead",
-   "outspeeds 83%"
+  "Solrock (Solrock Dominant Fusion)": [
+   "Attacker",
+   ""
   ],
   "Rampardos": [
    "Attacker",
@@ -1449,13 +1449,13 @@
    "Support",
    "Spore"
   ],
-  "Solrock (Solrock Dominant Fusion)": [
-   "Attacker",
-   ""
-  ],
   "Floette": [
    "Attacker",
    ""
+  ],
+  "Toxicroak": [
+   "Lead",
+   "outspeeds 83%"
   ],
   "Slowbro-Galar": [
    "Attacker",
@@ -1473,13 +1473,13 @@
    "Attacker",
    ""
   ],
-  "Mantine": [
-   "Attacker",
-   ""
-  ],
   "Parasect": [
    "Support",
    "Spore"
+  ],
+  "Mantine": [
+   "Attacker",
+   ""
   ],
   "Muk": [
    "Attacker",
@@ -1549,6 +1549,10 @@
    "Lead",
    "outspeeds 85%"
   ],
+  "Zebstrika": [
+   "Support",
+   "Thunder Wave"
+  ],
   "Altaria": [
    "Mid game",
    "Roost"
@@ -1556,10 +1560,6 @@
   "Eelektross": [
    "Attacker",
    ""
-  ],
-  "Zebstrika": [
-   "Support",
-   "Thunder Wave"
   ],
   "Swoobat": [
    "Closer",
@@ -1569,13 +1569,13 @@
    "Attacker",
    ""
   ],
-  "Tentacruel": [
-   "Attacker",
-   ""
-  ],
   "Ledian": [
    "Doubles lead",
    "Tailwind"
+  ],
+  "Tentacruel": [
+   "Attacker",
+   ""
   ],
   "Tyrantrum": [
    "Attacker",
@@ -1733,13 +1733,13 @@
    "Support",
    "Aurora Veil"
   ],
-  "Walrein": [
-   "Closer",
-   "Curse"
-  ],
   "Maractus": [
    "Attacker",
    ""
+  ],
+  "Walrein": [
+   "Closer",
+   "Curse"
   ],
   "Avalugg": [
    "Attacker",
@@ -1773,10 +1773,6 @@
    "Attacker",
    ""
   ],
-  "Mudsdale": [
-   "Mid game",
-   "Roar"
-  ],
   "Meowstic": [
    "Attacker",
    ""
@@ -1785,17 +1781,21 @@
    "Lead",
    "outspeeds 93%"
   ],
+  "Mudsdale": [
+   "Mid game",
+   "Roar"
+  ],
   "Raichu": [
    "Doubles lead",
    "Fake Out"
   ],
-  "Luxray": [
-   "Doubles lead",
-   "Intimidate"
-  ],
   "Rhydon": [
    "Attacker",
    ""
+  ],
+  "Luxray": [
+   "Doubles lead",
+   "Intimidate"
   ],
   "Bellibolt": [
    "Mid game",
@@ -1817,11 +1817,11 @@
    "Attacker",
    ""
   ],
-  "Gogoat": [
+  "Simipour": [
    "Attacker",
    ""
   ],
-  "Simipour": [
+  "Gogoat": [
    "Attacker",
    ""
   ],
@@ -1865,25 +1865,25 @@
    "Closer",
    "Shell Smash"
   ],
-  "Mightyena": [
-   "Doubles lead",
-   "Intimidate"
-  ],
   "Phantump": [
    "Attacker",
    ""
   ],
-  "Salazzle": [
-   "Attacker",
-   ""
+  "Mightyena": [
+   "Doubles lead",
+   "Intimidate"
   ],
-  "Oricorio (Pa'u Style)": [
+  "Salazzle": [
    "Attacker",
    ""
   ],
   "Minun": [
    "Closer",
    "Nasty Plot"
+  ],
+  "Oricorio (Pa'u Style)": [
+   "Attacker",
+   ""
   ],
   "Seviper": [
    "Attacker",
@@ -1905,15 +1905,15 @@
    "Attacker",
    ""
   ],
-  "Gumshoos": [
-   "Support",
-   "Yawn"
-  ],
   "Tauros": [
    "Doubles lead",
    "Intimidate"
   ],
-  "Slaking": [
+  "Gumshoos": [
+   "Support",
+   "Yawn"
+  ],
+  "Emolga": [
    "Attacker",
    ""
   ],
@@ -1921,13 +1921,13 @@
    "Support",
    "Thunder Wave"
   ],
-  "Emolga": [
-   "Attacker",
-   ""
-  ],
   "Zangoose": [
    "Lead",
    "outspeeds 85%"
+  ],
+  "Slaking": [
+   "Attacker",
+   ""
   ],
   "Toucannon": [
    "Attacker",
@@ -1957,13 +1957,13 @@
    "Attacker",
    ""
   ],
-  "Kangaskhan": [
-   "Doubles lead",
-   "Fake Out"
-  ],
   "Basculin (Blue-Striped)": [
    "Lead",
    "outspeeds 88%"
+  ],
+  "Kangaskhan": [
+   "Doubles lead",
+   "Fake Out"
   ],
   "Dugtrio-Alola": [
    "Attacker",
@@ -1997,13 +1997,13 @@
    "Support",
    "Reflect"
   ],
-  "Sudowoodo": [
-   "Attacker",
-   ""
-  ],
   "Linoone": [
    "Lead",
    "outspeeds 89%"
+  ],
+  "Sudowoodo": [
+   "Attacker",
+   ""
   ],
   "Graveler": [
    "Attacker",
@@ -2089,11 +2089,11 @@
    "Closer",
    "Shell Smash"
   ],
-  "Eldegoss": [
+  "Seaking": [
    "Attacker",
    ""
   ],
-  "Seaking": [
+  "Eldegoss": [
    "Attacker",
    ""
   ],
@@ -2133,11 +2133,11 @@
    "Attacker",
    ""
   ],
-  "Bastiodon": [
+  "Paras-Aevian": [
    "Attacker",
    ""
   ],
-  "Paras-Aevian": [
+  "Bastiodon": [
    "Attacker",
    ""
   ],
@@ -2197,15 +2197,15 @@
    "Attacker",
    ""
   ],
+  "Illumise": [
+   "Attacker",
+   ""
+  ],
   "Masquerain": [
    "Doubles lead",
    "Intimidate"
   ],
   "Pumpkaboo": [
-   "Attacker",
-   ""
-  ],
-  "Illumise": [
    "Attacker",
    ""
   ],
@@ -3207,6 +3207,10 @@
     ]
    ]
   },
+  "Marowak-Alola": {
+   "s": [],
+   "d": []
+  },
   "Typhlosion": {
    "s": [
     [
@@ -3220,10 +3224,6 @@
      "Fast cleaner (Speed 100)"
     ]
    ]
-  },
-  "Marowak-Alola": {
-   "s": [],
-   "d": []
   },
   "Vanilluxe": {
    "s": [
@@ -3879,20 +3879,6 @@
     ]
    ]
   },
-  "Camerupt": {
-   "s": [
-    [
-     "B",
-     "Yawn"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Yawn"
-    ]
-   ]
-  },
   "Fearow": {
    "s": [
     [
@@ -3904,6 +3890,20 @@
     [
      "C",
      "Sniper"
+    ]
+   ]
+  },
+  "Camerupt": {
+   "s": [
+    [
+     "B",
+     "Yawn"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Yawn"
     ]
    ]
   },
@@ -4093,28 +4093,6 @@
     ]
    ]
   },
-  "Oranguru": {
-   "s": [
-    [
-     "B",
-     "Trick Room"
-    ],
-    [
-     "E",
-     "Safeguard"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Trick Room"
-    ],
-    [
-     "E",
-     "Safeguard"
-    ]
-   ]
-  },
   "Beartic": {
    "s": [
     [
@@ -4134,6 +4112,28 @@
     [
      "C",
      "Attack 130"
+    ]
+   ]
+  },
+  "Oranguru": {
+   "s": [
+    [
+     "B",
+     "Trick Room"
+    ],
+    [
+     "E",
+     "Safeguard"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Trick Room"
+    ],
+    [
+     "E",
+     "Safeguard"
     ]
    ]
   },
@@ -4413,20 +4413,6 @@
     ]
    ]
   },
-  "Appletun": {
-   "s": [
-    [
-     "D",
-     "Recover"
-    ]
-   ],
-   "d": [
-    [
-     "D",
-     "Recover"
-    ]
-   ]
-  },
   "Slowbro": {
    "s": [
     [
@@ -4438,6 +4424,20 @@
     [
      "D",
      "Regenerator / Slack Off"
+    ]
+   ]
+  },
+  "Appletun": {
+   "s": [
+    [
+     "D",
+     "Recover"
+    ]
+   ],
+   "d": [
+    [
+     "D",
+     "Recover"
     ]
    ]
   },
@@ -4791,20 +4791,6 @@
     ]
    ]
   },
-  "Diggersby": {
-   "s": [
-    [
-     "C",
-     "Huge Power"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Huge Power"
-    ]
-   ]
-  },
   "Tatsugiri": {
    "s": [
     [
@@ -4824,6 +4810,20 @@
     [
      "C",
      "Sp. Atk 120"
+    ]
+   ]
+  },
+  "Diggersby": {
+   "s": [
+    [
+     "C",
+     "Huge Power"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Huge Power"
     ]
    ]
   },
@@ -5157,19 +5157,9 @@
     ]
    ]
   },
-  "Toxicroak": {
-   "s": [
-    [
-     "A",
-     "Priority cleaner (Sucker Punch)"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Priority cleaner (Sucker Punch)"
-    ]
-   ]
+  "Solrock (Solrock Dominant Fusion)": {
+   "s": [],
+   "d": []
   },
   "Rampardos": {
    "s": [
@@ -5223,13 +5213,23 @@
     ]
    ]
   },
-  "Solrock (Solrock Dominant Fusion)": {
-   "s": [],
-   "d": []
-  },
   "Floette": {
    "s": [],
    "d": []
+  },
+  "Toxicroak": {
+   "s": [
+    [
+     "A",
+     "Priority cleaner (Sucker Punch)"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Priority cleaner (Sucker Punch)"
+    ]
+   ]
   },
   "Slowbro-Galar": {
    "s": [],
@@ -5285,10 +5285,6 @@
     ]
    ]
   },
-  "Mantine": {
-   "s": [],
-   "d": []
-  },
   "Parasect": {
    "s": [
     [
@@ -5302,6 +5298,10 @@
      "Spore"
     ]
    ]
+  },
+  "Mantine": {
+   "s": [],
+   "d": []
   },
   "Muk": {
    "s": [
@@ -5539,6 +5539,28 @@
     ]
    ]
   },
+  "Zebstrika": {
+   "s": [
+    [
+     "A",
+     "Fast cleaner (Speed 116)"
+    ],
+    [
+     "B",
+     "Thunder Wave"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Fast cleaner (Speed 116)"
+    ],
+    [
+     "B",
+     "Thunder Wave"
+    ]
+   ]
+  },
   "Altaria": {
    "s": [
     [
@@ -5564,28 +5586,6 @@
   "Eelektross": {
    "s": [],
    "d": []
-  },
-  "Zebstrika": {
-   "s": [
-    [
-     "A",
-     "Fast cleaner (Speed 116)"
-    ],
-    [
-     "B",
-     "Thunder Wave"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Fast cleaner (Speed 116)"
-    ],
-    [
-     "B",
-     "Thunder Wave"
-    ]
-   ]
   },
   "Swoobat": {
    "s": [
@@ -5623,20 +5623,6 @@
     ]
    ]
   },
-  "Tentacruel": {
-   "s": [
-    [
-     "E",
-     "Haze"
-    ]
-   ],
-   "d": [
-    [
-     "E",
-     "Haze"
-    ]
-   ]
-  },
   "Ledian": {
    "s": [
     [
@@ -5656,6 +5642,20 @@
     [
      "C",
      "Iron Fist"
+    ]
+   ]
+  },
+  "Tentacruel": {
+   "s": [
+    [
+     "E",
+     "Haze"
+    ]
+   ],
+   "d": [
+    [
+     "E",
+     "Haze"
     ]
    ]
   },
@@ -6245,6 +6245,10 @@
     ]
    ]
   },
+  "Maractus": {
+   "s": [],
+   "d": []
+  },
   "Walrein": {
    "s": [
     [
@@ -6258,10 +6262,6 @@
      "Curse sweeper"
     ]
    ]
-  },
-  "Maractus": {
-   "s": [],
-   "d": []
   },
   "Avalugg": {
    "s": [
@@ -6393,32 +6393,6 @@
    "s": [],
    "d": []
   },
-  "Mudsdale": {
-   "s": [
-    [
-     "C",
-     "Attack 125"
-    ],
-    [
-     "E",
-     "Roar"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Spread attacker (Earthquake)"
-    ],
-    [
-     "C",
-     "Attack 125"
-    ],
-    [
-     "E",
-     "Roar"
-    ]
-   ]
-  },
   "Meowstic": {
    "s": [
     [
@@ -6447,12 +6421,52 @@
     ]
    ]
   },
+  "Mudsdale": {
+   "s": [
+    [
+     "C",
+     "Attack 125"
+    ],
+    [
+     "E",
+     "Roar"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Spread attacker (Earthquake)"
+    ],
+    [
+     "C",
+     "Attack 125"
+    ],
+    [
+     "E",
+     "Roar"
+    ]
+   ]
+  },
   "Raichu": {
    "s": [],
    "d": [
     [
      "D",
      "Fake Out"
+    ]
+   ]
+  },
+  "Rhydon": {
+   "s": [
+    [
+     "C",
+     "Attack 130"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Attack 130"
     ]
    ]
   },
@@ -6483,20 +6497,6 @@
     [
      "D",
      "Intimidate"
-    ]
-   ]
-  },
-  "Rhydon": {
-   "s": [
-    [
-     "C",
-     "Attack 130"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Attack 130"
     ]
    ]
   },
@@ -6574,11 +6574,11 @@
     ]
    ]
   },
-  "Gogoat": {
+  "Simipour": {
    "s": [],
    "d": []
   },
-  "Simipour": {
+  "Gogoat": {
    "s": [],
    "d": []
   },
@@ -6698,6 +6698,10 @@
     ]
    ]
   },
+  "Phantump": {
+   "s": [],
+   "d": []
+  },
   "Mightyena": {
    "s": [
     [
@@ -6720,10 +6724,6 @@
     ]
    ]
   },
-  "Phantump": {
-   "s": [],
-   "d": []
-  },
   "Salazzle": {
    "s": [
     [
@@ -6738,10 +6738,6 @@
     ]
    ]
   },
-  "Oricorio (Pa'u Style)": {
-   "s": [],
-   "d": []
-  },
   "Minun": {
    "s": [
     [
@@ -6755,6 +6751,10 @@
      "Nasty Plot sweeper"
     ]
    ]
+  },
+  "Oricorio (Pa'u Style)": {
+   "s": [],
+   "d": []
   },
   "Seviper": {
    "s": [],
@@ -6809,20 +6809,6 @@
    "s": [],
    "d": []
   },
-  "Gumshoos": {
-   "s": [
-    [
-     "B",
-     "Yawn"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Yawn"
-    ]
-   ]
-  },
   "Tauros": {
    "s": [
     [
@@ -6845,6 +6831,52 @@
     ]
    ]
   },
+  "Gumshoos": {
+   "s": [
+    [
+     "B",
+     "Yawn"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Yawn"
+    ]
+   ]
+  },
+  "Emolga": {
+   "s": [
+    [
+     "B",
+     "Nuzzle"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Nuzzle"
+    ]
+   ]
+  },
+  "Liepard": {
+   "s": [
+    [
+     "B",
+     "Thunder Wave"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Thunder Wave"
+    ]
+   ]
+  },
+  "Zangoose": {
+   "s": [],
+   "d": []
+  },
   "Slaking": {
    "s": [
     [
@@ -6866,38 +6898,6 @@
      "Attack 160"
     ]
    ]
-  },
-  "Liepard": {
-   "s": [
-    [
-     "B",
-     "Thunder Wave"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Thunder Wave"
-    ]
-   ]
-  },
-  "Emolga": {
-   "s": [
-    [
-     "B",
-     "Nuzzle"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Nuzzle"
-    ]
-   ]
-  },
-  "Zangoose": {
-   "s": [],
-   "d": []
   },
   "Toucannon": {
    "s": [
@@ -6993,6 +6993,20 @@
    "s": [],
    "d": []
   },
+  "Basculin (Blue-Striped)": {
+   "s": [
+    [
+     "E",
+     "Mold Breaker"
+    ]
+   ],
+   "d": [
+    [
+     "E",
+     "Mold Breaker"
+    ]
+   ]
+  },
   "Kangaskhan": {
    "s": [
     [
@@ -7008,20 +7022,6 @@
     [
      "D",
      "Fake Out"
-    ]
-   ]
-  },
-  "Basculin (Blue-Striped)": {
-   "s": [
-    [
-     "E",
-     "Mold Breaker"
-    ]
-   ],
-   "d": [
-    [
-     "E",
-     "Mold Breaker"
     ]
    ]
   },
@@ -7163,6 +7163,10 @@
     ]
    ]
   },
+  "Linoone": {
+   "s": [],
+   "d": []
+  },
   "Sudowoodo": {
    "s": [
     [
@@ -7184,10 +7188,6 @@
      "Sturdy"
     ]
    ]
-  },
-  "Linoone": {
-   "s": [],
-   "d": []
   },
   "Graveler": {
    "s": [
@@ -7435,6 +7435,15 @@
     ]
    ]
   },
+  "Seaking": {
+   "s": [],
+   "d": [
+    [
+     "A",
+     "Rain abuser"
+    ]
+   ]
+  },
   "Eldegoss": {
    "s": [
     [
@@ -7446,15 +7455,6 @@
     [
      "E",
      "Leech Seed"
-    ]
-   ]
-  },
-  "Seaking": {
-   "s": [],
-   "d": [
-    [
-     "A",
-     "Rain abuser"
     ]
    ]
   },
@@ -7592,6 +7592,10 @@
    "s": [],
    "d": []
   },
+  "Paras-Aevian": {
+   "s": [],
+   "d": []
+  },
   "Bastiodon": {
    "s": [
     [
@@ -7605,10 +7609,6 @@
      "Sturdy"
     ]
    ]
-  },
-  "Paras-Aevian": {
-   "s": [],
-   "d": []
   },
   "Stunfisk": {
    "s": [
@@ -7749,6 +7749,10 @@
    "s": [],
    "d": []
   },
+  "Illumise": {
+   "s": [],
+   "d": []
+  },
   "Masquerain": {
    "s": [
     [
@@ -7776,10 +7780,6 @@
      "Leech Seed"
     ]
    ]
-  },
-  "Illumise": {
-   "s": [],
-   "d": []
   },
   "Wugtrio": {
    "s": [
@@ -8090,18 +8090,6 @@
     ]
    },
    {
-    "name": "Magnezone",
-    "tier": "A",
-    "score": 2.0,
-    "why": [
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Ice, Flying",
-     "You resist its weaknesses: Fighting, Ground",
-     "Shared weaknesses: Fire",
-     "Magnezone's Discharge can't hurt Golisopod-Aevian"
-    ]
-   },
-   {
     "name": "Arcanine-Hisui",
     "tier": "A",
     "score": 1.75,
@@ -8109,6 +8097,17 @@
      "Resists your weaknesses: Fire, Ice, Flying",
      "You resist its weaknesses: Fighting, Ground",
      "Shared weaknesses: Water"
+    ]
+   },
+   {
+    "name": "Ampharos-Aevian",
+    "tier": "S",
+    "score": 1.5,
+    "why": [
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Ice, Flying",
+     "You resist its weaknesses: Fighting, Ground",
+     "Shared weaknesses: Fire"
     ]
    }
   ],
@@ -8415,17 +8414,6 @@
   ],
   "Leavanny-Aevian": [
    {
-    "name": "Magnezone",
-    "tier": "A",
-    "score": 4.0,
-    "why": [
-     "Speed split: Leavanny-Aevian moves first, Magnezone is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Ice, Flying, Rock, Dragon, Fairy",
-     "You resist its weaknesses: Fighting, Ground"
-    ]
-   },
-   {
     "name": "Revavroom",
     "tier": "A",
     "score": 3.0,
@@ -8443,6 +8431,18 @@
      "Speed split: Leavanny-Aevian moves first, Lapras-Aevian is the bulky one",
      "Resists your weaknesses: Flying",
      "You resist its weaknesses: Water, Grass, Ground"
+    ]
+   },
+   {
+    "name": "Slowking-Galar",
+    "tier": "S",
+    "score": 2.25,
+    "why": [
+     "Slowking-Galar switches in on Fairy hits aimed at Leavanny-Aevian and heals on the way out",
+     "Speed split: Leavanny-Aevian moves first, Slowking-Galar is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Fairy",
+     "You resist its weaknesses: Ground"
     ]
    }
   ],
@@ -8709,16 +8709,6 @@
   ],
   "Noivern": [
    {
-    "name": "Magnezone",
-    "tier": "A",
-    "score": 3.75,
-    "why": [
-     "Speed split: Noivern moves first, Magnezone is the bulky one",
-     "Resists your weaknesses: Ice, Rock, Dragon, Fairy",
-     "You resist its weaknesses: Fire, Fighting, Ground"
-    ]
-   },
-   {
     "name": "Revavroom",
     "tier": "A",
     "score": 3.25,
@@ -8738,6 +8728,17 @@
      "Resists your weaknesses: Fairy",
      "You resist its weaknesses: Ground",
      "Used together in the real meta"
+    ]
+   },
+   {
+    "name": "Lapras-Aevian",
+    "tier": "A",
+    "score": 2.75,
+    "why": [
+     "Lapras-Aevian's sleep takes a foe out for Noivern",
+     "Speed split: Noivern moves first, Lapras-Aevian is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "You resist its weaknesses: Water, Grass, Ground, Bug"
     ]
    }
   ],
@@ -8774,40 +8775,6 @@
      "Resists your weaknesses: Fighting, Poison, Fairy",
      "You resist its weaknesses: Ground, Ghost, Dark",
      "Used together in the real meta"
-    ]
-   }
-  ],
-  "Magnezone": [
-   {
-    "name": "Leavanny-Aevian",
-    "tier": "A",
-    "score": 4.0,
-    "why": [
-     "Speed split: Leavanny-Aevian moves first, Magnezone is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fighting, Ground",
-     "You resist its weaknesses: Ice, Flying, Rock, Dragon, Fairy"
-    ]
-   },
-   {
-    "name": "Noivern",
-    "tier": "A",
-    "score": 3.75,
-    "why": [
-     "Speed split: Noivern moves first, Magnezone is the bulky one",
-     "Resists your weaknesses: Fire, Fighting, Ground",
-     "You resist its weaknesses: Ice, Rock, Dragon, Fairy"
-    ]
-   },
-   {
-    "name": "Flamigo",
-    "tier": "A",
-    "score": 2.75,
-    "why": [
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Fighting, Ground",
-     "You resist its weaknesses: Electric, Ice, Flying, Psychic, Fairy",
-     "Magnezone's Discharge hits Flamigo super effectively"
     ]
    }
   ],

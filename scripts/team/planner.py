@@ -1162,7 +1162,14 @@ if COUNTER:   # 24 Nov: game plans from the FINAL builds (field-undoing moves re
 # one priority attack or speed-control move that WORKS on their fast threats (foes faster than half the six). Debug mode: if none does,
 # teach the best one to a member, replacing its least useful move (never the move it uses on its own foe, never a setup move).
 SPEED_FIX = None
-if COUNTER and FMT == 'Singles' and FBUILD:
+# v2.1 (29 Nov Vincent): the locked six keeps Protect on every member — do not propose replacing it for a priority move
+_LOCKED_NAMES = set((_ST.get('locked_core') or _ST.get('party_order') or []) if '_ST' in dir() else [])
+try:
+    import json as _json
+    _LOCKED_NAMES |= set((_json.load(open('team/state.json')).get('locked_core') or []))
+except Exception:
+    pass
+if COUNTER and FMT == 'Singles' and FBUILD and not _LOCKED_NAMES:
     for n_, fb_ in FBUILD.items(): MOVE_OVR[n_] = fb_['moves']
     FTH = [j for j in range(nF) if sum(1 for i in best if not FAST[i][j]) * 2 >= len(best)]
     def _sc_ok(m, i, j):
@@ -1296,6 +1303,13 @@ if COUNTER:
         THREAT[FN[j]] = th; c['threat'] = th
         # how ours counters it
         n = NAMES[i]; ab_ = build(n)[1]; hk, hd = _hits(i, j); mv_ = _bestmv(i, j)
+        # v2.1 fix (29 Nov): recompute FAST from real Speed stats so boss multi-shield matchups do not falsely show 'Slower'
+        try:
+            _my_s = FSPE.get(n, SPE_M[i])
+            if _my_s and spe_f:
+                FAST[i][j] = bool(_my_s > spe_f)
+        except Exception:
+            pass
         c.update(deal=int(DEAL[i][j]), take=int(TAKE[i][j]), take_b=int(TAKE_B[i][j]), faster=bool(FAST[i][j]), hard=_hard(i, j), hk=hk, hd=hd, move=mv_,
                  win=bool(hk < hd or (hk == hd and FAST[i][j]) or (FSTG[j] and not FAST[i][j] and hk <= hd)), duo=int(min(DUO[i][j], 999)),
                  deal_hi=int(min(150, DEAL[i][j] * HYPE_HI)), take_lo=int(TAKE_B[i][j] / HYPE_HI), hype=HYPE_HI > 1)

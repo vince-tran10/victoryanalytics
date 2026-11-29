@@ -245,8 +245,8 @@ CH10 = [   # 25 Nov (Vincent's list): hard fights of Chapter 10; the rest are ge
      'Boss Lv 64, 3 shields: Giratina -> Pidgey -> Blacephalon (+1 all stats, Mind Blown / Nasty Plot) -> Porygon-Z (Wonder Guard, Toxic Orb). Guide: stall with Protect + Light Screen, Toxic finishes the last form.'),
     ('flora', 'Botanist Flora (Rose Badge) – Bewitched Woods', 'Bewitched Woods', 'Singles', 1.0,
      'Lv 64-68 Grass team, Uproot (-2 Sp. Def), Mega Venusaur, Spore / Grass Whistle; field boosts Grass. Rose Badge: cap 70, TM53 Energy Ball. You fight Flora OR Florin.'),
-    ('florin', 'Botanist Florin (Rose Badge) – Bewitched Woods', 'Bewitched Woods', 'Singles', 1.0,
-     'Lv 63-65 glass cannons: Swift Swim Ludicolo + Rain Dance, Leafeon Crest, Grassy Surge Glalie-A, Sash Technician Breloom, Mega Sceptile. You fight Flora OR Florin.'),
+    ('florin', 'Botanist Florin (Rose Badge) – Bewitched Woods', 'Bewitched Woods', 'Doubles', 1.0,
+     'Lv 63-65 Doubles glass cannons: Swift Swim Ludicolo + Rain Dance, Helping Hand Glalie-A, Leafeon Crest, Sash Technician Breloom, Mega Sceptile. You fight Flora OR Florin.'),
 ]
 CHAPTERS = {9: CH9, 10: CH10}
 

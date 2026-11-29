@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 424,
- "run": 438,
- "final": 442,
+ "roster": 425,
+ "run": 439,
+ "final": 443,
  "done": [
   "aelita",
   "amanda",
@@ -38,12 +38,12 @@
  ],
  "fight": "clown",
  "team": [
-  "Toxtricity (Aevian Form)",
-  "Furret",
+  "Ninetales (Alolan Form)",
   "Meowscarada",
-  "Arcanine (Hisuian Form)",
+  "Furret",
+  "Toxtricity (Aevian Form)",
   "Talonflame",
-  "Ninetales (Alolan Form)"
+  "Arcanine (Hisuian Form)"
  ],
  "moves": {
   "Golisopod (Aevian Form)": [
@@ -525,7 +525,8 @@
    "Clefable"
   ],
   "clown": [
-   "Ninetales (Alolan Form)"
+   "Ninetales (Alolan Form)",
+   "Meowscarada"
   ]
  },
  "plan_builds": {
@@ -972,12 +973,12 @@
  },
  "pool_all": true,
  "locked_core": [
-  "Toxtricity (Aevian Form)",
-  "Furret",
+  "Ninetales (Alolan Form)",
   "Meowscarada",
-  "Arcanine (Hisuian Form)",
+  "Furret",
+  "Toxtricity (Aevian Form)",
   "Talonflame",
-  "Ninetales (Alolan Form)"
+  "Arcanine (Hisuian Form)"
  ],
  "tier_fights": [
   "clown",
@@ -986,27 +987,29 @@
  ],
  "tr_tm_owned": true,
  "active_keep": [
-  "Phione",
-  "Lapras (Aevian Form)",
-  "Clodsire",
-  "Whiscash",
   "Alomomola",
-  "Mandibuzz",
-  "Froslass (Aevian Form)",
-  "Musharna (Aevian Form)",
-  "Roserade (Aevian Form)",
-  "Glalie (Aevian Form)",
-  "Sylveon",
-  "Florges",
-  "Slowking (Galarian Form)",
   "Azumarill",
+  "Clodsire",
+  "Florges",
+  "Froslass (Aevian Form)",
   "Gallade",
-  "Scrafty",
   "Gastrodon",
+  "Glalie (Aevian Form)",
+  "Golurk",
+  "Lapras (Aevian Form)",
+  "Mandibuzz",
   "Muk (Alolan Form)",
-  "Zoroark (Hisuian Form)",
+  "Musharna (Aevian Form)",
+  "Paras (Aevian Form)",
+  "Phione",
   "Rhydon",
-  "Paras (Aevian Form)"
+  "Roserade (Aevian Form)",
+  "Scrafty",
+  "Slowking (Galarian Form)",
+  "Swampert",
+  "Sylveon",
+  "Whiscash",
+  "Zoroark (Hisuian Form)"
  ],
  "protect_active_kinds": [
   "aevian",
@@ -1025,7 +1028,6 @@
   "Torterra",
   "Tsareena",
   "Vaporeon",
-  "Golurk",
   "Deerling",
   "Scolipede",
   "Geodude",
@@ -1147,15 +1149,7 @@
    ]
   }
  },
- "blocklist": [
-  "Starly",
-  "Impidimp",
-  "Girafarig",
-  "Inkay",
-  "Flamigo",
-  "Magnemite",
-  "Noivern"
- ],
+ "blocklist": [],
  "bench_prep": [
   "Phione",
   "Clodsire",
@@ -1178,5 +1172,161 @@
   "unaware": 10,
   "wide_guard": 10,
   "boss_cheese": 15
+ },
+ "party_order": [
+  "Ninetales (Alolan Form)",
+  "Meowscarada",
+  "Furret",
+  "Toxtricity (Aevian Form)",
+  "Talonflame",
+  "Arcanine (Hisuian Form)"
+ ],
+ "skip_promote_n": [
+  229
+ ],
+ "win_con_script": {
+  "clown": [
+   "Lead Ninetales-Alola: Aurora Veil turn 1 (Dark Crystal Cavern enables it without Hail); set Snow Warning to overwrite enemy weather",
+   "Switch to Talonflame: priority Tailwind (Gale Wings), then Flying-Gem Acrobatics into Giratina",
+   "Break Bar 1 & 2: Meowscarada Flower Trick / Play Rough; Arcanine-H Head Smash into Blacephalon on bar 3",
+   "Bar 4 Porygon-Z (Wonder Guard + Toxic Orb): DO NOT Knock Off — just click Protect across the six until its own Toxic Orb KOs it"
+  ],
+  "flora": [
+   "Lead Talonflame: Tailwind (Gale Wings) for the back half",
+   "Arcanine-H Flare Blitz into grass-leaning threats",
+   "Meowscarada Flower Trick + Knock Off the setup piece",
+   "Toxtricity-A Torch Song closes with +SpA ramp"
+  ],
+  "florin": [
+   "Lead Ninetales-Alola (1) + Meowscarada (2): overwrite Rain with Snow Warning, set Aurora Veil",
+   "Fire spread Blizzard + Flower Trick/Play Rough turn 1-2",
+   "Talonflame Tailwind for the second wave; Furret Follow Me if setup threatens",
+   "Arcanine-H Flare Blitz / Extreme Speed to close"
+  ]
+ },
+ "fight_format_override": {
+  "florin": "Doubles"
+ },
+ "custom_bench_moves": {
+  "Clodsire": [
+   "Stomping Tantrum",
+   "Recover",
+   "Toxic",
+   "Protect"
+  ]
+ },
+ "custom_cards": {
+  "Farigiraf": {
+   "moves": [
+    "Hyper Voice",
+    "Twin Beam",
+    "Nasty Plot",
+    "Protect"
+   ],
+   "note": "Remove illegal Magma Drift"
+  },
+  "Grimmsnarl": {
+   "moves": [
+    "Play Rough",
+    "Spirit Break",
+    "Sucker Punch",
+    "Reflect"
+   ],
+   "note": "Keep Play Rough — do NOT overwrite"
+  },
+  "Malamar": {
+   "moves": [
+    "Superpower",
+    "Foul Play",
+    "Topsy-Turvy",
+    "Protect"
+   ],
+   "note": "Keep Topsy-Turvy + Foul Play (signature)"
+  },
+  "Staraptor": {
+   "moves": [
+    "Close Combat",
+    "Brave Bird",
+    "Double-Edge",
+    "Protect"
+   ],
+   "note": "Between chapters (Lv 5 low priority)"
+  },
+  "Flamigo": {
+   "moves": [
+    "Close Combat",
+    "Brave Bird",
+    "Throat Chop",
+    "Protect"
+   ],
+   "note": "Late pre-build; low priority"
+  },
+  "Noivern": {
+   "moves": [
+    "Boomburst",
+    "Hurricane",
+    "Draco Meteor",
+    "Protect"
+   ],
+   "note": "Special sweeper; low priority"
+  },
+  "Starly": {
+   "moves": [
+    "Brave Bird",
+    "Close Combat",
+    "U-turn",
+    "Protect"
+   ],
+   "note": "Between chapters (Lv 5 low priority)"
+  },
+  "Impidimp": {
+   "moves": [
+    "Play Rough",
+    "Sucker Punch",
+    "Swagger",
+    "Protect"
+   ],
+   "note": "Evolve into Grimmsnarl"
+  },
+  "Girafarig": {
+   "moves": [
+    "Psychic",
+    "Hyper Voice",
+    "Nasty Plot",
+    "Protect"
+   ],
+   "note": "Evolve into Farigiraf"
+  },
+  "Inkay": {
+   "moves": [
+    "Superpower",
+    "Foul Play",
+    "Topsy-Turvy",
+    "Protect"
+   ],
+   "note": "Malamar prep; keep ONLY #479"
+  }
+ },
+ "dedup_overflow_n": [
+  480,
+  481,
+  482
+ ],
+ "build_done": [
+  "Ninetales (Alolan Form)",
+  "Meowscarada",
+  "Furret",
+  "Toxtricity (Aevian Form)",
+  "Talonflame",
+  "Arcanine (Hisuian Form)"
+ ],
+ "rating": {
+  "chapter": 10,
+  "ch_offense": 9.7,
+  "ch_defense": 7.6,
+  "ch_overall": 8.7,
+  "gen_offense": 9.3,
+  "gen_defense": 6.2,
+  "gen_defense_with_swap": 8.1
  }
 }

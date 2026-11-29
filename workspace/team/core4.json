@@ -5,9 +5,9 @@
    "tier": "S",
    "sid": "GOLISOPOD",
    "form": "1",
-   "blend": 0.89,
+   "blend": 0.891,
    "meta": 0.93,
-   "game": 0.98,
+   "game": 0.982,
    "types": [
     "BUG",
     "GROUND"
@@ -41,9 +41,9 @@
    "tier": "A",
    "sid": "CHANDELURE",
    "form": "0",
-   "blend": 0.657,
+   "blend": 0.658,
    "meta": 0.294,
-   "game": 0.995,
+   "game": 0.998,
    "types": [
     "GHOST",
     "FIRE"
@@ -77,9 +77,9 @@
    "tier": "B",
    "sid": "BRAVIARY",
    "form": "0",
-   "blend": 0.597,
+   "blend": 0.598,
    "meta": 0.238,
-   "game": 0.977,
+   "game": 0.979,
    "types": [
     "NORMAL",
     "FLYING"
@@ -475,7 +475,7 @@
   {
    "fight": "florin",
    "title": "Florin",
-   "format": "Singles",
+   "format": "Doubles",
    "field": "Bewitched Woods",
    "foes": [
     {
@@ -611,7 +611,21 @@
      "ok": true
     },
     {
-     "id": "florin:heal:Cradily:1",
+     "id": "florin:spread:Ludicolo:1",
+     "fight": "florin",
+     "kind": "spread",
+     "foe": "Ludicolo",
+     "text": "Ludicolo: spread Surf",
+     "how": "Wide Guard, or resist / immune to it",
+     "need": 1,
+     "moves": [
+      "SURF"
+     ],
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:heal:Cradily:2",
      "fight": "florin",
      "kind": "heal",
      "foe": "Cradily",
@@ -622,7 +636,21 @@
      "ok": false
     },
     {
-     "id": "florin:item:Cradily:2",
+     "id": "florin:spread:Cradily:3",
+     "fight": "florin",
+     "kind": "spread",
+     "foe": "Cradily",
+     "text": "Cradily: spread Rock Slide",
+     "how": "Wide Guard, or resist / immune to it",
+     "need": 1,
+     "moves": [
+      "ROCKSLIDE"
+     ],
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:item:Cradily:4",
      "fight": "florin",
      "kind": "item",
      "foe": "Cradily",
@@ -643,7 +671,21 @@
      "ok": true
     },
     {
-     "id": "florin:item:Glalie:3",
+     "id": "florin:spread:Glalie:5",
+     "fight": "florin",
+     "kind": "spread",
+     "foe": "Glalie",
+     "text": "Glalie: spread Rock Slide",
+     "how": "Wide Guard, or resist / immune to it",
+     "need": 1,
+     "moves": [
+      "ROCKSLIDE"
+     ],
+     "cov": [],
+     "ok": false
+    },
+    {
+     "id": "florin:item:Glalie:6",
      "fight": "florin",
      "kind": "item",
      "foe": "Glalie",
@@ -668,7 +710,7 @@
      "ok": true
     },
     {
-     "id": "florin:priority:Breloom:4",
+     "id": "florin:priority:Breloom:7",
      "fight": "florin",
      "kind": "priority",
      "foe": "Breloom",
@@ -685,7 +727,7 @@
      "ok": true
     },
     {
-     "id": "florin:item:Breloom:5",
+     "id": "florin:item:Breloom:8",
      "fight": "florin",
      "kind": "item",
      "foe": "Breloom",
@@ -702,7 +744,7 @@
      "ok": true
     },
     {
-     "id": "florin:heal:Sceptile:6",
+     "id": "florin:heal:Sceptile:9",
      "fight": "florin",
      "kind": "heal",
      "foe": "Sceptile",
@@ -726,7 +768,7 @@
      "ok": true
     },
     {
-     "id": "florin:item:Sceptile:7",
+     "id": "florin:item:Sceptile:10",
      "fight": "florin",
      "kind": "item",
      "foe": "Sceptile",
@@ -751,55 +793,55 @@
      "ok": true
     },
     {
-     "id": "florin:speed:Ludicolo:8",
+     "id": "florin:speed:Ludicolo:11",
      "fight": "florin",
      "kind": "speed",
      "foe": "Ludicolo",
      "text": "Ludicolo: Speed 152",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 152,
      "cov": [],
      "ok": false
     },
     {
-     "id": "florin:speed:Leafeon:9",
+     "id": "florin:speed:Leafeon:12",
      "fight": "florin",
      "kind": "speed",
      "foe": "Leafeon",
      "text": "Leafeon: Speed 204",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 204,
      "cov": [],
      "ok": false
     },
     {
-     "id": "florin:speed:Breloom:10",
+     "id": "florin:speed:Breloom:13",
      "fight": "florin",
      "kind": "speed",
      "foe": "Breloom",
      "text": "Breloom: Speed 169",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 169,
      "cov": [],
      "ok": false
     },
     {
-     "id": "florin:speed:Sceptile:11",
+     "id": "florin:speed:Sceptile:14",
      "fight": "florin",
      "kind": "speed",
      "foe": "Sceptile",
      "text": "Sceptile: Speed 254",
-     "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
+     "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 254,
      "cov": [],
      "ok": false
     },
     {
-     "id": "florin:type:GRASS:12",
+     "id": "florin:type:GRASS:15",
      "fight": "florin",
      "kind": "type",
      "foe": "GRASS",
@@ -820,7 +862,7 @@
      "ok": true
     },
     {
-     "id": "florin:type:ROCK:13",
+     "id": "florin:type:ROCK:16",
      "fight": "florin",
      "kind": "type",
      "foe": "ROCK",
@@ -832,7 +874,7 @@
      "ok": false
     },
     {
-     "id": "florin:type:DARK:14",
+     "id": "florin:type:DARK:17",
      "fight": "florin",
      "kind": "type",
      "foe": "DARK",
@@ -844,7 +886,7 @@
      "ok": false
     },
     {
-     "id": "florin:fieldexploit:Bewitched Woods:15",
+     "id": "florin:fieldexploit:Bewitched Woods:18",
      "fight": "florin",
      "kind": "fieldexploit",
      "foe": "Bewitched Woods",
@@ -1084,7 +1126,7 @@
    "delta": -0.75
   }
  ],
- "pool": 44,
+ "pool": 43,
  "singles": {
   "Fast cleaner": null,
   "Bulky pivot": null,

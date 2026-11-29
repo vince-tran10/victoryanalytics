@@ -36,11 +36,11 @@
  "counters": [
   {
    "foe": "Giratina",
-   "member": "Toxtricity (Aevian Form)",
+   "member": "Ninetales (Alolan Form)",
    "deal": 0,
    "take": 100,
    "take_b": 100,
-   "faster": false,
+   "faster": true,
    "hard": false,
    "duo": 100,
    "eimm": false,
@@ -49,11 +49,10 @@
    "setup": null,
    "hk": 100,
    "hd": 1,
-   "move": "Torch Song",
+   "move": "Blizzard",
    "plan": [
-    "Lead with Toxtricity-Aevian: it faces Giratina on turn 1",
-    "It moves first: ~100% from its best move, then Torch Song (0%)",
-    "Torch Song KOs it in 100 hits: you lose this race (it needs 1 on you): chip it with another Pokémon first"
+    "Lead with Ninetales-Alola: it faces Giratina on turn 1",
+    "You move first: Blizzard for 0% each turn; it needs 1 hits on you, you need 100: you lose the race: chip it first"
    ],
    "alts": [
     {
@@ -90,9 +89,11 @@
    "take_lo": 100,
    "hype": false,
    "how": [
-    "Resists Fire Blast, Sludge Wave",
-    "Slower: Speed 193 vs 153",
-    "Torch Song: 0% a hit, 100 hits to KO",
+    "Immune to Dragon Pulse",
+    "Resists Dark Pulse",
+    "Weak to Sludge Wave, Fire Blast: watch for it",
+    "Faster: Speed 207 vs 153",
+    "Blizzard: 0% a hit, 100 hits to KO",
     "Takes ~100% from its best hit: it needs 1 hit"
    ]
   }
@@ -101,31 +102,16 @@
   "Giratina (bars 3-4): Present hits more than once but is scored as one hit"
  ],
  "fbuild": {
-  "Toxtricity (Aevian Form)": {
+  "Ninetales (Alolan Form)": {
    "moves": [
-    "Torch Song",
-    "Boomburst",
-    "Sludge Bomb",
+    "Blizzard",
+    "Aurora Veil",
+    "Freeze-Dry",
     "Protect"
    ],
    "evs": "4 HP / 252 SpA / 252 Spe",
    "nature": "Modest",
-   "item": "Charcoal",
-   "why": [
-    "Locked by plan_builds (Ch10 core)"
-   ],
-   "ability": null
-  },
-  "Furret": {
-   "moves": [
-    "Follow Me",
-    "Baton Pass",
-    "Helping Hand",
-    "Protect"
-   ],
-   "evs": "4 HP / 252 Atk / 252 Spe",
-   "nature": "Adamant",
-   "item": "Furret Crest",
+   "item": "Light Clay",
    "why": [
     "Locked by plan_builds (Ch10 core)"
    ],
@@ -146,16 +132,31 @@
    ],
    "ability": null
   },
-  "Arcanine (Hisuian Form)": {
+  "Furret": {
    "moves": [
-    "Flare Blitz",
-    "Head Smash",
-    "Extreme Speed",
+    "Follow Me",
+    "Baton Pass",
+    "Helping Hand",
     "Protect"
    ],
    "evs": "4 HP / 252 Atk / 252 Spe",
    "nature": "Adamant",
-   "item": "Hard Stone",
+   "item": "Furret Crest",
+   "why": [
+    "Locked by plan_builds (Ch10 core)"
+   ],
+   "ability": null
+  },
+  "Toxtricity (Aevian Form)": {
+   "moves": [
+    "Torch Song",
+    "Boomburst",
+    "Sludge Bomb",
+    "Protect"
+   ],
+   "evs": "4 HP / 252 SpA / 252 Spe",
+   "nature": "Modest",
+   "item": "Charcoal",
    "why": [
     "Locked by plan_builds (Ch10 core)"
    ],
@@ -176,19 +177,18 @@
    ],
    "ability": null
   },
-  "Ninetales (Alolan Form)": {
+  "Arcanine (Hisuian Form)": {
    "moves": [
-    "Blizzard",
-    "Aurora Veil",
-    "Freeze-Dry",
-    "Ice Shard"
+    "Flare Blitz",
+    "Head Smash",
+    "Extreme Speed",
+    "Protect"
    ],
-   "evs": "4 HP / 252 SpA / 252 Spe",
-   "nature": "Modest",
-   "item": "Light Clay",
+   "evs": "4 HP / 252 Atk / 252 Spe",
+   "nature": "Adamant",
+   "item": "Hard Stone",
    "why": [
-    "Locked by plan_builds (Ch10 core)",
-    "Ice Shard replaces Protect: the six had no priority or speed control; it works on Giratina"
+    "Locked by plan_builds (Ch10 core)"
    ],
    "ability": null
   }
@@ -212,12 +212,12 @@
   }
  ],
  "flexwhy": {
-  "Toxtricity (Aevian Form)": [],
-  "Furret": [],
+  "Ninetales (Alolan Form)": [],
   "Meowscarada": [],
-  "Arcanine (Hisuian Form)": [],
+  "Furret": [],
+  "Toxtricity (Aevian Form)": [],
   "Talonflame": [],
-  "Ninetales (Alolan Form)": []
+  "Arcanine (Hisuian Form)": []
  },
  "mind_core": [
   {
@@ -294,13 +294,13 @@
   }
  ],
  "main": [
-  "DRAGON",
+  "POISON",
   "DARK",
   "FIRE",
-  "POISON"
+  "DRAGON"
  ],
  "atk": {
-  "DRAGON": [
+  "POISON": [
    "Giratina"
   ],
   "DARK": [
@@ -309,7 +309,7 @@
   "FIRE": [
    "Giratina"
   ],
-  "POISON": [
+  "DRAGON": [
    "Giratina"
   ]
  },
@@ -375,12 +375,12 @@
    "Giratina": 153
   },
   "myspeed": {
-   "Toxtricity (Aevian Form)": 193,
-   "Furret": 183,
+   "Ninetales (Alolan Form)": 207,
    "Meowscarada": 226,
-   "Arcanine (Hisuian Form)": 183,
+   "Furret": 183,
+   "Toxtricity (Aevian Form)": 193,
    "Talonflame": 229,
-   "Ninetales (Alolan Form)": 207
+   "Arcanine (Hisuian Form)": 183
   },
   "sc": {
    "Giratina": []
@@ -408,12 +408,12 @@
     {
      "need": "move:LIGHTSCREEN/REFLECT/AURORAVEIL/PROTECT",
      "met_by": [
-      "Toxtricity (Aevian Form): Protect",
-      "Furret: Protect",
+      "Ninetales (Alolan Form): Aurora Veil",
       "Meowscarada: Protect",
-      "Arcanine (Hisuian Form): Protect",
+      "Furret: Protect",
+      "Toxtricity (Aevian Form): Protect",
       "Talonflame: Protect",
-      "Ninetales (Alolan Form): Aurora Veil"
+      "Arcanine (Hisuian Form): Protect"
      ]
     }
    ]
@@ -424,11 +424,12 @@
     {
      "need": "move:PROTECT",
      "met_by": [
-      "Toxtricity (Aevian Form): Protect",
-      "Furret: Protect",
+      "Ninetales (Alolan Form): Protect",
       "Meowscarada: Protect",
-      "Arcanine (Hisuian Form): Protect",
-      "Talonflame: Protect"
+      "Furret: Protect",
+      "Toxtricity (Aevian Form): Protect",
+      "Talonflame: Protect",
+      "Arcanine (Hisuian Form): Protect"
      ]
     }
    ]
@@ -450,23 +451,23 @@
    "core": false,
    "role": "Lead",
    "job": "Counter",
-   "name": "Toxtricity (Aevian Form)",
-   "tier": "S",
+   "name": "Ninetales (Alolan Form)",
+   "tier": "A",
    "types": [
-    "FIRE",
-    "POISON"
+    "ICE",
+    "FAIRY"
    ],
-   "sid": "TOXTRICITY",
-   "form": "2",
+   "sid": "NINETALES",
+   "form": "1",
    "lead": true,
    "where": "Party",
    "moves": [
-    "Torch Song",
-    "Boomburst",
-    "Sludge Bomb",
+    "Blizzard",
+    "Aurora Veil",
+    "Freeze-Dry",
     "Protect"
    ],
-   "ability": "PUNKROCK",
+   "ability": "SNOWWARNING",
    "take": [
     100
    ],
@@ -477,105 +478,36 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DRAGON": 1.0,
-    "DARK": 1.0,
-    "FIRE": 0.5,
-    "POISON": 0.5
+    "POISON": 2.0,
+    "DARK": 0.5,
+    "FIRE": 2.0,
+    "DRAGON": 0.0
    },
    "rm": [
-    1.0,
-    1.0,
     0.5,
-    0.5
+    0.0,
+    2.0,
+    2.0
    ],
    "off": [
-    0.0
+    2.0
    ],
    "answers": [],
    "why": [
     {
-     "move": "Torch Song",
-     "why": "Your best hit on Giratina; x1.3 on this field; STAB",
+     "move": "Blizzard",
+     "why": "Your best hit on Giratina; Super effective on Giratina; STAB; hits both foes",
      "flag": false
     },
     {
-     "move": "Boomburst",
-     "why": "x1.3 on this field; hits both foes; no effect on Giratina",
-     "flag": true
-    },
-    {
-     "move": "Sludge Bomb",
-     "why": "STAB",
-     "flag": true
-    },
-    {
-     "move": "Protect",
-     "why": "Scouts their move and stalls a turn",
-     "flag": false
-    }
-   ],
-   "warn": []
-  },
-  {
-   "core": false,
-   "role": "Mid game",
-   "job": "Counter",
-   "name": "Furret",
-   "tier": "C",
-   "types": [
-    "NORMAL"
-   ],
-   "sid": "FURRET",
-   "form": "0",
-   "lead": false,
-   "where": "Party",
-   "moves": [
-    "Follow Me",
-    "Baton Pass",
-    "Helping Hand",
-    "Protect"
-   ],
-   "ability": "FRISK",
-   "take": [
-    100
-   ],
-   "deal": [
-    0
-   ],
-   "worst": 100,
-   "worst_foe": "Giratina",
-   "safe": 0,
-   "mult": {
-    "DRAGON": 1.0,
-    "DARK": 1.0,
-    "FIRE": 1.0,
-    "POISON": 1.0
-   },
-   "rm": [
-    1.0,
-    1.0,
-    1.0,
-    1.0
-   ],
-   "off": [
-    0.0
-   ],
-   "answers": [],
-   "why": [
-    {
-     "move": "Follow Me",
+     "move": "Aurora Veil",
      "why": "Utility move",
      "flag": false
     },
     {
-     "move": "Baton Pass",
-     "why": "Utility move",
-     "flag": false
-    },
-    {
-     "move": "Helping Hand",
-     "why": "Partner's attack x1.5 (goes first, priority +5)",
-     "flag": false
+     "move": "Freeze-Dry",
+     "why": "Super effective on Giratina; STAB",
+     "flag": true
     },
     {
      "move": "Protect",
@@ -616,10 +548,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DRAGON": 1.0,
+    "POISON": 2.0,
     "DARK": 0.5,
     "FIRE": 2.0,
-    "POISON": 2.0
+    "DRAGON": 1.0
    },
    "rm": [
     0.5,
@@ -659,23 +591,22 @@
    "core": false,
    "role": "Mid game",
    "job": "Counter",
-   "name": "Arcanine (Hisuian Form)",
-   "tier": "A",
+   "name": "Furret",
+   "tier": "C",
    "types": [
-    "FIRE",
-    "ROCK"
+    "NORMAL"
    ],
-   "sid": "ARCANINE",
-   "form": "1",
+   "sid": "FURRET",
+   "form": "0",
    "lead": false,
    "where": "Party",
    "moves": [
-    "Flare Blitz",
-    "Head Smash",
-    "Extreme Speed",
+    "Follow Me",
+    "Baton Pass",
+    "Helping Hand",
     "Protect"
    ],
-   "ability": "ROCKHEAD",
+   "ability": "FRISK",
    "take": [
     100
    ],
@@ -686,15 +617,85 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DRAGON": 1.0,
+    "POISON": 1.0,
     "DARK": 1.0,
-    "FIRE": 0.25,
-    "POISON": 0.5
+    "FIRE": 1.0,
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
     1.0,
-    0.25,
+    1.0,
+    1.0
+   ],
+   "off": [
+    0.0
+   ],
+   "answers": [],
+   "why": [
+    {
+     "move": "Follow Me",
+     "why": "Utility move",
+     "flag": false
+    },
+    {
+     "move": "Baton Pass",
+     "why": "Utility move",
+     "flag": false
+    },
+    {
+     "move": "Helping Hand",
+     "why": "Partner's attack x1.5 (goes first, priority +5)",
+     "flag": false
+    },
+    {
+     "move": "Protect",
+     "why": "Scouts their move and stalls a turn",
+     "flag": false
+    }
+   ],
+   "warn": []
+  },
+  {
+   "core": false,
+   "role": "Mid game",
+   "job": "Counter",
+   "name": "Toxtricity (Aevian Form)",
+   "tier": "S",
+   "types": [
+    "FIRE",
+    "POISON"
+   ],
+   "sid": "TOXTRICITY",
+   "form": "2",
+   "lead": false,
+   "where": "Party",
+   "moves": [
+    "Torch Song",
+    "Boomburst",
+    "Sludge Bomb",
+    "Protect"
+   ],
+   "ability": "PUNKROCK",
+   "take": [
+    100
+   ],
+   "deal": [
+    0
+   ],
+   "worst": 100,
+   "worst_foe": "Giratina",
+   "safe": 0,
+   "mult": {
+    "POISON": 0.5,
+    "DARK": 1.0,
+    "FIRE": 0.5,
+    "DRAGON": 1.0
+   },
+   "rm": [
+    1.0,
+    1.0,
+    0.5,
     0.5
    ],
    "off": [
@@ -703,19 +704,19 @@
    "answers": [],
    "why": [
     {
-     "move": "Flare Blitz",
-     "why": "STAB",
+     "move": "Torch Song",
+     "why": "Your best hit on Giratina; x1.3 on this field; STAB",
+     "flag": false
+    },
+    {
+     "move": "Boomburst",
+     "why": "x1.3 on this field; hits both foes; no effect on Giratina",
      "flag": true
     },
     {
-     "move": "Head Smash",
-     "why": "Your best hit on Giratina; STAB",
-     "flag": false
-    },
-    {
-     "move": "Extreme Speed",
-     "why": "Priority +2: hits first (they outspeed it: Giratina); no effect on Giratina",
-     "flag": false
+     "move": "Sludge Bomb",
+     "why": "STAB",
+     "flag": true
     },
     {
      "move": "Protect",
@@ -756,10 +757,10 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DRAGON": 1.0,
+    "POISON": 1.0,
     "DARK": 1.0,
     "FIRE": 0.5,
-    "POISON": 1.0
+    "DRAGON": 1.0
    },
    "rm": [
     1.0,
@@ -799,23 +800,23 @@
    "core": false,
    "role": "Mid game",
    "job": "Counter",
-   "name": "Ninetales (Alolan Form)",
+   "name": "Arcanine (Hisuian Form)",
    "tier": "A",
    "types": [
-    "ICE",
-    "FAIRY"
+    "FIRE",
+    "ROCK"
    ],
-   "sid": "NINETALES",
+   "sid": "ARCANINE",
    "form": "1",
    "lead": false,
    "where": "Party",
    "moves": [
-    "Blizzard",
-    "Aurora Veil",
-    "Freeze-Dry",
-    "Ice Shard"
+    "Flare Blitz",
+    "Head Smash",
+    "Extreme Speed",
+    "Protect"
    ],
-   "ability": "SNOWWARNING",
+   "ability": "ROCKHEAD",
    "take": [
     100
    ],
@@ -826,40 +827,40 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DRAGON": 0.0,
-    "DARK": 0.5,
-    "FIRE": 2.0,
-    "POISON": 2.0
+    "POISON": 0.5,
+    "DARK": 1.0,
+    "FIRE": 0.25,
+    "DRAGON": 1.0
    },
    "rm": [
-    0.5,
-    0.0,
-    2.0,
-    2.0
+    1.0,
+    1.0,
+    0.25,
+    0.5
    ],
    "off": [
-    2.0
+    0.0
    ],
    "answers": [],
    "why": [
     {
-     "move": "Blizzard",
-     "why": "Your best hit on Giratina; Super effective on Giratina; STAB; hits both foes",
-     "flag": false
-    },
-    {
-     "move": "Aurora Veil",
-     "why": "Utility move",
-     "flag": false
-    },
-    {
-     "move": "Freeze-Dry",
-     "why": "Super effective on Giratina; STAB",
+     "move": "Flare Blitz",
+     "why": "STAB",
      "flag": true
     },
     {
-     "move": "Ice Shard",
-     "why": "Priority +1: hits first (they outspeed it: Giratina); Super effective on Giratina; STAB",
+     "move": "Head Smash",
+     "why": "Your best hit on Giratina; STAB",
+     "flag": false
+    },
+    {
+     "move": "Extreme Speed",
+     "why": "Priority +2: hits first (they outspeed it: Giratina); no effect on Giratina",
+     "flag": false
+    },
+    {
+     "move": "Protect",
+     "why": "Scouts their move and stalls a turn",
      "flag": false
     }
    ],
@@ -878,12 +879,12 @@
     "Alomomola"
    ],
    "out": [
-    "Toxtricity (Aevian Form)",
-    "Furret",
+    "Ninetales (Alolan Form)",
     "Meowscarada",
-    "Arcanine (Hisuian Form)",
+    "Furret",
+    "Toxtricity (Aevian Form)",
     "Talonflame",
-    "Ninetales (Alolan Form)"
+    "Arcanine (Hisuian Form)"
    ]
   },
   {
@@ -897,12 +898,12 @@
     "Alomomola"
    ],
    "out": [
-    "Toxtricity (Aevian Form)",
-    "Furret",
+    "Ninetales (Alolan Form)",
     "Meowscarada",
-    "Arcanine (Hisuian Form)",
+    "Furret",
+    "Toxtricity (Aevian Form)",
     "Talonflame",
-    "Ninetales (Alolan Form)"
+    "Arcanine (Hisuian Form)"
    ]
   },
   {
@@ -916,48 +917,28 @@
     "Alomomola"
    ],
    "out": [
-    "Toxtricity (Aevian Form)",
-    "Furret",
+    "Ninetales (Alolan Form)",
     "Meowscarada",
-    "Arcanine (Hisuian Form)",
+    "Furret",
+    "Toxtricity (Aevian Form)",
     "Talonflame",
-    "Ninetales (Alolan Form)"
+    "Arcanine (Hisuian Form)"
    ]
   }
  ],
  "swaps": {
-  "Toxtricity (Aevian Form)": [
+  "Ninetales (Alolan Form)": [
    {
-    "name": "Bombirdier",
+    "name": "Grimmsnarl",
     "gain": [
      "priority attack",
      "speed control"
     ],
-    "loss": [
-     "fits the team worse (both weak to Electric, both weak to Ice, both weak to Rock)"
-    ],
-    "tier": "B",
-    "sid": "BOMBIRDIER",
+    "loss": [],
+    "tier": "S",
+    "sid": "GRIMMSNARL",
     "form": "0",
-    "delta": 16.6,
-    "res": 1,
-    "se": 1,
-    "oneshot": [
-     "Giratina"
-    ]
-   },
-   {
-    "name": "Muk (Alolan Form)",
-    "gain": [
-     "speed control"
-    ],
-    "loss": [
-     "fits the team worse (both weak to Ground)"
-    ],
-    "tier": "A",
-    "sid": "MUK",
-    "form": "1",
-    "delta": 15.9,
+    "delta": 15.2,
     "res": 2,
     "se": 1,
     "oneshot": [
@@ -965,50 +946,15 @@
     ]
    },
    {
-    "name": "Slowking (Galarian Form)",
+    "name": "Dedenne",
     "gain": [
      "speed control"
     ],
     "loss": [],
-    "tier": "S",
-    "sid": "SLOWKING",
-    "form": "1",
-    "delta": 15.7,
-    "res": 1,
-    "se": 0,
-    "oneshot": [
-     "Giratina"
-    ]
-   }
-  ],
-  "Furret": [
-   {
-    "name": "Bombirdier",
-    "gain": [
-     "priority attack",
-     "speed control"
-    ],
-    "loss": [],
-    "tier": "B",
-    "sid": "BOMBIRDIER",
+    "tier": "D",
+    "sid": "DEDENNE",
     "form": "0",
-    "delta": 17.0,
-    "res": 1,
-    "se": 1,
-    "oneshot": [
-     "Giratina"
-    ]
-   },
-   {
-    "name": "Muk (Alolan Form)",
-    "gain": [
-     "speed control"
-    ],
-    "loss": [],
-    "tier": "A",
-    "sid": "MUK",
-    "form": "1",
-    "delta": 16.2,
+    "delta": 13.6,
     "res": 2,
     "se": 1,
     "oneshot": [
@@ -1016,17 +962,17 @@
     ]
    },
    {
-    "name": "Slowking (Galarian Form)",
+    "name": "Mawile",
     "gain": [
      "speed control"
     ],
     "loss": [],
-    "tier": "S",
-    "sid": "SLOWKING",
-    "form": "1",
-    "delta": 16.1,
-    "res": 1,
-    "se": 0,
+    "tier": "C",
+    "sid": "MAWILE",
+    "form": "0",
+    "delta": 12.4,
+    "res": 3,
+    "se": 1,
     "oneshot": [
      "Giratina"
     ]
@@ -1084,10 +1030,62 @@
     ]
    }
   ],
-  "Arcanine (Hisuian Form)": [
+  "Furret": [
    {
     "name": "Bombirdier",
     "gain": [
+     "priority attack",
+     "speed control"
+    ],
+    "loss": [],
+    "tier": "B",
+    "sid": "BOMBIRDIER",
+    "form": "0",
+    "delta": 17.0,
+    "res": 1,
+    "se": 1,
+    "oneshot": [
+     "Giratina"
+    ]
+   },
+   {
+    "name": "Muk (Alolan Form)",
+    "gain": [
+     "speed control"
+    ],
+    "loss": [],
+    "tier": "A",
+    "sid": "MUK",
+    "form": "1",
+    "delta": 16.2,
+    "res": 2,
+    "se": 1,
+    "oneshot": [
+     "Giratina"
+    ]
+   },
+   {
+    "name": "Slowking (Galarian Form)",
+    "gain": [
+     "speed control"
+    ],
+    "loss": [],
+    "tier": "S",
+    "sid": "SLOWKING",
+    "form": "1",
+    "delta": 16.1,
+    "res": 1,
+    "se": 0,
+    "oneshot": [
+     "Giratina"
+    ]
+   }
+  ],
+  "Toxtricity (Aevian Form)": [
+   {
+    "name": "Bombirdier",
+    "gain": [
+     "priority attack",
      "speed control"
     ],
     "loss": [
@@ -1096,7 +1094,7 @@
     "tier": "B",
     "sid": "BOMBIRDIER",
     "form": "0",
-    "delta": 14.0,
+    "delta": 16.6,
     "res": 1,
     "se": 1,
     "oneshot": [
@@ -1104,15 +1102,17 @@
     ]
    },
    {
-    "name": "Skuntank",
+    "name": "Muk (Alolan Form)",
     "gain": [
      "speed control"
     ],
-    "loss": [],
-    "tier": "C",
-    "sid": "SKUNTANK",
-    "form": "0",
-    "delta": 8.5,
+    "loss": [
+     "fits the team worse (both weak to Ground)"
+    ],
+    "tier": "A",
+    "sid": "MUK",
+    "form": "1",
+    "delta": 15.9,
     "res": 2,
     "se": 1,
     "oneshot": [
@@ -1120,18 +1120,17 @@
     ]
    },
    {
-    "name": "Banette",
+    "name": "Slowking (Galarian Form)",
     "gain": [
-     "uses the field more",
      "speed control"
     ],
     "loss": [],
-    "tier": "D",
-    "sid": "BANETTE",
-    "form": "0",
-    "delta": 8.5,
+    "tier": "S",
+    "sid": "SLOWKING",
+    "form": "1",
+    "delta": 15.7,
     "res": 1,
-    "se": 1,
+    "se": 0,
     "oneshot": [
      "Giratina"
     ]
@@ -1192,51 +1191,53 @@
     ]
    }
   ],
-  "Ninetales (Alolan Form)": [
+  "Arcanine (Hisuian Form)": [
    {
-    "name": "Grimmsnarl",
+    "name": "Bombirdier",
     "gain": [
-     "priority attack",
      "speed control"
     ],
-    "loss": [],
-    "tier": "S",
-    "sid": "GRIMMSNARL",
+    "loss": [
+     "fits the team worse (both weak to Electric, both weak to Ice, both weak to Rock)"
+    ],
+    "tier": "B",
+    "sid": "BOMBIRDIER",
     "form": "0",
-    "delta": 15.2,
-    "res": 2,
+    "delta": 14.0,
+    "res": 1,
     "se": 1,
     "oneshot": [
      "Giratina"
     ]
    },
    {
-    "name": "Dedenne",
-    "gain": [
-     "speed control"
-    ],
-    "loss": [],
-    "tier": "D",
-    "sid": "DEDENNE",
-    "form": "0",
-    "delta": 13.6,
-    "res": 2,
-    "se": 1,
-    "oneshot": [
-     "Giratina"
-    ]
-   },
-   {
-    "name": "Mawile",
+    "name": "Skuntank",
     "gain": [
      "speed control"
     ],
     "loss": [],
     "tier": "C",
-    "sid": "MAWILE",
+    "sid": "SKUNTANK",
     "form": "0",
-    "delta": 12.4,
-    "res": 3,
+    "delta": 8.5,
+    "res": 2,
+    "se": 1,
+    "oneshot": [
+     "Giratina"
+    ]
+   },
+   {
+    "name": "Banette",
+    "gain": [
+     "uses the field more",
+     "speed control"
+    ],
+    "loss": [],
+    "tier": "D",
+    "sid": "BANETTE",
+    "form": "0",
+    "delta": 8.5,
+    "res": 1,
     "se": 1,
     "oneshot": [
      "Giratina"
@@ -7855,11 +7856,7 @@
   "no_se": [],
   "one_shot": [
    [
-    "Toxtricity (Aevian Form)",
-    "Giratina"
-   ],
-   [
-    "Furret",
+    "Ninetales (Alolan Form)",
     "Giratina"
    ],
    [
@@ -7867,7 +7864,11 @@
     "Giratina"
    ],
    [
-    "Arcanine (Hisuian Form)",
+    "Furret",
+    "Giratina"
+   ],
+   [
+    "Toxtricity (Aevian Form)",
     "Giratina"
    ],
    [
@@ -7875,7 +7876,7 @@
     "Giratina"
    ],
    [
-    "Ninetales (Alolan Form)",
+    "Arcanine (Hisuian Form)",
     "Giratina"
    ]
   ],
@@ -7886,21 +7887,14 @@
  "plan": "keep",
  "foe_rod": [],
  "locked_core": [
-  "Toxtricity (Aevian Form)",
-  "Furret",
+  "Ninetales (Alolan Form)",
   "Meowscarada",
-  "Arcanine (Hisuian Form)",
+  "Furret",
+  "Toxtricity (Aevian Form)",
   "Talonflame",
-  "Ninetales (Alolan Form)"
+  "Arcanine (Hisuian Form)"
  ],
- "speed_fix": {
-  "member": "Ninetales (Alolan Form)",
-  "move": "Ice Shard",
-  "replaces": "Protect",
-  "on": [
-   "Giratina"
-  ]
- },
+ "speed_fix": null,
  "hype_hi": 1.0,
  "field_notes": [
   {
@@ -8128,16 +8122,16 @@
   }
  ],
  "six_stats": {
-  "Toxtricity (Aevian Form)": {
+  "Ninetales (Alolan Form)": {
    "stats": {
-    "HP": 193,
-    "Atk": 109,
-    "Def": 116,
-    "SpA": 235,
-    "SpD": 116,
-    "Spe": 193
+    "HP": 190,
+    "Atk": 100,
+    "Def": 122,
+    "SpA": 188,
+    "SpD": 155,
+    "Spe": 207
    },
-   "spe_field": 193
+   "spe_field": 207
   },
   "Meowscarada": {
    "stats": {
@@ -8150,16 +8144,16 @@
    },
    "spe_field": 226
   },
-  "Arcanine (Hisuian Form)": {
+  "Toxtricity (Aevian Form)": {
    "stats": {
-    "HP": 219,
-    "Atk": 236,
-    "Def": 129,
-    "SpA": 133,
-    "SpD": 129,
-    "Spe": 183
+    "HP": 193,
+    "Atk": 109,
+    "Def": 116,
+    "SpA": 235,
+    "SpD": 116,
+    "Spe": 193
    },
-   "spe_field": 183
+   "spe_field": 193
   },
   "Talonflame": {
    "stats": {
@@ -8172,16 +8166,16 @@
    },
    "spe_field": 229
   },
-  "Ninetales (Alolan Form)": {
+  "Arcanine (Hisuian Form)": {
    "stats": {
-    "HP": 190,
-    "Atk": 100,
-    "Def": 122,
-    "SpA": 188,
-    "SpD": 155,
-    "Spe": 207
+    "HP": 219,
+    "Atk": 236,
+    "Def": 129,
+    "SpA": 133,
+    "SpD": 129,
+    "Spe": 183
    },
-   "spe_field": 207
+   "spe_field": 183
   }
  },
  "field_key": "DARKCRYSTALCAVERN",

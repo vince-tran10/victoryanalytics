@@ -96,6 +96,21 @@ EVOLVE_FIRST = {}
 FIGHT = os.environ.get('FIGHT', '')
 _ST = json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[3])), 'state.json')))
 CAP = int(_ST.get('cap', 55)); CHAPTER = int(_ST.get('chapter', 8))
+# v2.1 (29 Nov Vincent): locked-build lookups available from the top so all generators can defer to state.locked_builds
+_LOCKED_BUILDS = (_ST.get('locked_builds') or {})
+_BLOCKLIST = set(_ST.get('blocklist') or [])
+_OVF_FORCE = set(_ST.get('overflow_force') or [])
+_BUILD_FOR = set(_ST.get('build_cards_for') or [])
+_LOCKED = set(_ST.get('locked_core') or _ST.get('party_order') or [])
+_BD = set(_ST.get('build_done') or [])
+try:
+    _ROWS = {r['owned_as']: r for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[3])), 'tier_all.json')))['rows'] if r.get('owned_as')}
+except Exception:
+    _ROWS = {}
+def _is_locked_species(sp):
+    r = _ROWS.get(sp) or {}
+    nm = r.get('name') or sp
+    return nm in _LOCKED_BUILDS or sp in _LOCKED_BUILDS or nm in _BD or sp in _BD or nm in _LOCKED or sp in _LOCKED
 COUNTERS = {'groudon': dict(title='Groudon', note='Boss · Deep Earth · Drought sun · 1 shield', six=[
     ('Glalie-Aevian', 'Grassy Surge', 'Adamant', '252 HP / 252 Atk / 4 SpD', 'Focus Sash', ['Grassy Glide', 'Wood Hammer', 'Rock Slide', 'Protect'], 'Lead: Grassy Terrain halves Earthquake'),
     ('Musharna-Aevian', 'Tough Claws', 'Adamant', '252 HP / 252 Atk / 4 SpD', 'Focus Sash', ['Play Rough', 'Throat Chop', 'Glare', 'Protect'], 'Glare it (paralysis)'),
@@ -525,6 +540,10 @@ for d in sorted((d for d in cur if d['box'] != 'Overflow' and d['species'] in UP
     if natg: _fx.append(f"Nature: {d.get('nature')} → {u['nature']} (mint)")
     if abg: _fx.append(f"Ability: {d.get('ability')} → {u['ability']} (Ability Capsule)")
     if u.get('later'): _fx.append('Later: ' + u['later'])
+    # v2.1 (29 Nov Vincent): locked-build party members get only level / evolve / teach-locked-move lines; no mints or EV changes
+    _lb_moves = set(((_LOCKED_BUILDS.get((_ROWS.get(d['species']) or {}).get('name') or d['species']) or {}).get('moves') or []))
+    if _is_locked_species(d['species']):
+        _fx = [x for x in _fx if x.startswith(('Lv ', 'Evolve', 'De-evolve')) or (x.startswith('Teach ') and x.split('Teach ', 1)[1].split(' (')[0] in _lb_moves)]
     PROFILE.setdefault((d['species'], d['n'], d['box']), []).extend(_fx)
     up_cards.append(f'''<li class="mon up{" isparty" if d["box"] == "Party" else ""}"><div class="mtop"><strong>{E(d["species"])}</strong>{status}</div>
 <div class="chips">{chips(d["types"] or "")}<span class="lv">Lv {d["level"]}</span>{'<span class="b party">Party</span>' if d["box"] == "Party" else ''}</div>
@@ -545,11 +564,13 @@ for d in sorted((d for d in cur if d['box'] == 'Active' and d.get('score') is no
     key, nats = ('Atk', PHYS_NAT) if phys else ('SpA', SPEC_NAT)
     want_nat = nat_pick(d, phys)
     fx = []
-    if (d.get('evs') or {}).get(key, 0) < 100:
+    # v2.1 (29 Nov Vincent): locked-build party members: skip all mint/EV/Ability lines (handled by state.locked_builds)
+    _locked_here = _is_locked_species(d['species'])
+    if (d.get('evs') or {}).get(key, 0) < 100 and not _locked_here:
         fx.append(f"EVs: {ev_pick(d, key)} (now {' / '.join(f'{v} {k}' for k, v in (d.get('evs') or {}).items() if v >= 100) or 'none'})")
-    if d.get('nature') not in nats:
+    if d.get('nature') not in nats and not _locked_here:
         fx.append(f"Nature: {d.get('nature')} → {want_nat} (mint)")
-    if d.get('capsule') and d['capsule'][0].replace(' ', '').lower() != (d.get('ability') or '').replace(' ', '').lower():
+    if d.get('capsule') and d['capsule'][0].replace(' ', '').lower() != (d.get('ability') or '').replace(' ', '').lower() and not _locked_here:
         fx.append(f"Ability: {d.get('ability')} → {d['capsule'][0]} (Ability Capsule)")
     if not (PROTECT_LIKE & set(d['moves'])) and d['species'] not in up_names and d['species'] not in NO_PROTECT:
         KEEP = {'Swords Dance', 'Dragon Dance', 'Nasty Plot', 'Calm Mind', 'Bulk Up', 'Quiver Dance', 'Shell Smash', 'Glare', 'Spore',
@@ -784,6 +805,16 @@ for d in cur:
     _nm2 = (_ROWS.get(d['species']) or {}).get('name') or d['species']
     if _nm2 in _BLOCKLIST or d['species'] in _BLOCKLIST or _nm2 in _OVF_FORCE or d['species'] in _OVF_FORCE:
         spec = False
+    # v2.1 (29 Nov Vincent): skip-promote list by export # (e.g. #229 Magnemite)
+    if d['n'] in set(_ST.get('skip_promote_n') or []):
+        spec = False
+        ACTIONS[d['n']] = 'Move to Overflow'
+        _to_ovf.append(f"{d['species']} (#{d['n']})"); continue
+    # v2.1 (29 Nov Vincent): dedup Inkay / etc. — keep the first, demote the rest
+    if d['n'] in set(_ST.get('dedup_overflow_n') or []):
+        spec = False
+        ACTIONS[d['n']] = 'Move to Overflow'
+        _to_ovf.append(f"{d['species']} (#{d['n']})"); continue
     ok = spec or (d['score'] is not None and d['score'] >= 0.53 and d['final'] not in _have and _nm2 not in _BLOCKLIST and _nm2 not in _OVF_FORCE)
     ACTIONS[d['n']] = ('Move to Active (' + SPECIALISTS[d['species']] + ')') if spec else ('Move to Active' if ok else 'Move to Overflow')
     if ok and d.get('attacks'):
