@@ -472,16 +472,18 @@ for _name, _n, _sid, _sslot, _sname, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
                   '<ul class="pcm-mv">' + ''.join(f'<li>{E(x)}</li>' for x in _mvs) + '</ul>'
                   f'<div class="pcm-why">{E(_why)}</div></li>')
 # v7.6 (29 Nov Vincent): Team tab order = 1) Your team (open) → 2) Your swaps (open, same style) → 3) everything else collapsed
-_RPC_BLOCK = ('<article class="plc"><h3>Your swaps</h3>'
-              '<div class="pmuted">Pull from Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
-              f'<ul class="ctrl pcg">{_rpc_html}</ul></article>')
+_RPC_BLOCK = (f'<article class="plc"><h3>Your swaps</h3><ul class="ctrl pcg">{_rpc_html}</ul></article>')
 # Extract "Your team" open-article and lift it to the very top, then put Your swaps right under it
 import re as _re_lift
 _m_yt = _re_lift.search(r'<article class="plc"><h3>Your team</h3>.*?</article>', HB, _re_lift.S)
 _yt_block = _m_yt.group(0) if _m_yt else ''
 if _yt_block:
     HB = HB.replace(_yt_block, '')
-HB = _yt_block + _RPC_BLOCK + HB
+# v7.7 (29 Nov Vincent): the rest of HB (fight header + Field and plan + Win-condition script + Boss bars + Matchups) is one upcoming-fight group;
+# wrap it all in a single collapsed <details> titled with the trainer name
+_fight_title = E(P.get('trainer') or TITLE.get(P.get('fight') or '', (P.get('fight') or '').title()))
+_fight_wrap = f'<details class="plc fight-wrap"><summary><h3 style="display:inline">Next fight · {_fight_title}</h3></summary><div class="pgrid">{HB}</div></details>'
+HB = _yt_block + _RPC_BLOCK + _fight_wrap
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
 _BENCH_PROFILES = {
@@ -513,13 +515,8 @@ for n in _bench:
              f'<div class="pans">{E(p["note"])}</div></article>')
 # v7 (29 Nov Vincent): the Bench cards live inside the To do tab as section 2) Non-Active / Box Prep (tabs.py folds sbench under To do).
 # No standalone 'Bench prep' tab or header exists elsewhere.
-_lh_note = _ST2.get('link_heart_note') or ''
-# v7.4 (29 Nov Vincent): Link Heart audit + the 'build these at your own pace' blurb are both collapsible
-_note_h = f'<details class="plc"><summary><h3 style="display:inline">Link Heart &amp; Purified Shadow audit</h3></summary><div class="pans">{E(_lh_note)}</div></details>' if _lh_note else ''
-_blurb_h = '<details class="plc"><summary><h3 style="display:inline">When to build these</h3></summary><div class="pans">Build these at your own pace between chapters — never on the pre-boss To do. Each card below is a full ideal build (evolution line, ability + capsule, nature, EVs, item, moves).</div></details>'
-bench_sec = (f'<section aria-labelledby="sbench">\n  <h2 id="sbench">2) Non-Active / Box Prep (optional between chapters)</h2>'
-             f'{_blurb_h}'
-             f'<div class="pgrid">{_bh2}{_note_h}</div>\n</section>\n') if (_bh2 or _note_h) else ''
+# v7.7 (29 Nov Vincent): Bench prep + Link Heart audit + When-to-build section REMOVED entirely from To do
+bench_sec = ''
 # 25 Nov (Vincent): the old 'Checks' view (core / flex / mindset) is removed: the Builder's six is the one plan
 page = open(OUT, encoding='utf-8').read()
 page = re.sub(r'<section aria-labelledby="splan">.*?</section>\s*', '', page, flags=re.S)
