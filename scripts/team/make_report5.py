@@ -1048,7 +1048,7 @@ if _grp_box:
     todo_html += '<h3 class="tsplit">2) Non-Active / Box Prep (Optional Between Chapters)</h3>' + _render_todo(_grp_box)
     _lh = _ST.get('link_heart_note') or ''
     if _lh:
-        todo_html += f'<div class="tgroup pcard tgroup-note"><h3>Link Heart &amp; Purified Shadow audit</h3><p class="p-mid">{E(_lh)}</p></div>'
+        todo_html += f'<details class="tgroup pcard tgroup-note"><summary><h3 style="display:inline">Link Heart &amp; Purified Shadow audit</h3></summary><p class="p-mid">{E(_lh)}</p></details>'
 N_PROFILE = len(_cards)
 
 # ---------------------------------------------------------------- 4) hidden metadata
