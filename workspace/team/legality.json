@@ -1,5 +1,13 @@
 {
- "evo": [],
+ "evo": [
+  {
+   "name": "Alakazam",
+   "where": "#471",
+   "level": 65,
+   "step": "Kadabra -> Alakazam",
+   "why": "trade evolution: your Link Hearts go to S / A tier only (Slowking)"
+  }
+ ],
  "moves": [
   {
    "name": "Abra",
@@ -13,87 +21,77 @@
   },
   {
    "name": "Blipbug",
-   "where": "#41",
+   "where": "#39",
    "move": "Expanding Force"
   },
   {
    "name": "Bulbasaur",
-   "where": "#51",
+   "where": "#49",
    "move": "Amnesia"
   },
   {
    "name": "Buneary",
-   "where": "#52",
+   "where": "#50",
    "move": "Cosmic Power"
   },
   {
    "name": "Buneary",
-   "where": "#53",
+   "where": "#51",
    "move": "Cosmic Power"
   },
   {
-   "name": "Cacturne",
-   "where": "#55",
-   "move": "Fake Out"
-  },
-  {
-   "name": "Cacturne",
-   "where": "#55",
-   "move": "Obstruct"
-  },
-  {
    "name": "Charcadet",
-   "where": "#67",
+   "where": "#65",
    "move": "Swords Dance"
   },
   {
    "name": "Charcadet",
-   "where": "#67",
+   "where": "#65",
    "move": "Shadow Claw"
   },
   {
    "name": "Charcadet",
-   "where": "#67",
+   "where": "#65",
    "move": "Bitter Blade"
   },
   {
    "name": "Charcadet",
-   "where": "#68",
+   "where": "#66",
    "move": "Flamethrower"
   },
   {
    "name": "Charcadet",
-   "where": "#68",
+   "where": "#66",
    "move": "Psyshock"
   },
   {
    "name": "Charcadet",
-   "where": "#68",
+   "where": "#66",
    "move": "Calm Mind"
   },
   {
    "name": "Claydol",
-   "where": "#78",
+   "where": "#77",
    "move": "Steel Beam"
   },
   {
    "name": "Claydol",
-   "where": "#78",
+   "where": "#77",
    "move": "Flamethrower"
   },
   {
    "name": "Claydol",
-   "where": "#78",
+   "where": "#77",
    "move": "Rock Blast"
   },
   {
    "name": "Corsola",
-   "where": "#85",
+   "where": "#83",
    "move": "Throat Chop"
   },
   {
    "name": "Crabominable",
-   "where": "#86",
+   "where": "#84",
    "move": "Crabhammer"
   },
   {
@@ -127,11 +125,6 @@
    "move": "Icy Wind"
   },
   {
-   "name": "Flamigo",
-   "where": "#141",
-   "move": "U-turn"
-  },
-  {
    "name": "Glalie",
    "where": "#156",
    "move": "Stealth Rock"
@@ -148,43 +141,28 @@
   },
   {
    "name": "Jynx",
-   "where": "#190",
+   "where": "#194",
    "move": "Nasty Plot"
   },
   {
    "name": "Karrablast",
-   "where": "#195",
+   "where": "#197",
    "move": "Iron Head"
   },
   {
    "name": "Lumineon",
-   "where": "#219",
+   "where": "#221",
    "move": "Quiver Dance"
   },
   {
    "name": "Lumineon",
-   "where": "#219",
+   "where": "#221",
    "move": "Headbutt"
   },
   {
    "name": "Manectric",
-   "where": "#232",
-   "move": "Mat Block"
-  },
-  {
-   "name": "Manectric",
-   "where": "#232",
-   "move": "Frost Breath"
-  },
-  {
-   "name": "Manectric",
-   "where": "#232",
-   "move": "Volt Switch"
-  },
-  {
-   "name": "Manectric",
    "where": "#233",
-   "move": "Volt Switch"
+   "move": "Mat Block"
   },
   {
    "name": "Manectric",
@@ -194,7 +172,7 @@
   {
    "name": "Manectric",
    "where": "#233",
-   "move": "Mat Block"
+   "move": "Volt Switch"
   },
   {
    "name": "Maractus",
@@ -233,27 +211,27 @@
   },
   {
    "name": "Persian",
-   "where": "#297",
+   "where": "#299",
    "move": "Tail Slap"
   },
   {
    "name": "Persian",
-   "where": "#297",
+   "where": "#299",
    "move": "Destiny Bond"
   },
   {
    "name": "Persian",
-   "where": "#297",
+   "where": "#299",
    "move": "Glare"
   },
   {
    "name": "Pidove",
-   "where": "#304",
+   "where": "#305",
    "move": "Hone Claws"
   },
   {
    "name": "Pidove",
-   "where": "#304",
+   "where": "#305",
    "move": "Dual Wingbeat"
   },
   {
@@ -263,23 +241,18 @@
   },
   {
    "name": "Purugly",
-   "where": "#318",
+   "where": "#320",
    "move": "Thrash"
   },
   {
    "name": "Purugly",
-   "where": "#318",
+   "where": "#320",
    "move": "Swords Dance"
   },
   {
    "name": "Purugly",
-   "where": "#318",
-   "move": "Earthquake"
-  },
-  {
-   "name": "Pyukumuku",
    "where": "#320",
-   "move": "Block"
+   "move": "Earthquake"
   },
   {
    "name": "Pyukumuku",
@@ -287,18 +260,23 @@
    "move": "Block"
   },
   {
-   "name": "Quagsire",
+   "name": "Pyukumuku",
    "where": "#322",
+   "move": "Block"
+  },
+  {
+   "name": "Quagsire",
+   "where": "#323",
    "move": "Lava Plume"
   },
   {
    "name": "Rapidash",
-   "where": "#325",
+   "where": "#326",
    "move": "Fell Stinger"
   },
   {
    "name": "Rapidash",
-   "where": "#325",
+   "where": "#326",
    "move": "High Horsepower"
   },
   {
@@ -333,68 +311,123 @@
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#438",
+   "where": "#440",
    "move": "Roost"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#438",
+   "where": "#440",
    "move": "Magic Powder"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#438",
+   "where": "#440",
    "move": "Psychic"
   },
   {
    "name": "Vivillon Butterfly of Fate",
-   "where": "#438",
+   "where": "#440",
    "move": "Destiny Bond"
   },
   {
    "name": "Vulpix",
-   "where": "#442",
+   "where": "#444",
    "move": "Heat Wave"
   },
   {
    "name": "Wiglett",
-   "where": "#450",
+   "where": "#452",
    "move": "Endure"
   },
   {
    "name": "Wooper-Paldea",
-   "where": "#455",
+   "where": "#457",
    "move": "Earth Power"
   },
   {
+   "name": "Alakazam",
+   "where": "#471",
+   "move": "Dazzling Gleam"
+  },
+  {
    "name": "Arcanine",
-   "where": "#485",
+   "where": "#475",
    "move": "Close Combat"
   },
   {
+   "name": "Cacturne",
+   "where": "#479",
+   "move": "Fake Out"
+  },
+  {
+   "name": "Cacturne",
+   "where": "#479",
+   "move": "Obstruct"
+  },
+  {
+   "name": "Clodsire",
+   "where": "#482",
+   "move": "Stomping Tantrum"
+  },
+  {
    "name": "Crawdaunt",
-   "where": "#492",
+   "where": "#483",
    "move": "Dragon Dance"
   },
   {
+   "name": "Farigiraf",
+   "where": "#489",
+   "move": "Hyper Voice"
+  },
+  {
+   "name": "Flamigo",
+   "where": "#490",
+   "move": "Close Combat"
+  },
+  {
    "name": "Froslass-Aevian",
-   "where": "#499",
+   "where": "#492",
    "move": "Water Spout"
   },
   {
    "name": "Gastrodon",
-   "where": "#502",
+   "where": "#496",
    "move": "Scald"
   },
   {
-   "name": "Gastrodon",
-   "where": "#502",
-   "move": "Ice Beam"
+   "name": "Manectric",
+   "where": "#507",
+   "move": "Volt Switch"
+  },
+  {
+   "name": "Manectric",
+   "where": "#507",
+   "move": "Frost Breath"
+  },
+  {
+   "name": "Manectric",
+   "where": "#507",
+   "move": "Mat Block"
   },
   {
    "name": "Mismagius-Aevian",
-   "where": "#510",
+   "where": "#509",
    "move": "Confuse Ray"
+  },
+  {
+   "name": "Phione",
+   "where": "#514",
+   "move": "Scald"
+  },
+  {
+   "name": "Phione",
+   "where": "#514",
+   "move": "Take Heart"
+  },
+  {
+   "name": "Slowking",
+   "where": "#523",
+   "move": "Scald"
   },
   {
    "name": "Slowking-Galar",
@@ -403,30 +436,39 @@
   },
   {
    "name": "Sylveon",
-   "where": "#527",
+   "where": "#528",
    "move": "Hyper Voice"
   },
   {
    "name": "Sylveon",
-   "where": "#527",
+   "where": "#528",
    "move": "Mystical Fire"
   },
   {
    "name": "Sylveon",
-   "where": "#527",
+   "where": "#528",
    "move": "Psyshock"
   },
   {
    "name": "Torterra",
-   "where": "#529",
-   "move": "Heavy Slam"
+   "where": "#530",
+   "move": "Rock Slide"
   },
   {
    "name": "Zoroark-Hisui",
-   "where": "#538",
+   "where": "#537",
    "move": "Hyper Voice"
   }
  ],
- "devolve": [],
+ "devolve": [
+  {
+   "dump": 471,
+   "name": "Alakazam",
+   "to_sid": "KADABRA",
+   "to_form": "0",
+   "to_name": "Kadabra",
+   "why": "trade evolution: your Link Hearts go to S / A tier only (Slowking)"
+  }
+ ],
  "bad_items": []
 }

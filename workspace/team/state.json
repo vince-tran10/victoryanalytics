@@ -1,12 +1,12 @@
 {
  "_doc": "Read/written by scripts/team/update.py. Edit by hand only to change the six or its moves.",
- "export": "party_and_boxes_2026-11-28_2035.txt",
- "export_label": "28 Nov 20:35",
- "active_start": 469,
+ "export": "party_and_boxes_2026-11-29_1507.txt",
+ "export_label": "29 Nov 15:07",
+ "active_start": 471,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 453,
- "run": 467,
- "final": 471,
+ "roster": 454,
+ "run": 468,
+ "final": 472,
  "done": [
   "aelita",
   "amanda",
@@ -359,7 +359,9 @@
    "453:404",
    "459:407",
    "470@403=Beartic:418",
-   "499@416=Parasect-Aevian:430"
+   "499@416=Parasect-Aevian:430",
+   "537@471=Alakazam:471",
+   "537@471=Alakazam:471"
   ],
   "STAGING_AT": [
    "453:393-403",
@@ -1522,5 +1524,6 @@
  "community_clean": true,
  "force_actions": {
   "475": "Move to Active (evolve into Farigiraf)"
- }
+ },
+ "freeze_active_builds": true
 }

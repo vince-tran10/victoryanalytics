@@ -1309,12 +1309,9 @@ DEXJS = r'''<script id="dex-js">
       + '<div class="ds-sub">'+d.ty.map(function(t){return t[0]+t.slice(1).toLowerCase();}).join('/')+'</div>'
       + (d.m ? '<div class="ds-sub">'+esc(d.m)+'</div>' : '') + '</div></div><div class="ds-stats">'+st+'</div>'
 
-      + '<div class="ds-sec">Why '+d.t+' tier</div><ul class="ds-b ds-why">'+d.why.map(function(w){ return '<li>'+esc(w)+'</li>'; }).join('')+'</ul>'
+      + '<div class="ds-sec">Chapter 10 role &amp; tier rationale</div><ul class="ds-b ds-why">'+d.why.map(function(w){ return '<li>'+esc(w)+'</li>'; }).join('')+'</ul>'
       + ((d.pc && d.pc.length) ? '<div class="ds-sec">What players say</div><ul class="ds-b ds-pc">'+d.pc.map(function(p){ return '<li class="'+(p[0]>0?'pc-up':p[0]<0?'pc-dn':'pc-nt')+'"><b>'+(p[0]>0?'▲':p[0]<0?'▼':'•')+'</b> '+esc(p[1])+'</li>'; }).join('')+'</ul>' : '')
-      + '<div class="ds-sec">'+esc(d.src)+'</div><ul class="ds-b">'+row('Ability',d.a,'a')+(d.n?row('Nature',d.n,'n'):'')+(d.e?row('EVs',d.e,'e'):'')+(d.it?row('Item',d.it,'it'):'')
-      + d.mv.map(function(m,i){ var yv=(d.y&&d.y.mv)||[]; var mine=yv.indexOf(m)<0 && ((d.y&&d.y.mv)!==undefined); return '<li>Move '+(i+1)+': '+esc(m)+'</li>'; }).join('')
-      + ((d.y&&d.y.mv&&d.y.mv.length)?'<li class="ds-diff">Replace yours: '+d.y.mv.map(esc).join(', ')+'</li>':'')+'</ul>'
-      ;
+      ;   // v8 (29 Nov Vincent): Ideal Build section removed — Chapter 10 role & tier rationale replaces it
     last = document.activeElement; sheet.hidden = false; sheet.querySelector('.sheet-x').focus();
   }
   function close(){ sheet.hidden = true; if (last) last.focus(); }

@@ -1,0 +1,247 @@
+[
+ {
+  "dump": 471,
+  "owned": "Kadabra",
+  "level": 65,
+  "now_ability": "Magic Guard",
+  "now_moves": [
+   "Dazzling Gleam",
+   "Protect",
+   "Psychic",
+   "Shadow Ball"
+  ],
+  "final": "Kadabra",
+  "evolve": "",
+  "gate": "",
+  "types": "Psychic",
+  "score": 0.294,
+  "tier": "D",
+  "ability": "Magic Guard",
+  "capsule": false,
+  "nature": "Modest",
+  "evs": {
+   "SpA": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Psychic",
+   "Dazzling Gleam",
+   "Signal Beam",
+   "Protect"
+  ],
+  "move_src": {
+   "Psychic": "known",
+   "Dazzling Gleam": "known",
+   "Signal Beam": "known",
+   "Protect": "known"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.57,
+   "danni": 0.64,
+   "troye": 0.27,
+   "zena": 0.4,
+   "marcie": 0.67,
+   "clown": -0.08,
+   "flora": 0.25,
+   "florin": 0.32
+  }
+ },
+ {
+  "dump": 489,
+  "owned": "Farigiraf",
+  "level": 65,
+  "now_ability": "Armor Tail",
+  "now_moves": [
+   "Twin Beam",
+   "Hyper Voice",
+   "Trick Room",
+   "Protect"
+  ],
+  "final": "Farigiraf",
+  "evolve": "",
+  "gate": "",
+  "types": "Normal/Psychic",
+  "score": 0.642,
+  "tier": "A",
+  "ability": "Armor Tail",
+  "capsule": false,
+  "nature": "Modest",
+  "evs": {
+   "SpA": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Psychic",
+   "Magma Drift",
+   "Signal Beam",
+   "Protect"
+  ],
+  "move_src": {
+   "Psychic": "Lv 50",
+   "Magma Drift": "TM110",
+   "Signal Beam": "known",
+   "Protect": "known"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.93,
+   "danni": 1.14,
+   "troye": 0.8,
+   "zena": 0.68,
+   "marcie": 0.88,
+   "clown": 0.18,
+   "flora": 0.6,
+   "florin": 0.73
+  }
+ },
+ {
+  "dump": 500,
+  "owned": "Grimmsnarl",
+  "level": 65,
+  "now_ability": "Prankster",
+  "now_moves": [
+   "Spirit Break",
+   "Protect",
+   "Sucker Punch",
+   "Play Rough"
+  ],
+  "final": "Grimmsnarl",
+  "evolve": "",
+  "gate": "",
+  "types": "Dark/Fairy",
+  "score": 0.626,
+  "tier": "A",
+  "ability": "Prankster",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Spirit Break",
+   "Play Rough",
+   "False Surrender",
+   "Protect"
+  ],
+  "move_src": {
+   "Spirit Break": "known",
+   "Play Rough": "known",
+   "False Surrender": "known",
+   "Protect": "known"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.76,
+   "danni": 0.94,
+   "troye": 0.63,
+   "zena": 0.91,
+   "marcie": 0.72,
+   "clown": 0.35,
+   "flora": 0.5,
+   "florin": 0.74
+  }
+ },
+ {
+  "dump": 505,
+  "owned": "Malamar",
+  "level": 65,
+  "now_ability": "Contrary",
+  "now_moves": [
+   "Protect",
+   "Foul Play",
+   "Topsy-Turvy",
+   "Superpower"
+  ],
+  "final": "Malamar",
+  "evolve": "",
+  "gate": "",
+  "types": "Dark/Psychic",
+  "score": 0.621,
+  "tier": "A",
+  "ability": "Contrary",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "HP": 252,
+   "SpD": 4
+  },
+  "moves": [
+   "Foul Play",
+   "Superpower",
+   "Psycho Cut",
+   "Protect"
+  ],
+  "move_src": {
+   "Foul Play": "known",
+   "Superpower": "known",
+   "Psycho Cut": "Lv 27",
+   "Protect": "known"
+  },
+  "best": [],
+  "per": {
+   "jenner": 0.78,
+   "danni": 1.1,
+   "troye": 0.9,
+   "zena": 0.92,
+   "marcie": 0.86,
+   "clown": 0.32,
+   "flora": 0.38,
+   "florin": 0.6
+  }
+ },
+ {
+  "dump": 526,
+  "owned": "Staraptor",
+  "level": 65,
+  "now_ability": "Intimidate",
+  "now_moves": [
+   "Close Combat",
+   "Brave Bird",
+   "Double-Edge",
+   "Protect"
+  ],
+  "final": "Staraptor",
+  "evolve": "",
+  "gate": "",
+  "types": "Normal/Flying",
+  "score": 0.781,
+  "tier": "S",
+  "ability": "Intimidate",
+  "capsule": false,
+  "nature": "Adamant",
+  "evs": {
+   "Atk": 252,
+   "Spe": 252,
+   "Def": 4
+  },
+  "moves": [
+   "Brave Bird",
+   "Close Combat",
+   "Double-Edge",
+   "Protect"
+  ],
+  "move_src": {
+   "Brave Bird": "known",
+   "Close Combat": "known",
+   "Double-Edge": "known",
+   "Protect": "known"
+  },
+  "best": [],
+  "per": {
+   "jenner": 1.1,
+   "danni": 1.28,
+   "troye": 1.1,
+   "zena": 0.93,
+   "marcie": 1.1,
+   "clown": 0.26,
+   "flora": 0.67,
+   "florin": 0.8
+  }
+ }
+]

@@ -5,9 +5,9 @@
    "tier": "S",
    "sid": "GOLISOPOD",
    "form": "1",
-   "blend": 0.891,
+   "blend": 0.89,
    "meta": 0.93,
-   "game": 0.982,
+   "game": 0.978,
    "types": [
     "BUG",
     "GROUND"
@@ -43,7 +43,7 @@
    "form": "0",
    "blend": 0.85,
    "meta": 0.461,
-   "game": 0.714,
+   "game": 0.715,
    "types": [
     "BUG",
     "FAIRY"
@@ -56,7 +56,7 @@
    ],
    "ability": "SHIELDDUST",
    "aevian": false,
-   "where": "Overflow",
+   "where": "Active",
    "chips": [
     [
      "tool",
@@ -1173,7 +1173,7 @@
    "delta": -0.75
   }
  ],
- "pool": 45,
+ "pool": 48,
  "singles": {
   "Fast cleaner": "Ribombee",
   "Bulky pivot": null,

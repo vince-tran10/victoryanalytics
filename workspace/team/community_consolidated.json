@@ -86,7 +86,7 @@
   "net": 1,
   "t0": "B",
   "m0": 0.5,
-  "t1": "S",
+  "t1": "A",
   "m1": 0.59,
   "rating": 0.59
  },
@@ -156,17 +156,17 @@
   "rating": 0.39
  },
  {
-  "name": "Roserade-A",
-  "sid": "ROSERADE",
+  "name": "Mismagius-A",
+  "sid": "MISMAGIUS",
   "form": "1",
-  "l1": "S",
+  "l1": "A-",
   "l2": "A",
-  "net": 2,
+  "net": 1,
   "t0": "A",
-  "m0": 0.75,
+  "m0": 0.74,
   "t1": "B",
-  "m1": 0.75,
-  "rating": 0.75
+  "m1": 0.66,
+  "rating": 0.66
  },
  {
   "name": "Unfezant-A",
@@ -182,17 +182,17 @@
   "rating": 0.69
  },
  {
-  "name": "Mismagius-A",
-  "sid": "MISMAGIUS",
+  "name": "Roserade-A",
+  "sid": "ROSERADE",
   "form": "1",
-  "l1": "A-",
+  "l1": "S",
   "l2": "A",
-  "net": 1,
+  "net": 2,
   "t0": "A",
-  "m0": 0.74,
-  "t1": "C",
-  "m1": 0.66,
-  "rating": 0.66
+  "m0": 0.75,
+  "t1": "B",
+  "m1": 0.75,
+  "rating": 0.75
  },
  {
   "name": "Gastrodon-A West",
