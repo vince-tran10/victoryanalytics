@@ -1246,7 +1246,7 @@
    "meta_label": "OU 3.4% | NatDex Doubles 0.9%",
    "general": 0.453,
    "blend": 0.85,
-   "game_pct": 0.709,
+   "game_pct": 0.714,
    "n_all": 35,
    "ability": "SHIELDDUST",
    "abilities": [
@@ -1263,7 +1263,7 @@
    "cat": "Special",
    "attacks": [
     "Moonblast",
-    "Pollen Puff"
+    "Bug Buzz"
    ],
    "legal": [
     "ABSORB",
@@ -1341,11 +1341,11 @@
     "helping",
     "speed"
    ],
-   "ctr_share": 0.422,
+   "ctr_share": 0.424,
    "ctr_pct": 0.936,
    "kit": [
-    "Speed control",
-    "Immunity"
+    "Immunity",
+    "Win condition"
    ],
    "team": 0.695,
    "tier": "S"
@@ -5940,7 +5940,7 @@
    "meta_label": "Community rating (Noctowl Crest) | Not discussed by the community",
    "general": 0.483,
    "blend": 0.591,
-   "game_pct": 0.728,
+   "game_pct": 0.727,
    "n_all": 35,
    "ability": "TINTEDLENS",
    "abilities": [
@@ -13132,7 +13132,7 @@
    "meta_label": "NatDex Doubles 0.0%",
    "general": 0.168,
    "blend": 0.481,
-   "game_pct": 0.728,
+   "game_pct": 0.727,
    "n_all": 35,
    "ability": "TINTEDLENS",
    "abilities": [
@@ -32272,7 +32272,7 @@
    "meta": 0.5,
    "meta_label": "Community rating (Swalot Crest) | Not discussed by the community",
    "general": 0.49,
-   "blend": 0.319,
+   "blend": 0.318,
    "game_pct": 0.455,
    "n_all": 35,
    "ability": "GLUTTONY",
@@ -34877,6 +34877,137 @@
     "STAB priority"
    ],
    "team": 0.266,
+   "tier": "D"
+  },
+  {
+   "name": "Kadabra",
+   "kind": "regular",
+   "crest": "",
+   "zoro_partner": null,
+   "sid": "KADABRA",
+   "form": "0",
+   "types": [
+    "PSYCHIC"
+   ],
+   "base": {
+    "HP": 40,
+    "Atk": 35,
+    "Def": 30,
+    "SpA": 120,
+    "SpD": 70,
+    "Spe": 105
+   },
+   "bst": 400,
+   "fight": -0.085,
+   "fight_pct": 0.049,
+   "meta": 0.15,
+   "meta_label": "unranked",
+   "general": 0.144,
+   "blend": 0.294,
+   "game_pct": 0.169,
+   "n_all": 35,
+   "ability": "INNERFOCUS",
+   "abilities": [
+    "SYNCHRONIZE",
+    "INNERFOCUS",
+    "MAGICGUARD"
+   ],
+   "nature": "Modest",
+   "evs": {
+    "SpA": 252,
+    "Spe": 252,
+    "Def": 4
+   },
+   "cat": "Special",
+   "attacks": [
+    "Psychic",
+    "Shadow Ball"
+   ],
+   "legal": [
+    "ALLYSWITCH",
+    "ATTRACT",
+    "BARRIER",
+    "CALMMIND",
+    "CHARGEBEAM",
+    "CONFIDE",
+    "CONFUSION",
+    "DISABLE",
+    "DOUBLETEAM",
+    "EMBARGO",
+    "FACADE",
+    "FALSESWIPE",
+    "FLASH",
+    "FLING",
+    "FUTURESIGHT",
+    "GRASSKNOT",
+    "GUARDSPLIT",
+    "GUARDSWAP",
+    "HIDDENPOWER",
+    "KINESIS",
+    "MAGICCOAT",
+    "MAGICROOM",
+    "MIRACLEEYE",
+    "POWERSWAP",
+    "POWERTRICK",
+    "PROTECT",
+    "PSYBEAM",
+    "PSYCHIC",
+    "PSYCHOCUT",
+    "PSYCHOSHIFT",
+    "PSYSHOCK",
+    "RECOVER",
+    "RECYCLE",
+    "REFLECT",
+    "REST",
+    "ROLEPLAY",
+    "ROUND",
+    "SAFEGUARD",
+    "SECRETPOWER",
+    "SHADOWBALL",
+    "SHOCKWAVE",
+    "SIGNALBEAM",
+    "SKILLSWAP",
+    "SLEEPTALK",
+    "SNATCH",
+    "SNORE",
+    "SPEEDSWAP",
+    "SUBSTITUTE",
+    "SWAGGER",
+    "TELEKINESIS",
+    "TELEPORT",
+    "THIEF",
+    "THUNDERWAVE",
+    "TORMENT",
+    "TRICK",
+    "TRICKROOM",
+    "WONDERROOM"
+   ],
+   "where": "Overflow",
+   "dump": 9,
+   "owned_as": "Abra",
+   "evo": "Kadabra (Level 16)",
+   "per_fight": {
+    "clown": -0.085
+   },
+   "counters": [],
+   "stats": {
+    "HP": 147,
+    "Atk": 63,
+    "Def": 64,
+    "SpA": 244,
+    "SpD": 116,
+    "Spe": 202
+   },
+   "tags": [
+    "screens",
+    "speed"
+   ],
+   "ctr_share": 0.211,
+   "ctr_pct": 0.727,
+   "kit": [
+    "Win condition"
+   ],
+   "team": 0.503,
    "tier": "D"
   },
   {
@@ -38314,135 +38445,6 @@
    "tier": "D"
   },
   {
-   "name": "Kadabra",
-   "kind": "regular",
-   "crest": "",
-   "zoro_partner": null,
-   "sid": "KADABRA",
-   "form": "0",
-   "types": [
-    "PSYCHIC"
-   ],
-   "base": {
-    "HP": 40,
-    "Atk": 35,
-    "Def": 30,
-    "SpA": 120,
-    "SpD": 70,
-    "Spe": 105
-   },
-   "bst": 400,
-   "fight": -0.085,
-   "fight_pct": 0.049,
-   "meta": 0.15,
-   "meta_label": "unranked",
-   "general": 0.144,
-   "blend": 0.267,
-   "game_pct": 0.169,
-   "n_all": 35,
-   "ability": "INNERFOCUS",
-   "abilities": [
-    "SYNCHRONIZE",
-    "INNERFOCUS",
-    "MAGICGUARD"
-   ],
-   "nature": "Modest",
-   "evs": {
-    "SpA": 252,
-    "Spe": 252,
-    "Def": 4
-   },
-   "cat": "Special",
-   "attacks": [
-    "Psychic",
-    "Shadow Ball"
-   ],
-   "legal": [
-    "ALLYSWITCH",
-    "ATTRACT",
-    "BARRIER",
-    "CALMMIND",
-    "CHARGEBEAM",
-    "CONFIDE",
-    "CONFUSION",
-    "DISABLE",
-    "DOUBLETEAM",
-    "EMBARGO",
-    "FACADE",
-    "FALSESWIPE",
-    "FLASH",
-    "FLING",
-    "FUTURESIGHT",
-    "GRASSKNOT",
-    "GUARDSPLIT",
-    "GUARDSWAP",
-    "HIDDENPOWER",
-    "KINESIS",
-    "MAGICCOAT",
-    "MAGICROOM",
-    "MIRACLEEYE",
-    "POWERSWAP",
-    "POWERTRICK",
-    "PROTECT",
-    "PSYBEAM",
-    "PSYCHIC",
-    "PSYCHOCUT",
-    "PSYCHOSHIFT",
-    "PSYSHOCK",
-    "RECOVER",
-    "RECYCLE",
-    "REFLECT",
-    "REST",
-    "ROLEPLAY",
-    "ROUND",
-    "SAFEGUARD",
-    "SECRETPOWER",
-    "SHADOWBALL",
-    "SHOCKWAVE",
-    "SIGNALBEAM",
-    "SKILLSWAP",
-    "SLEEPTALK",
-    "SNATCH",
-    "SNORE",
-    "SPEEDSWAP",
-    "SUBSTITUTE",
-    "SWAGGER",
-    "TELEKINESIS",
-    "TELEPORT",
-    "THIEF",
-    "THUNDERWAVE",
-    "TORMENT",
-    "TRICK",
-    "TRICKROOM",
-    "WONDERROOM"
-   ],
-   "where": "Overflow",
-   "dump": 9,
-   "owned_as": "Abra",
-   "evo": "Kadabra (Level 16)",
-   "per_fight": {
-    "clown": -0.085
-   },
-   "counters": [],
-   "stats": {
-    "HP": 147,
-    "Atk": 63,
-    "Def": 64,
-    "SpA": 244,
-    "SpD": 116,
-    "Spe": 202
-   },
-   "tags": [
-    "screens",
-    "speed"
-   ],
-   "ctr_share": 0.211,
-   "ctr_pct": 0.727,
-   "kit": [],
-   "team": 0.436,
-   "tier": "D"
-  },
-  {
    "name": "Minun",
    "kind": "crest",
    "crest": "Minun Crest",
@@ -39886,7 +39888,7 @@
    "meta_label": "NatDex Doubles 0.1% | OU 0.0%",
    "general": 0.183,
    "blend": 0.252,
-   "game_pct": 0.359,
+   "game_pct": 0.358,
    "n_all": 35,
    "ability": "SHEERFORCE",
    "abilities": [
@@ -40118,7 +40120,7 @@
    "meta_label": "NatDex Doubles 0.3% | NatDex OU 0.0%",
    "general": 0.185,
    "blend": 0.247,
-   "game_pct": 0.444,
+   "game_pct": 0.443,
    "n_all": 35,
    "ability": "SCRAPPY",
    "abilities": [
@@ -40477,7 +40479,7 @@
    "meta_label": "NatDex Doubles 0.0% | UU 0.0%",
    "general": 0.155,
    "blend": 0.244,
-   "game_pct": 0.199,
+   "game_pct": 0.198,
    "n_all": 35,
    "ability": "SANDFORCE",
    "abilities": [
@@ -43691,7 +43693,7 @@
    "meta_label": "NatDex Doubles 0.3% | OU 0.0%",
    "general": 0.19,
    "blend": 0.214,
-   "game_pct": 0.292,
+   "game_pct": 0.291,
    "n_all": 35,
    "ability": "CLEARBODY",
    "abilities": [

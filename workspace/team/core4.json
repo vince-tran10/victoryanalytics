@@ -43,21 +43,25 @@
    "form": "0",
    "blend": 0.85,
    "meta": 0.461,
-   "game": 0.709,
+   "game": 0.714,
    "types": [
     "BUG",
     "FAIRY"
    ],
    "moves": [
-    "Sticky Web",
+    "Quiver Dance",
     "Moonblast",
-    "Pollen Puff",
+    "Bug Buzz",
     "Protect"
    ],
    "ability": "SHIELDDUST",
    "aevian": false,
    "where": "Overflow",
    "chips": [
+    [
+     "tool",
+     "Setup sweeper"
+    ],
     [
      "stat",
      "Immune Dragon"
@@ -409,13 +413,8 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 229,
-     "cov": [
-      [
-       "Ribombee",
-       "Sticky Web"
-      ]
-     ],
-     "ok": true
+     "cov": [],
+     "ok": false
     },
     {
      "id": "flora:speed:Roserade:8",
@@ -426,13 +425,8 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 201,
-     "cov": [
-      [
-       "Ribombee",
-       "Sticky Web"
-      ]
-     ],
-     "ok": true
+     "cov": [],
+     "ok": false
     },
     {
      "id": "flora:speed:Whimsicott:9",
@@ -880,13 +874,8 @@
      "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 254,
-     "cov": [
-      [
-       "Ribombee",
-       "Sticky Web"
-      ]
-     ],
-     "ok": true
+     "cov": [],
+     "ok": false
     },
     {
      "id": "florin:type:GRASS:15",

@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 441,
- "run": 455,
- "final": 459,
+ "roster": 444,
+ "run": 458,
+ "final": 462,
  "done": [
   "aelita",
   "amanda",
@@ -993,6 +993,7 @@
   "Cacturne",
   "Clodsire",
   "Crawdaunt",
+  "Farigiraf",
   "Florges",
   "Froslass (Aevian Form)",
   "Gallade",
@@ -1009,6 +1010,7 @@
   "Phione",
   "Rampardos",
   "Reuniclus",
+  "Ribombee",
   "Roserade (Aevian Form)",
   "Scrafty",
   "Slowbro",
@@ -1027,7 +1029,10 @@
   "crest",
   "regional"
  ],
- "build_cards_for": [],
+ "build_cards_for": [
+  "Farigiraf",
+  "Girafarig"
+ ],
  "overflow_force": [
   "Deerling",
   "Geodude",
@@ -1371,18 +1376,31 @@
    ],
    "note": "Optional Heart Scale: Volt Switch / Instruct for Doubles."
   },
-  "Kadabra": {
-   "ability": "Magic Guard",
+  "Ribombee": {
+   "ability": "Shield Dust",
    "nature": "Timid",
    "evs": "4 HP / 252 SpA / 252 Spe",
-   "item": "Focus Sash",
+   "item": "Silver Powder",
    "moves": [
-    "Psychic",
-    "Shadow Ball",
-    "Dazzling Gleam",
+    "Quiver Dance",
+    "Moonblast",
+    "Bug Buzz",
     "Protect"
    ],
-   "note": "Use Link Heart → Alakazam (A Tier — the only Link Heart evolution worth spending now). Magic Guard (Ability Capsule)."
+   "note": "Chapter 10 S-tier Bewitched Woods snowballer."
+  },
+  "Girafarig": {
+   "ability": "Armor Tail",
+   "nature": "Bold",
+   "evs": "252 HP / 252 Def / 4 SpD",
+   "item": "Sitrus Berry",
+   "moves": [
+    "Twin Beam",
+    "Hyper Voice",
+    "Baton Pass",
+    "Protect"
+   ],
+   "note": "Evolves via Super Power moves (any 3 physical moves in a row). Consolidated Farigiraf build."
   }
  },
  "dedup_overflow_n": [
@@ -1430,7 +1448,8 @@
   "Impidimp": "Grimmsnarl",
   "Girafarig": "Farigiraf",
   "Inkay": "Malamar",
-  "Kadabra": "Alakazam"
+  "Kadabra": "Alakazam",
+  "Cutiefly": "Ribombee"
  },
  "tier_overrides_ch10": {
   "S_pokemon": [

@@ -730,17 +730,19 @@ _PRE_FOR = {v: k for k, v in _EVO_MERGE.items()}  # evo → pre-evo (e.g. Alakaz
 for _sp, _cc in _CUSTOM_CARDS.items():
     if _sp in _promo_species: continue
     _dmatch = next((d for d in cur if d['species'] == _sp and d['box'] in ('Overflow', 'Staging', 'Active')), None)
+    _owned_sp = _sp
     if not _dmatch:
         _pre = _PRE_FOR.get(_sp)
         if _pre:
             _dmatch = next((d for d in cur if d['species'] == _pre and d['box'] in ('Overflow', 'Staging', 'Active')), None)
+            if _dmatch: _owned_sp = _pre
     if not _dmatch: continue
     _mv = _cc.get('moves') or []
     _nat = _cc.get('nature') or 'Jolly'
     _item = _cc.get('item') or ''
     _ability = _cc.get('ability') or _dmatch.get('ability') or ''
     _evs = _cc.get('evs') or '252 Atk / 252 Spe / 4 HP'
-    promo.append(dict(n=_dmatch['n'], owned=_sp, final=_sp, ability=_ability, nature=_nat, evs_txt=_evs, moves=_mv, tier='A', why=_cc.get('note') or '', capsule=False, level_note=f"Lv {_dmatch.get('level') or ''} → {CAP}"))
+    promo.append(dict(n=_dmatch['n'], owned=_owned_sp, final=_sp, ability=_ability, nature=_nat, evs_txt=_evs, moves=_mv, tier='A', why=_cc.get('note') or '', capsule=False, level_note=f"Lv {_dmatch.get('level') or ''} → {CAP}"))
 for p in promo:
     nat = p['nature'].split(' ')[0]
     mv = [_re.sub(r' \(Lv \d+\)$', '', m) for m in p['moves']]
@@ -749,7 +751,8 @@ for p in promo:
         promo_left.append(p)
         od = next((d for d in cur if d['box'] == 'Overflow' and d['species'] in (p['owned'], p['final'])), None)
         if od:
-            _iss = ([f"Evolve into {p['final']}"] if p['final'] != od['species'] and not od['species'].startswith(p['final'] + ' ') else []) + verify_mon(dict(od, species=p['final']), p['ability'], nat, p['evs_txt'], od['item'], [(m, 0) for m in mv])
+            _evo_how = ' (Link Heart)' if p['final'] in {'Alakazam', 'Machamp', 'Golem', 'Slowking', 'Gengar', 'Dusknoir', 'Electivire', 'Escavalier', 'Porygon2'} else ''
+            _iss = ([f"Evolve into {p['final']}" + _evo_how] if p['final'] != od['species'] and not od['species'].startswith(p['final'] + ' ') else []) + verify_mon(dict(od, species=p['final']), p['ability'], nat, p['evs_txt'], od['item'], [(m, 0) for m in mv])
             _gone = [m for m in od['moves'] if m not in mv]
             _iss = [(x + f' (replaces {_gone.pop(0)})') if x.startswith('Teach ') and _gone else x for x in _iss]
             if _iss: PROFILE.setdefault((p['final'], od['n'], 'Overflow → Active'), []).extend(_iss)
@@ -982,13 +985,31 @@ for d in (json.load(open('team/legality.json')).get('bad_items', []) if os.path.
     bx = next((x['box'] for x in cur if x['n'] == d['dump']), '')
     _cards.append((-2, d['name'], f"{bx} #{d['dump']}", [f"Item: remove {d['item']}", f"Why: {d['why']}, not obtainable yet"]))
 _cards.sort(key=lambda c: (c[0], c[1]))
+# v7.8 (29 Nov Vincent): split To do into 1) Active Team (Must Do) and 2) Non-Active / Box Prep (Optional)
+_PARTY_SET = set((_ST.get('build_done') or [])) | set((_ST.get('locked_core') or [])) | set((_ST.get('party_order') or []))
+_PARTY_ALIASES = {'Arcanine-Hisui','Ninetales-Alola','Toxtricity-Aevian','Furret','Meowscarada','Talonflame'}
+def _is_party(nm_):
+    return nm_ in _PARTY_SET or nm_ in _PARTY_ALIASES or disp(nm_) in _PARTY_SET
+_grp_party, _grp_box = [], []
+for item in _cards:
+    (_grp_party if _is_party(item[1]) else _grp_box).append(item)
+def _render_todo(items):
+    out = ''
+    for _, name, where, ch in items:
+        lis = ''
+        for text in ch:
+            tid = 'todo-' + hashlib.md5((name + text).encode()).hexdigest()[:8]
+            lis += f'<li class="p-mid"><input type="checkbox" id="{tid}"><label for="{tid}">{E(text)}</label></li>'
+        out += f'<div class="tgroup pcard"><h3>{E(name)} <span class="legend">{E(where)}</span></h3><ul class="todo">{lis}</ul></div>'
+    return out
 todo_html = ''
-for _, name, where, ch in _cards:
-    lis = ''
-    for text in ch:
-        tid = 'todo-' + hashlib.md5((name + text).encode()).hexdigest()[:8]
-        lis += f'<li class="p-mid"><input type="checkbox" id="{tid}"><label for="{tid}">{E(text)}</label></li>'
-    todo_html += f'<div class="tgroup pcard"><h3>{E(name)} <span class="legend">{E(where)}</span></h3><ul class="todo">{lis}</ul></div>'
+if _grp_party:
+    todo_html += '<h3 class="tsplit">1) Active Team (Main 6 — Must Do)</h3>' + _render_todo(_grp_party)
+if _grp_box:
+    todo_html += '<h3 class="tsplit">2) Non-Active / Box Prep (Optional Between Chapters)</h3>' + _render_todo(_grp_box)
+    _lh = _ST.get('link_heart_note') or ''
+    if _lh:
+        todo_html += f'<div class="tgroup pcard tgroup-note"><h3>Link Heart &amp; Purified Shadow audit</h3><p class="p-mid">{E(_lh)}</p></div>'
 N_PROFILE = len(_cards)
 
 # ---------------------------------------------------------------- 4) hidden metadata
@@ -1122,6 +1143,7 @@ tbody tr:last-child td {{ border-bottom: 0 }}
 .cf {{ border: 2px solid var(--accent) }} .cft td {{ padding: 6px 8px; font-size: 13px }} .cf ol.plain {{ padding-left: 20px }}
 .todos {{ display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 14px }}
 .tgroup {{ background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 14px 16px; display: grid; gap: 8px; align-content: start }}
+.tsplit {{ grid-column: 1 / -1; margin: 18px 2px 8px; font: 800 14px var(--display); letter-spacing: -.01em; color: var(--accent); text-transform: uppercase }}
 .todo {{ list-style: none; margin: 0; padding: 0; display: grid; gap: 8px }}
 .todo li {{ display: grid; grid-template-columns: 20px minmax(0, 1fr) auto; gap: 8px; align-items: start; font-size: 13.5px }}
 .todo input {{ margin-top: 3px; accent-color: var(--accent) }}

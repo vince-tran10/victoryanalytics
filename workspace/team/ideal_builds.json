@@ -1968,20 +1968,20 @@
   "source": "engine"
  },
  "Ribombee": {
-  "ability": "SHIELDDUST",
+  "ability": "Shield Dust",
   "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Fairy Feather",
+  "evs": "4 HP / 252 SpA / 252 Spe",
+  "item": "Silver Powder",
   "moves": [
-   "Sticky Web",
+   "Quiver Dance",
    "Moonblast",
-   "Pollen Puff",
+   "Bug Buzz",
    "Protect"
   ],
   "move_ids": [
    "STICKYWEB",
    "MOONBLAST",
-   "POLLENPUFF"
+   "BUGBUZZ"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -6465,14 +6465,14 @@
   "source": "game"
  },
  "Kadabra": {
-  "ability": "Magic Guard",
+  "ability": "INNERFOCUS",
   "nature": "Timid",
-  "evs": "4 HP / 252 SpA / 252 Spe",
-  "item": "Focus Sash",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Twisted Spoon",
   "moves": [
    "Psychic",
    "Shadow Ball",
-   "Dazzling Gleam",
+   "Calm Mind",
    "Protect"
   ],
   "move_ids": [

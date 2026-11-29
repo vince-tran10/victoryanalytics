@@ -567,15 +567,13 @@
       "Single target only"
      ],
      "tools": [
-      "Support: Pollen Puff"
+      "Quiver Dance (+1/+1)"
      ],
      "sid": "RIBOMBEE",
      "form": "0",
      "pick": false,
      "rec": false,
-     "teach": [
-      "Quiver Dance"
-     ]
+     "teach": []
     },
     {
      "name": "Lapras (Aevian Form)",
@@ -937,8 +935,8 @@
    "outspeeds 91%"
   ],
   "Ribombee": [
-   "Support",
-   "Sticky Web"
+   "Closer",
+   "Quiver Dance"
   ],
   "Florges": [
    "Mid game",
@@ -1841,8 +1839,8 @@
    "Coil"
   ],
   "Kadabra": [
-   "Attacker",
-   ""
+   "Closer",
+   "Calm Mind"
   ],
   "Runerigus": [
    "Attacker",
@@ -2866,11 +2864,16 @@
   "Ribombee": {
    "s": [
     [
-     "B",
-     "Sticky Web"
+     "A",
+     "Quiver Dance sweeper"
     ]
    ],
-   "d": []
+   "d": [
+    [
+     "A",
+     "Quiver Dance sweeper"
+    ]
+   ]
   },
   "Florges": {
    "s": [
@@ -6436,29 +6439,21 @@
    "s": [
     [
      "A",
-     "Fast cleaner (Speed 105)"
+     "Calm Mind sweeper"
     ],
     [
      "C",
      "Sp. Atk 120"
-    ],
-    [
-     "E",
-     "Magic Guard"
     ]
    ],
    "d": [
     [
      "A",
-     "Fast cleaner (Speed 105)"
+     "Calm Mind sweeper"
     ],
     [
      "C",
      "Sp. Atk 120"
-    ],
-    [
-     "E",
-     "Magic Guard"
     ]
    ]
   },
@@ -8690,21 +8685,24 @@
     ]
    },
    {
+    "name": "Ribombee",
+    "tier": "S",
+    "score": 2.0,
+    "why": [
+     "Muk-Alola resets foe boosts that would stop Ribombee's sweep",
+     "Speed split: Ribombee moves first, Muk-Alola is the bulky one",
+     "Physical + special: Intimidate or one screen can't stop both",
+     "Resists your weaknesses: Ground",
+     "You resist its weaknesses: Poison"
+    ]
+   },
+   {
     "name": "Farigiraf",
     "tier": "A",
     "score": 1.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
      "You resist its weaknesses: Dark",
-     "Used together in the real meta"
-    ]
-   },
-   {
-    "name": "Grimmsnarl",
-    "tier": "S",
-    "score": 1.5,
-    "why": [
-     "You resist its weaknesses: Poison",
      "Used together in the real meta"
     ]
    }
@@ -8914,9 +8912,9 @@
    {
     "name": "Lapras-Aevian",
     "tier": "S",
-    "score": 3.5,
+    "score": 3.75,
     "why": [
-     "Lapras-Aevian's sleep takes a foe out for Ribombee",
+     "Lapras-Aevian's sleep gives Ribombee free turns",
      "Speed split: Ribombee moves first, Lapras-Aevian is the bulky one",
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Fire, Poison, Flying",
@@ -9093,9 +9091,9 @@
    {
     "name": "Ribombee",
     "tier": "S",
-    "score": 3.5,
+    "score": 3.75,
     "why": [
-     "Lapras-Aevian's sleep takes a foe out for Ribombee",
+     "Lapras-Aevian's sleep gives Ribombee free turns",
      "Speed split: Ribombee moves first, Lapras-Aevian is the bulky one",
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Grass, Ground, Bug, Dark",
