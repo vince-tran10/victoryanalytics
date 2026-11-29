@@ -49,7 +49,7 @@
     "FAIRY"
    ],
    "moves": [
-    "Quiver Dance",
+    "Sticky Web",
     "Moonblast",
     "Bug Buzz",
     "Protect"
@@ -58,10 +58,6 @@
    "aevian": false,
    "where": "Active",
    "chips": [
-    [
-     "tool",
-     "Setup sweeper"
-    ],
     [
      "stat",
      "Immune Dragon"
@@ -413,8 +409,13 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 229,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Sticky Web"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "flora:speed:Roserade:8",
@@ -425,8 +426,13 @@
      "how": "Singles: outspeed and KO, priority, or paralyse it then outspeed",
      "need": 1,
      "spe": 201,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Sticky Web"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "flora:speed:Whimsicott:9",
@@ -874,8 +880,13 @@
      "how": "Doubles: Tailwind / Trick Room / Icy Wind / Electroweb / paralysis",
      "need": 1,
      "spe": 254,
-     "cov": [],
-     "ok": false
+     "cov": [
+      [
+       "Ribombee",
+       "Sticky Web"
+      ]
+     ],
+     "ok": true
     },
     {
      "id": "florin:type:GRASS:15",
@@ -1154,6 +1165,11 @@
  "runners": [
   {
    "out": "Ribombee",
+   "in": "Flamigo",
+   "delta": 0.0
+  },
+  {
+   "out": "Ribombee",
    "in": "Braviary",
    "delta": -0.25
   },
@@ -1165,11 +1181,6 @@
   {
    "out": "Ribombee",
    "in": "Frosmoth",
-   "delta": -0.75
-  },
-  {
-   "out": "Ribombee",
-   "in": "Florges",
    "delta": -0.75
   }
  ],

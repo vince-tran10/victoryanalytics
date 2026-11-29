@@ -4,9 +4,9 @@
  "export_label": "29 Nov 15:07",
  "active_start": 471,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 454,
- "run": 468,
- "final": 472,
+ "roster": 455,
+ "run": 469,
+ "final": 473,
  "done": [
   "aelita",
   "amanda",
@@ -360,6 +360,7 @@
    "459:407",
    "470@403=Beartic:418",
    "499@416=Parasect-Aevian:430",
+   "537@471=Alakazam:471",
    "537@471=Alakazam:471",
    "537@471=Alakazam:471"
   ],
@@ -1032,18 +1033,8 @@
   "crest",
   "regional"
  ],
- "build_cards_for": [
-  "Farigiraf",
-  "Girafarig"
- ],
- "overflow_force": [
-  "Deerling",
-  "Geodude",
-  "Fomantis",
-  "Miltank",
-  "Camerupt",
-  "Vaporeon"
- ],
+ "build_cards_for": [],
+ "overflow_force": [],
  "boss_bars": {
   "clown": [
    {
@@ -1188,9 +1179,7 @@
   "Talonflame",
   "Arcanine (Hisuian Form)"
  ],
- "skip_promote_n": [
-  229
- ],
+ "skip_promote_n": [],
  "win_con_script": {
   "clown": [
    "Lead Ninetales-Alola: Aurora Veil turn 1 (Dark Crystal Cavern enables it without Hail); set Snow Warning to overwrite enemy weather",
@@ -1214,191 +1203,9 @@
  "fight_format_override": {
   "florin": "Doubles"
  },
- "custom_bench_moves": {
-  "Clodsire": [
-   "Stomping Tantrum",
-   "Recover",
-   "Toxic",
-   "Protect"
-  ]
- },
- "custom_cards": {
-  "Farigiraf": {
-   "ability": "Armor Tail",
-   "nature": "Bold",
-   "evs": "252 HP / 252 Def / 4 SpD",
-   "item": "Sitrus Berry",
-   "moves": [
-    "Twin Beam",
-    "Hyper Voice",
-    "Baton Pass",
-    "Protect"
-   ],
-   "note": "Evolves via level-up knowing Twin Beam."
-  },
-  "Grimmsnarl": {
-   "ability": "Prankster",
-   "nature": "Adamant",
-   "evs": "252 Atk / 252 HP / 4 SpD",
-   "item": "Black Glasses",
-   "moves": [
-    "Play Rough",
-    "Spirit Break",
-    "Sucker Punch",
-    "Reflect"
-   ],
-   "note": "Keep Play Rough; teach Reflect over Torment, Sucker Punch over Dark Pulse"
-  },
-  "Malamar": {
-   "ability": "Contrary",
-   "nature": "Adamant",
-   "evs": "252 Atk / 252 HP / 4 SpD",
-   "item": "Black Glasses",
-   "moves": [
-    "Superpower",
-    "Foul Play",
-    "Topsy-Turvy",
-    "Protect"
-   ],
-   "note": "Keep Topsy-Turvy + Foul Play; teach Superpower over Switcheroo, Protect over Psycho Cut / Night Slash"
-  },
-  "Staraptor": {
-   "ability": "Intimidate",
-   "nature": "Adamant",
-   "evs": "252 Atk / 252 Spe / 4 HP",
-   "item": "Sharp Beak",
-   "moves": [
-    "Close Combat",
-    "Brave Bird",
-    "Double-Edge",
-    "Protect"
-   ],
-   "note": "Between chapters (Lv 5 low priority)"
-  },
-  "Flamigo": {
-   "ability": "Scrappy",
-   "nature": "Jolly",
-   "evs": "252 Atk / 252 Spe / 4 HP",
-   "item": "Sharp Beak",
-   "moves": [
-    "Close Combat",
-    "Brave Bird",
-    "Roost",
-    "Protect"
-   ],
-   "note": "Normal/Fighting pivot"
-  },
-  "Noivern": {
-   "ability": "Infiltrator",
-   "nature": "Timid",
-   "evs": "252 SpA / 252 Spe / 4 HP",
-   "item": "Dragon Fang",
-   "moves": [
-    "Dragon Pulse",
-    "Hurricane",
-    "Tailwind",
-    "Protect"
-   ],
-   "note": "Fast Dragon/Flying with Tailwind utility"
-  },
-  "Clodsire": {
-   "ability": "Unaware",
-   "nature": "Careful",
-   "evs": "252 HP / 4 Def / 252 SpD",
-   "item": "Sitrus Berry",
-   "moves": [
-    "Stomping Tantrum",
-    "Recover",
-    "Toxic",
-    "Protect"
-   ],
-   "note": "Earthquake TM unavailable Ch10"
-  },
-  "Phione": {
-   "ability": "Hydration",
-   "nature": "Bold",
-   "evs": "252 HP / 252 Def / 4 SpD",
-   "item": "Phione Crest",
-   "moves": [
-    "Scald",
-    "Take Heart",
-    "Acid Armor",
-    "Aqua Ring"
-   ],
-   "note": "Take Heart legal via Rare Candy + Debug"
-  },
-  "Alakazam": {
-   "ability": "Magic Guard",
-   "nature": "Timid",
-   "evs": "4 HP / 252 SpA / 252 Spe",
-   "item": "Focus Sash",
-   "moves": [
-    "Psychic",
-    "Shadow Ball",
-    "Dazzling Gleam",
-    "Protect"
-   ],
-   "note": "Use Link Heart → Alakazam (A Tier — the only Link Heart evolution worth spending now). Magic Guard (Ability Capsule)."
-  },
-  "Cacturne": {
-   "ability": "Water Absorb",
-   "nature": "Adamant",
-   "evs": "252 HP / 252 Atk / 4 Def",
-   "item": "Focus Sash",
-   "moves": [
-    "Fake Out",
-    "Obstruct",
-    "Sucker Punch",
-    "Bullet Seed"
-   ],
-   "note": "Purified Shadow tech — already knows the purified moveset, no Move Relearner needed."
-  },
-  "Manectric": {
-   "ability": "Lightning Rod",
-   "nature": "Timid",
-   "evs": "4 HP / 252 SpA / 252 Spe",
-   "item": "Focus Sash",
-   "moves": [
-    "Mat Block",
-    "Volt Switch",
-    "Frost Breath",
-    "Flame Burst"
-   ],
-   "note": "Purified Shadow tech — already knows the purified moveset, no Move Relearner needed."
-  },
-  "Reuniclus": {
-   "ability": "Magic Guard",
-   "nature": "Modest",
-   "evs": "252 HP / 252 SpA / 4 Def",
-   "item": "Sitrus Berry",
-   "moves": [
-    "Psychic",
-    "Shadow Ball",
-    "Recover",
-    "Protect"
-   ],
-   "note": "Optional Heart Scale: Volt Switch / Instruct for Doubles."
-  },
-  "Ribombee": {
-   "ability": "Shield Dust",
-   "nature": "Timid",
-   "evs": "4 HP / 252 SpA / 252 Spe",
-   "item": "Silver Powder",
-   "moves": [
-    "Quiver Dance",
-    "Moonblast",
-    "Bug Buzz",
-    "Protect"
-   ],
-   "note": "Chapter 10 S-tier Bewitched Woods snowballer."
-  }
- },
- "dedup_overflow_n": [
-  331,
-  480,
-  481,
-  482
- ],
+ "custom_bench_moves": {},
+ "custom_cards": {},
+ "dedup_overflow_n": [],
  "build_done": [
   "Ninetales (Alolan Form)",
   "Meowscarada",
@@ -1434,14 +1241,7 @@
   "Clodsire",
   "Phione"
  ],
- "evo_merge": {
-  "Starly": "Staraptor",
-  "Impidimp": "Grimmsnarl",
-  "Girafarig": "Farigiraf",
-  "Inkay": "Malamar",
-  "Kadabra": "Alakazam",
-  "Cutiefly": "Ribombee"
- },
+ "evo_merge": {},
  "tier_overrides_ch10": {
   "S_pokemon": [
    "Ninetales (Alolan Form)",
@@ -1522,8 +1322,6 @@
  ],
  "link_heart_note": "Link Heart & Purified Shadow Audit: Spend ONLY 1 Link Heart right now on #193 Kadabra → Alakazam (A Tier). Skip #330 Rhydon → Rhyperior (C/D Tier in Ch. 10) and hold #314 Porygon until Eviolite (Ch. 13+) or Dubious Disc. Purified Shadow tech specialists (#55 Cacturne, #233 Manectric, #328 Reuniclus, #531 Typhlosion, #511 Muk-Alola) are in Active Box with their exclusive moves intact.",
  "community_clean": true,
- "force_actions": {
-  "475": "Move to Active (evolve into Farigiraf)"
- },
+ "force_actions": {},
  "freeze_active_builds": true
 }

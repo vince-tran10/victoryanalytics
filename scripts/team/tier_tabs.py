@@ -61,7 +61,7 @@ LEG = ("<li>Pokémon, Aevian and Crests are separate lists, grouped S to D, best
        "<li>20%: how it does in the game's hard fights (exact game data and fields).</li>"
        "<li>25%: team value: how many hard-fight Pokémon it hard-counters, plus its kit (speed control, priority, pivot, immunity, disruption, win condition).</li>"
        f"<li>Every Pokémon is scored at Lv {_cap} with its best legal build.</li>"
-       "<li>Tap one to see why it ranks where it does and its ideal build.</li>")
+       "<li>Tap one for its Chapter 10 role and tier rationale.</li>")
 
 # --- Crests
 def crest_extra(r):

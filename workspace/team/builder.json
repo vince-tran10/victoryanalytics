@@ -208,7 +208,7 @@
       "Single target only"
      ],
      "tools": [
-      "Screens: Reflect",
+      "Status: Thunder Wave",
       "Priority: Sucker Punch"
      ],
      "sid": "GRIMMSNARL",
@@ -341,7 +341,8 @@
       "Single target only"
      ],
      "tools": [
-      "Intimidate"
+      "Intimidate",
+      "Priority: Quick Attack"
      ],
      "sid": "STARAPTOR",
      "form": "0",
@@ -604,14 +605,14 @@
       "Weak to 5 types",
       "Single target only"
      ],
-     "tools": [
-      "Quiver Dance (+1/+1)"
-     ],
+     "tools": [],
      "sid": "RIBOMBEE",
      "form": "0",
      "pick": false,
      "rec": false,
-     "teach": []
+     "teach": [
+      "Quiver Dance"
+     ]
     },
     {
      "name": "Lapras (Aevian Form)",
@@ -662,7 +663,7 @@
      ],
      "tools": [
       "Priority: Sucker Punch (+0.8)",
-      "Screens: Reflect"
+      "Status: Thunder Wave"
      ],
      "sid": "GRIMMSNARL",
      "form": "0",
@@ -914,7 +915,7 @@
   ],
   "Grimmsnarl": [
    "Support",
-   "Reflect"
+   "Thunder Wave"
   ],
   "Leavanny-Aevian": [
    "Doubles lead",
@@ -973,8 +974,8 @@
    "outspeeds 91%"
   ],
   "Ribombee": [
-   "Closer",
-   "Quiver Dance"
+   "Support",
+   "Sticky Web"
   ],
   "Florges": [
    "Mid game",
@@ -2273,8 +2274,8 @@
    "Helping Hand"
   ],
   "Cacturne": [
-   "Doubles lead",
-   "Fake Out"
+   "Attacker",
+   ""
   ],
   "Lumineon": [
    "Attacker",
@@ -2636,7 +2637,7 @@
     ],
     [
      "B",
-     "Reflect"
+     "Thunder Wave"
     ],
     [
      "C",
@@ -2654,7 +2655,7 @@
     ],
     [
      "B",
-     "Reflect"
+     "Thunder Wave"
     ],
     [
      "C",
@@ -2902,16 +2903,11 @@
   "Ribombee": {
    "s": [
     [
-     "A",
-     "Quiver Dance sweeper"
+     "B",
+     "Sticky Web"
     ]
    ],
-   "d": [
-    [
-     "A",
-     "Quiver Dance sweeper"
-    ]
-   ]
+   "d": []
   },
   "Florges": {
    "s": [
@@ -3914,18 +3910,8 @@
    ]
   },
   "Malamar": {
-   "s": [
-    [
-     "E",
-     "Topsy-Turvy"
-    ]
-   ],
-   "d": [
-    [
-     "E",
-     "Topsy-Turvy"
-    ]
-   ]
+   "s": [],
+   "d": []
   },
   "Squawkabilly (White Plumage)": {
    "s": [],
@@ -6709,8 +6695,8 @@
      "Fast cleaner (Speed 105)"
     ],
     [
-     "D",
-     "Volt Switch"
+     "B",
+     "Thunder Wave"
     ]
    ],
    "d": [
@@ -6719,8 +6705,8 @@
      "Fast cleaner (Speed 105)"
     ],
     [
-     "D",
-     "Volt Switch"
+     "B",
+     "Thunder Wave"
     ]
    ]
   },
@@ -7782,22 +7768,8 @@
    ]
   },
   "Cacturne": {
-   "s": [
-    [
-     "A",
-     "Priority cleaner (Sucker Punch)"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Priority cleaner (Sucker Punch)"
-    ],
-    [
-     "D",
-     "Fake Out"
-    ]
-   ]
+   "s": [],
+   "d": []
   },
   "Lumineon": {
    "s": [
@@ -8723,24 +8695,21 @@
     ]
    },
    {
-    "name": "Ribombee",
-    "tier": "S",
-    "score": 2.0,
-    "why": [
-     "Muk-Alola resets foe boosts that would stop Ribombee's sweep",
-     "Speed split: Ribombee moves first, Muk-Alola is the bulky one",
-     "Physical + special: Intimidate or one screen can't stop both",
-     "Resists your weaknesses: Ground",
-     "You resist its weaknesses: Poison"
-    ]
-   },
-   {
     "name": "Farigiraf",
     "tier": "A",
     "score": 1.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
      "You resist its weaknesses: Dark",
+     "Used together in the real meta"
+    ]
+   },
+   {
+    "name": "Grimmsnarl",
+    "tier": "S",
+    "score": 1.5,
+    "why": [
+     "You resist its weaknesses: Poison",
      "Used together in the real meta"
     ]
    }
@@ -8950,9 +8919,9 @@
    {
     "name": "Lapras-Aevian",
     "tier": "S",
-    "score": 3.75,
+    "score": 3.5,
     "why": [
-     "Lapras-Aevian's sleep gives Ribombee free turns",
+     "Lapras-Aevian's sleep takes a foe out for Ribombee",
      "Speed split: Ribombee moves first, Lapras-Aevian is the bulky one",
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Fire, Poison, Flying",
@@ -9164,9 +9133,9 @@
    {
     "name": "Ribombee",
     "tier": "S",
-    "score": 3.75,
+    "score": 3.5,
     "why": [
-     "Lapras-Aevian's sleep gives Ribombee free turns",
+     "Lapras-Aevian's sleep takes a foe out for Ribombee",
      "Speed split: Ribombee moves first, Lapras-Aevian is the bulky one",
      "Physical + special: Intimidate or one screen can't stop both",
      "Resists your weaknesses: Grass, Ground, Bug, Dark",

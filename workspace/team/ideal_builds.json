@@ -76,10 +76,10 @@
   "source": "your team"
  },
  "Flamigo": {
-  "ability": "Scrappy",
+  "ability": "SCRAPPY",
   "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe / 4 HP",
-  "item": "Sharp Beak",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Belt",
   "moves": [
    "Close Combat",
    "Brave Bird",
@@ -95,14 +95,14 @@
   "source": "smogon"
  },
  "Staraptor": {
-  "ability": "Intimidate",
-  "nature": "Adamant",
-  "evs": "252 Atk / 252 Spe / 4 HP",
-  "item": "Sharp Beak",
+  "ability": "INTIMIDATE",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe",
+  "item": "Black Belt",
   "moves": [
    "Close Combat",
    "Brave Bird",
-   "Double-Edge",
+   "Quick Attack",
    "Protect"
   ],
   "move_ids": [
@@ -456,9 +456,9 @@
   "source": "your team"
  },
  "Noivern": {
-  "ability": "Infiltrator",
+  "ability": "INFILTRATOR",
   "nature": "Timid",
-  "evs": "252 SpA / 252 Spe / 4 HP",
+  "evs": "252 SpA / 252 Spe",
   "item": "Dragon Fang",
   "moves": [
    "Dragon Pulse",
@@ -475,15 +475,15 @@
   "source": "game+smogon"
  },
  "Grimmsnarl": {
-  "ability": "Prankster",
+  "ability": "PRANKSTER",
   "nature": "Adamant",
-  "evs": "252 Atk / 252 HP / 4 SpD",
-  "item": "Black Glasses",
+  "evs": "252 HP / 252 Atk",
+  "item": "Fairy Feather",
   "moves": [
-   "Play Rough",
    "Spirit Break",
+   "Thunder Wave",
    "Sucker Punch",
-   "Reflect"
+   "Protect"
   ],
   "move_ids": [
    "SPIRITBREAK",
@@ -773,14 +773,14 @@
   "source": "game"
  },
  "Reuniclus": {
-  "ability": "Magic Guard",
+  "ability": "MAGICGUARD",
   "nature": "Modest",
-  "evs": "252 HP / 252 SpA / 4 Def",
-  "item": "Sitrus Berry",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
   "moves": [
-   "Psychic",
-   "Shadow Ball",
    "Recover",
+   "Shadow Ball",
+   "Psyshock",
    "Protect"
   ],
   "move_ids": [
@@ -1362,14 +1362,14 @@
   "source": "your team"
  },
  "Malamar": {
-  "ability": "Contrary",
+  "ability": "CONTRARY",
   "nature": "Adamant",
-  "evs": "252 Atk / 252 HP / 4 SpD",
-  "item": "Black Glasses",
+  "evs": "252 HP / 252 Atk",
+  "item": "Twisted Spoon",
   "moves": [
+   "Psycho Cut",
    "Superpower",
-   "Foul Play",
-   "Topsy-Turvy",
+   "Night Slash",
    "Protect"
   ],
   "move_ids": [
@@ -2006,12 +2006,12 @@
   "source": "engine"
  },
  "Ribombee": {
-  "ability": "Shield Dust",
+  "ability": "SHIELDDUST",
   "nature": "Timid",
-  "evs": "4 HP / 252 SpA / 252 Spe",
-  "item": "Silver Powder",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Fairy Feather",
   "moves": [
-   "Quiver Dance",
+   "Sticky Web",
    "Moonblast",
    "Bug Buzz",
    "Protect"
@@ -2705,13 +2705,13 @@
   "source": "your team"
  },
  "Farigiraf": {
-  "ability": "Armor Tail",
-  "nature": "Bold",
-  "evs": "252 HP / 252 Def / 4 SpD",
-  "item": "Sitrus Berry",
+  "ability": "ARMORTAIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silk Scarf",
   "moves": [
-   "Twin Beam",
    "Hyper Voice",
+   "Psychic",
    "Baton Pass",
    "Protect"
   ],
@@ -3140,15 +3140,15 @@
   "source": "your rules"
  },
  "Cacturne": {
-  "ability": "Water Absorb",
+  "ability": "SANDVEIL",
   "nature": "Adamant",
-  "evs": "252 HP / 252 Atk / 4 Def",
-  "item": "Focus Sash",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
   "moves": [
-   "Fake Out",
-   "Obstruct",
-   "Sucker Punch",
-   "Bullet Seed"
+   "Needle Arm",
+   "Pin Missile",
+   "Sand Attack",
+   "Protect"
   ],
   "move_ids": [
    "NEEDLEARM",
@@ -4893,15 +4893,15 @@
   "source": "game"
  },
  "Manectric": {
-  "ability": "Lightning Rod",
+  "ability": "STATIC",
   "nature": "Timid",
-  "evs": "4 HP / 252 SpA / 252 Spe",
-  "item": "Focus Sash",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Magnet",
   "moves": [
-   "Mat Block",
-   "Volt Switch",
+   "Discharge",
+   "Thunder Wave",
    "Frost Breath",
-   "Flame Burst"
+   "Protect"
   ],
   "move_ids": [
    "DISCHARGE",
@@ -5254,13 +5254,13 @@
  },
  "Clodsire": {
   "ability": "Unaware",
-  "nature": "Careful",
-  "evs": "252 HP / 4 Def / 252 SpD",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
   "item": "Sitrus Berry",
   "moves": [
-   "Stomping Tantrum",
-   "Recover",
+   "Earthquake",
    "Toxic",
+   "Recover",
    "Protect"
   ],
   "move_ids": [
@@ -7118,9 +7118,9 @@
   "source": "game"
  },
  "Phione": {
-  "ability": "Hydration",
-  "nature": "Bold",
-  "evs": "252 HP / 252 Def / 4 SpD",
+  "ability": "HYDRATION",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
   "item": "Phione Crest",
   "moves": [
    "Scald",

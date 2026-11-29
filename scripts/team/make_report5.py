@@ -295,8 +295,7 @@ def verify_mon(d, ab, nat, evs, item, moves):
         out.append(f"Ability: {d.get('ability')} → {ab} (Ability Capsule)")
     if d.get('nature') != nat:
         out.append(f"Nature: {d.get('nature')} → {nat} (mint)")
-    if (d.get('level') or CAP) < CAP:
-        out.append(f"Lv {d['level']} → {CAP}")
+    # v8.1 (29 Nov Vincent): level-up warnings are disabled permanently (ignore Pokémon levels on all cards)
     _target = [m for m, _ in moves]
     _gone = [m for m in d['moves'] if m not in _target]
     for m in _target:
@@ -739,7 +738,9 @@ for _p in promo:
 _promo_species = {p.get('owned') for p in promo} | {p.get('final') for p in promo}
 # v7 (29 Nov Vincent): also check EVO_MERGE pre-evos in cur so Alakazam / Farigiraf custom_cards promote their Kadabra / Girafarig
 _PRE_FOR = {v: k for k, v in _EVO_MERGE.items()}  # evo → pre-evo (e.g. Alakazam → Kadabra)
-for _sp, _cc in _CUSTOM_CARDS.items():
+# v8.1 (29 Nov Vincent): custom_cards inject is permanently disabled when freeze_active_builds is on.
+# Party / Active builds come from the save export; only To-do cards fire for 0-EV / missing item / illegal moves.
+for _sp, _cc in ([] if _FREEZE_ACTIVE else _CUSTOM_CARDS.items()):
     # v7.9 (29 Nov Vincent): force an inject for Farigiraf/Ribombee even when already in Active (the user wants the card)
     _force_inject = _sp in {'Farigiraf', 'Ribombee'}
     if _sp in _promo_species and not _force_inject: continue
@@ -844,33 +845,35 @@ def _protected(sp, item=''):
     if r.get('kind') in _PROTECT: return True
     if (item or '').endswith('Crest') or (r.get('item') or '').endswith('Crest') or 'Aevian' in nm or 'Hisui' in nm or 'Alola' in nm or 'Galar' in nm or 'Paldea' in nm: return True
     return False
-for d in cur:
-    # v2.1: blocklist and overflow_force applied before tier gate
-    _nm = (_ROWS.get(d['species']) or {}).get('name') or d['species']
-    if d['box'] in ('Active', 'Staging') and (_nm in _BLOCKLIST or d['species'] in _BLOCKLIST) and d['n'] not in ACTIONS:
-        cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow (v2.1 blocklist)", 'mid'))
-        ACTIONS[d['n']] = 'Move to Overflow'
-    if d['box'] in ('Active', 'Staging') and (_nm in _OVF_FORCE or d['species'] in _OVF_FORCE) and d['n'] not in ACTIONS:
-        cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow (v2.1 demote)", 'mid'))
-        ACTIONS[d['n']] = 'Move to Overflow'
-    if d['box'] == 'Active' and _TT.get(d['species']) in ('C', 'D') and d['n'] not in ACTIONS and not any(disp(x) == d['species'] for x in _SIX) and not _protected(d['species'], d.get('item')):
-        cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow ({_TT[d['species']]} tier)", 'mid'))
-        ACTIONS[d['n']] = 'Move to Overflow'
-for d in cur:
-    if d['box'] == 'Active' and d['species'] in party and d['species'] in IDEAL and d['n'] not in ACTIONS:
-        cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow. It's a second copy of the one in your party.", 'mid'))
-        ACTIONS[d['n']] = 'Move to Overflow (duplicate)'
-# 23 Nov: S / A Pokemon stuck in Overflow join Active (the Planner's pool) unless Party / Active already holds that final form
+# v8.1 (29 Nov Vincent): with freeze_active_builds, box-move auto-evict / auto-promote logic is permanently disabled.
+# Party + Active + Overflow stay exactly as the save export has them; only explicit state.force_actions / blocklist fire.
+if not _FREEZE_ACTIVE:
+    for d in cur:
+        _nm = (_ROWS.get(d['species']) or {}).get('name') or d['species']
+        if d['box'] in ('Active', 'Staging') and (_nm in _BLOCKLIST or d['species'] in _BLOCKLIST) and d['n'] not in ACTIONS:
+            cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow (v2.1 blocklist)", 'mid'))
+            ACTIONS[d['n']] = 'Move to Overflow'
+        if d['box'] in ('Active', 'Staging') and (_nm in _OVF_FORCE or d['species'] in _OVF_FORCE) and d['n'] not in ACTIONS:
+            cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow (v2.1 demote)", 'mid'))
+            ACTIONS[d['n']] = 'Move to Overflow'
+        if d['box'] == 'Active' and _TT.get(d['species']) in ('C', 'D') and d['n'] not in ACTIONS and not any(disp(x) == d['species'] for x in _SIX) and not _protected(d['species'], d.get('item')):
+            cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow ({_TT[d['species']]} tier)", 'mid'))
+            ACTIONS[d['n']] = 'Move to Overflow'
+    for d in cur:
+        if d['box'] == 'Active' and d['species'] in party and d['species'] in IDEAL and d['n'] not in ACTIONS:
+            cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow. It's a second copy of the one in your party.", 'mid'))
+            ACTIONS[d['n']] = 'Move to Overflow (duplicate)'
 try:
     _FIN = {_r['owned_as']: _r['name'] for _r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'tier_all.json')))['rows'] if _r.get('owned_as') and _r.get('kind') != 'crest'}
 except Exception:
     _FIN = {}
 _inpool = {_FIN.get(d['species'], d['species']) for d in cur if d['box'] in ('Party', 'Active')}
-for d in cur:
-    f_ = _FIN.get(d['species'], d['species'])
-    if d['box'] == 'Overflow' and _TT.get(d['species']) in ('S', 'A') and f_ not in _inpool and d['n'] not in ACTIONS:
-        ACTIONS[d['n']] = 'Move to Active'; _inpool.add(f_)
-        cut_todo.append((f"{d['species']} (#{d['n']}): move to Active ({_TT[d['species']]} tier)", 'mid'))
+if not _FREEZE_ACTIVE:
+    for d in cur:
+        f_ = _FIN.get(d['species'], d['species'])
+        if d['box'] == 'Overflow' and _TT.get(d['species']) in ('S', 'A') and f_ not in _inpool and d['n'] not in ACTIONS:
+            ACTIONS[d['n']] = 'Move to Active'; _inpool.add(f_)
+            cut_todo.append((f"{d['species']} (#{d['n']}): move to Active ({_TT[d['species']]} tier)", 'mid'))
 for sp, why in {}.items():   # 23 Nov: cuts.json 'maybe' retired too
     hits = [d for d in cur if d['box'] == 'Active' and d['species'] == sp]
     if hits:
@@ -888,7 +891,12 @@ SPECIALISTS['Meowscarada'] = 'your starter'
 # staging box: every mon gets a verdict (Active needs A tier on its own and a species not already in Party/Active)
 _have = {d['final'] for d in cur if d['box'] in ('Party', 'Active')}
 _to_act, _to_ovf = [], []
-for d in cur:
+if _FREEZE_ACTIVE:
+    # v8.1: Staging-box auto-promote disabled — Active roster stays exactly as the save export has it
+    cur_iter_for_staging = []
+else:
+    cur_iter_for_staging = cur
+for d in cur_iter_for_staging:
     if d['box'] != 'Staging':
         continue
     spec = d['species'] in SPECIALISTS
@@ -919,7 +927,7 @@ for d in cur:
         if d.get('nature') not in _nats: _iss.append(f"Nature: {d.get('nature')} → {_nat} (mint)")
         if d.get('capsule') and d['capsule'][0].replace(' ', '').lower() != (d.get('ability') or '').replace(' ', '').lower():
             _iss.append(f"Ability: {d.get('ability')} → {d['capsule'][0]} (Ability Capsule)")
-        if (d.get('level') or CAP) < CAP: _iss.append(f"Lv {d['level']} → {CAP}")
+        # v8.1 (29 Nov Vincent): level-up lines disabled permanently
         _tb = next((t for t in TEAM if t[1] == d['final']), None)   # a team species: its build follows the team set
         _itm = _tb[6] if _tb else best_item([m for m in list(d['attacks'])[:3]], _ph, ((d.get('capsule') or [None])[0] or d.get('ability') or ''))
         if _itm and (d.get('item') or '') != _itm: _iss.append(f"Item: {d.get('item') or 'none'} → {_itm}")
@@ -1001,7 +1009,8 @@ for c in sorted(_cards, key=lambda c: c[0]):
         _seen[nm_] = (c[0], c[1], c[2], list(c[3]))
 _cards = list(_seen.values())
 # v7.9 (29 Nov Vincent): force Farigiraf card for #475 Girafarig if not already generated
-_gira = next((d for d in cur if d['n'] == 475 and d['species'] == 'Girafarig'), None)
+# v8.1 (29 Nov Vincent): disabled permanently under freeze_active_builds — the save export is authoritative
+_gira = None if _FREEZE_ACTIVE else next((d for d in cur if d['n'] == 475 and d['species'] == 'Girafarig'), None)
 if _gira and not any(c[1] == 'Farigiraf' for c in _cards):
     _cc_fg = _CUSTOM_CARDS.get('Farigiraf') or {}
     _fg_lines = ['Evolve into Farigiraf (level up knowing Twin Beam)',
