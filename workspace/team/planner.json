@@ -294,16 +294,16 @@
   }
  ],
  "main": [
-  "DARK",
   "FIRE",
+  "DARK",
   "POISON",
   "DRAGON"
  ],
  "atk": {
-  "DARK": [
+  "FIRE": [
    "Giratina"
   ],
-  "FIRE": [
+  "DARK": [
    "Giratina"
   ],
   "POISON": [
@@ -478,8 +478,8 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DARK": 0.5,
     "FIRE": 2.0,
+    "DARK": 0.5,
     "POISON": 2.0,
     "DRAGON": 0.0
    },
@@ -548,8 +548,8 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DARK": 0.5,
     "FIRE": 2.0,
+    "DARK": 0.5,
     "POISON": 2.0,
     "DRAGON": 1.0
    },
@@ -617,8 +617,8 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DARK": 1.0,
     "FIRE": 1.0,
+    "DARK": 1.0,
     "POISON": 1.0,
     "DRAGON": 1.0
    },
@@ -687,8 +687,8 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DARK": 1.0,
     "FIRE": 0.5,
+    "DARK": 1.0,
     "POISON": 0.5,
     "DRAGON": 1.0
    },
@@ -757,8 +757,8 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DARK": 1.0,
     "FIRE": 0.5,
+    "DARK": 1.0,
     "POISON": 1.0,
     "DRAGON": 1.0
    },
@@ -827,8 +827,8 @@
    "worst_foe": "Giratina",
    "safe": 0,
    "mult": {
-    "DARK": 1.0,
     "FIRE": 0.25,
+    "DARK": 1.0,
     "POISON": 0.5,
     "DRAGON": 1.0
    },

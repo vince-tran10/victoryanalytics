@@ -445,16 +445,17 @@ for _name, _n, _sid, _title, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
                   f'<ul class="ctr-b"><li><b>Ability</b> {E(_ab)}</li><li><b>Item</b> {E(_it)}</li><li><b>Nature</b> {E(_nat)}</li><li><b>EVs</b> {E(_evs)}</li></ul>'
                   + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in _mvs) + '</div>'
                   f'<div class="pans">{E(_why)}</div></li>')
-# v7.2 (29 Nov Vincent): Remote PC lives directly UNDER the Party order card
+# v7.3 (29 Nov Vincent): Team tab order = 1) your team of 6 (open) → 2) Remote PC swaps (collapsed) → 3) everything else collapsed
 _RPC_BLOCK = ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
-              '<div class="pmuted">Keep the 6 above as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
+              '<div class="pmuted">Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
               f'<ul class="ctrl">{_rpc_html}</ul></details>')
-# insert immediately after the Party-order details block
-_po_end = HB.find('</details>', HB.find('Party order (locked)'))
-if _po_end >= 0:
-    HB = HB[:_po_end + len('</details>')] + _RPC_BLOCK + HB[_po_end + len('</details>'):]
-else:
-    HB += _RPC_BLOCK
+# Extract "Your team" open-article and lift it to the very top, then put Remote PC right under it
+import re as _re_lift
+_m_yt = _re_lift.search(r'<article class="plc"><h3>Your team</h3>.*?</article>', HB, _re_lift.S)
+_yt_block = _m_yt.group(0) if _m_yt else ''
+if _yt_block:
+    HB = HB.replace(_yt_block, '')
+HB = _yt_block + _RPC_BLOCK + HB
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
 _BENCH_PROFILES = {
