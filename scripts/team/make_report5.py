@@ -704,8 +704,22 @@ try:
 except Exception:
     _TT = {}
 _SIX = set(json.load(open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'state.json'))).get('team') or [])
+_ST = json.load(open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'state.json')))
+_KEEP = set(_ST.get('active_keep') or [])
+_PROTECT = set(_ST.get('protect_active_kinds') or [])   # 29 Nov: never demote Aevians or crest holders
+try:
+    _ROWS = {r['owned_as']: r for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'tier_all.json')))['rows'] if r.get('owned_as')}
+except Exception: _ROWS = {}
+def _protected(sp, item=''):
+    if sp in _KEEP: return True
+    r = _ROWS.get(sp) or {}
+    nm = r.get('name') or sp
+    if nm in _KEEP: return True
+    if r.get('kind') in _PROTECT: return True
+    if (item or '').endswith('Crest') or (r.get('item') or '').endswith('Crest') or 'Aevian' in nm or 'Hisui' in nm or 'Alola' in nm or 'Galar' in nm or 'Paldea' in nm: return True
+    return False
 for d in cur:
-    if d['box'] == 'Active' and _TT.get(d['species']) in ('C', 'D') and d['n'] not in ACTIONS and not any(disp(x) == d['species'] for x in _SIX):
+    if d['box'] == 'Active' and _TT.get(d['species']) in ('C', 'D') and d['n'] not in ACTIONS and not any(disp(x) == d['species'] for x in _SIX) and not _protected(d['species'], d.get('item')):
         cut_todo.append((f"{d['species']} (#{d['n']}): move to Overflow ({_TT[d['species']]} tier)", 'mid'))
         ACTIONS[d['n']] = 'Move to Overflow'
 for d in cur:

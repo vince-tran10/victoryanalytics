@@ -1624,13 +1624,13 @@
    "Lead",
    "outspeeds 88%"
   ],
-  "Omastar": [
-   "Closer",
-   "Shell Smash"
-  ],
   "Audino": [
    "Attacker",
    ""
+  ],
+  "Omastar": [
+   "Closer",
+   "Shell Smash"
   ],
   "Golisopod": [
    "Attacker",
@@ -1736,11 +1736,11 @@
    "Lead",
    "outspeeds 89%"
   ],
-  "Graveler": [
+  "Wormadam (Sandy Cloak)": [
    "Attacker",
    ""
   ],
-  "Wormadam (Sandy Cloak)": [
+  "Graveler": [
    "Attacker",
    ""
   ],
@@ -1956,11 +1956,11 @@
    "Attacker",
    ""
   ],
-  "Dugtrio": [
+  "Boldore": [
    "Attacker",
    ""
   ],
-  "Boldore": [
+  "Dugtrio": [
    "Attacker",
    ""
   ],
@@ -6370,6 +6370,10 @@
     ]
    ]
   },
+  "Audino": {
+   "s": [],
+   "d": []
+  },
   "Omastar": {
    "s": [
     [
@@ -6383,10 +6387,6 @@
      "Shell Smash sweeper"
     ]
    ]
-  },
-  "Audino": {
-   "s": [],
-   "d": []
   },
   "Golisopod": {
    "s": [
@@ -6537,8 +6537,18 @@
    ]
   },
   "Phione": {
-   "s": [],
-   "d": []
+   "s": [
+    [
+     "A",
+     "Acid Armor sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Acid Armor sweeper"
+    ]
+   ]
   },
   "Exploud": {
    "s": [],
@@ -6780,6 +6790,15 @@
    "s": [],
    "d": []
   },
+  "Wormadam (Sandy Cloak)": {
+   "s": [],
+   "d": [
+    [
+     "B",
+     "Bulldoze"
+    ]
+   ]
+  },
   "Graveler": {
    "s": [
     [
@@ -6791,15 +6810,6 @@
     [
      "E",
      "Sturdy"
-    ]
-   ]
-  },
-  "Wormadam (Sandy Cloak)": {
-   "s": [],
-   "d": [
-    [
-     "B",
-     "Bulldoze"
     ]
    ]
   },
@@ -7412,20 +7422,6 @@
    "s": [],
    "d": []
   },
-  "Dugtrio": {
-   "s": [
-    [
-     "A",
-     "Fast cleaner (Speed 120)"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Fast cleaner (Speed 120)"
-    ]
-   ]
-  },
   "Boldore": {
    "s": [
     [
@@ -7437,6 +7433,20 @@
     [
      "E",
      "Sturdy"
+    ]
+   ]
+  },
+  "Dugtrio": {
+   "s": [
+    [
+     "A",
+     "Fast cleaner (Speed 120)"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Fast cleaner (Speed 120)"
     ]
    ]
   },

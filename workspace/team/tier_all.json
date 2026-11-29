@@ -16957,8 +16957,8 @@
    "meta": 0.975,
    "meta_label": "NatDex OU 21.4% | NatDex Doubles 0.2%",
    "general": 0.919,
-   "blend": 0.437,
-   "game_pct": 0.128,
+   "blend": 0.436,
+   "game_pct": 0.126,
    "n_all": 35,
    "ability": "REGENERATOR",
    "abilities": [
@@ -19632,7 +19632,7 @@
    },
    "bst": 454,
    "fight": 0.053,
-   "fight_pct": 0.321,
+   "fight_pct": 0.324,
    "meta": 0.15,
    "meta_label": "unranked",
    "general": 0.169,
@@ -21252,7 +21252,7 @@
    "meta_label": "RU 12.9% | NatDex Doubles 2.7%",
    "general": 0.421,
    "blend": 0.397,
-   "game_pct": 0.286,
+   "game_pct": 0.285,
    "n_all": 35,
    "ability": "SANDFORCE",
    "abilities": [
@@ -24657,8 +24657,8 @@
    "meta": 0.346,
    "meta_label": "RU 11.8% | NatDex Doubles 0.2%",
    "general": 0.334,
-   "blend": 0.358,
-   "game_pct": 0.226,
+   "blend": 0.357,
+   "game_pct": 0.225,
    "n_all": 35,
    "ability": "UNAWARE",
    "abilities": [
@@ -29065,7 +29065,7 @@
    },
    "bst": 515,
    "fight": 0.056,
-   "fight_pct": 0.324,
+   "fight_pct": 0.326,
    "meta": 0.202,
    "meta_label": "Doubles OU 0.6% | OU 0.2%",
    "general": 0.243,
@@ -36954,129 +36954,6 @@
    "tier": "D"
   },
   {
-   "name": "Omastar",
-   "kind": "regular",
-   "crest": "",
-   "zoro_partner": null,
-   "sid": "OMASTAR",
-   "form": "0",
-   "types": [
-    "ROCK",
-    "WATER"
-   ],
-   "base": {
-    "HP": 70,
-    "Atk": 60,
-    "Def": 125,
-    "SpA": 115,
-    "SpD": 70,
-    "Spe": 55
-   },
-   "bst": 495,
-   "fight": 0.132,
-   "fight_pct": 0.535,
-   "meta": 0.15,
-   "meta_label": "NatDex Doubles 0.1% | NatDex OU 0.0%",
-   "general": 0.187,
-   "blend": 0.259,
-   "game_pct": 0.226,
-   "n_all": 35,
-   "ability": "SWIFTSWIM",
-   "abilities": [
-    "SWIFTSWIM",
-    "SHELLARMOR",
-    "WEAKARMOR"
-   ],
-   "nature": "Modest",
-   "evs": {
-    "SpA": 252,
-    "HP": 252,
-    "SpD": 4
-   },
-   "cat": "Special",
-   "attacks": [
-    "Ancient Power",
-    "Surf"
-   ],
-   "legal": [
-    "ANCIENTPOWER",
-    "ATTRACT",
-    "AURORABEAM",
-    "BIDE",
-    "BIND",
-    "BITE",
-    "BRINE",
-    "BUBBLEBEAM",
-    "CONFIDE",
-    "CONSTRICT",
-    "CRUNCH",
-    "DELUGE",
-    "DOUBLETEAM",
-    "FACADE",
-    "FALSESWIPE",
-    "HAZE",
-    "HIDDENPOWER",
-    "KNOCKOFF",
-    "LEER",
-    "MUDBARRAGE",
-    "MUDSHOT",
-    "PINMISSILE",
-    "PROTECT",
-    "REFLECTTYPE",
-    "REST",
-    "ROCKBLAST",
-    "ROCKCLIMB",
-    "ROCKPOLISH",
-    "ROCKSMASH",
-    "ROCKTOMB",
-    "ROLLOUT",
-    "ROUND",
-    "SANDATTACK",
-    "SECRETPOWER",
-    "SHELLSMASH",
-    "SLAM",
-    "SLEEPTALK",
-    "SNORE",
-    "SPIKECANNON",
-    "SUPERSONIC",
-    "SURF",
-    "SWAGGER",
-    "THIEF",
-    "TICKLE",
-    "WATERGUN",
-    "WATERPULSE",
-    "WHIRLPOOL",
-    "WITHDRAW",
-    "WRINGOUT"
-   ],
-   "where": "Overflow",
-   "dump": 278,
-   "owned_as": "Omastar",
-   "evo": "",
-   "per_fight": {
-    "clown": 0.132
-   },
-   "counters": [],
-   "stats": {
-    "HP": 227,
-    "Atk": 92,
-    "Def": 187,
-    "SpA": 236,
-    "SpD": 116,
-    "Spe": 96
-   },
-   "tags": [
-    "speed"
-   ],
-   "ctr_share": 0.099,
-   "ctr_pct": 0.46,
-   "kit": [
-    "Win condition"
-   ],
-   "team": 0.342,
-   "tier": "D"
-  },
-  {
    "name": "Audino",
    "kind": "regular",
    "crest": "",
@@ -37100,7 +36977,7 @@
    "meta": 0.15,
    "meta_label": "NatDex Doubles 0.3% | NatDex OU 0.0%",
    "general": 0.165,
-   "blend": 0.258,
+   "blend": 0.259,
    "game_pct": 0.535,
    "n_all": 35,
    "ability": "KLUTZ",
@@ -37203,11 +37080,134 @@
     "speed"
    ],
    "ctr_share": 0.039,
-   "ctr_pct": 0.167,
+   "ctr_pct": 0.17,
    "kit": [
     "Immunity"
    ],
-   "team": 0.167,
+   "team": 0.168,
+   "tier": "D"
+  },
+  {
+   "name": "Omastar",
+   "kind": "regular",
+   "crest": "",
+   "zoro_partner": null,
+   "sid": "OMASTAR",
+   "form": "0",
+   "types": [
+    "ROCK",
+    "WATER"
+   ],
+   "base": {
+    "HP": 70,
+    "Atk": 60,
+    "Def": 125,
+    "SpA": 115,
+    "SpD": 70,
+    "Spe": 55
+   },
+   "bst": 495,
+   "fight": 0.132,
+   "fight_pct": 0.535,
+   "meta": 0.15,
+   "meta_label": "NatDex Doubles 0.1% | NatDex OU 0.0%",
+   "general": 0.187,
+   "blend": 0.259,
+   "game_pct": 0.224,
+   "n_all": 35,
+   "ability": "SWIFTSWIM",
+   "abilities": [
+    "SWIFTSWIM",
+    "SHELLARMOR",
+    "WEAKARMOR"
+   ],
+   "nature": "Modest",
+   "evs": {
+    "SpA": 252,
+    "HP": 252,
+    "SpD": 4
+   },
+   "cat": "Special",
+   "attacks": [
+    "Ancient Power",
+    "Surf"
+   ],
+   "legal": [
+    "ANCIENTPOWER",
+    "ATTRACT",
+    "AURORABEAM",
+    "BIDE",
+    "BIND",
+    "BITE",
+    "BRINE",
+    "BUBBLEBEAM",
+    "CONFIDE",
+    "CONSTRICT",
+    "CRUNCH",
+    "DELUGE",
+    "DOUBLETEAM",
+    "FACADE",
+    "FALSESWIPE",
+    "HAZE",
+    "HIDDENPOWER",
+    "KNOCKOFF",
+    "LEER",
+    "MUDBARRAGE",
+    "MUDSHOT",
+    "PINMISSILE",
+    "PROTECT",
+    "REFLECTTYPE",
+    "REST",
+    "ROCKBLAST",
+    "ROCKCLIMB",
+    "ROCKPOLISH",
+    "ROCKSMASH",
+    "ROCKTOMB",
+    "ROLLOUT",
+    "ROUND",
+    "SANDATTACK",
+    "SECRETPOWER",
+    "SHELLSMASH",
+    "SLAM",
+    "SLEEPTALK",
+    "SNORE",
+    "SPIKECANNON",
+    "SUPERSONIC",
+    "SURF",
+    "SWAGGER",
+    "THIEF",
+    "TICKLE",
+    "WATERGUN",
+    "WATERPULSE",
+    "WHIRLPOOL",
+    "WITHDRAW",
+    "WRINGOUT"
+   ],
+   "where": "Overflow",
+   "dump": 278,
+   "owned_as": "Omastar",
+   "evo": "",
+   "per_fight": {
+    "clown": 0.132
+   },
+   "counters": [],
+   "stats": {
+    "HP": 227,
+    "Atk": 92,
+    "Def": 187,
+    "SpA": 236,
+    "SpD": 116,
+    "Spe": 96
+   },
+   "tags": [
+    "speed"
+   ],
+   "ctr_share": 0.099,
+   "ctr_pct": 0.46,
+   "kit": [
+    "Win condition"
+   ],
+   "team": 0.342,
    "tier": "D"
   },
   {
@@ -37328,11 +37328,11 @@
     "speed"
    ],
    "ctr_share": 0.039,
-   "ctr_pct": 0.167,
+   "ctr_pct": 0.17,
    "kit": [
     "STAB priority"
    ],
-   "team": 0.167,
+   "team": 0.168,
    "tier": "D"
   },
   {
@@ -37462,6 +37462,111 @@
     "Disruption"
    ],
    "team": 0.224,
+   "tier": "D"
+  },
+  {
+   "name": "Phione",
+   "kind": "crest",
+   "crest": "Phione Crest",
+   "zoro_partner": null,
+   "sid": "PHIONE",
+   "form": "0",
+   "types": [
+    "WATER"
+   ],
+   "base": {
+    "HP": 80,
+    "Atk": 80,
+    "Def": 80,
+    "SpA": 80,
+    "SpD": 80,
+    "Spe": 80
+   },
+   "bst": 480,
+   "fight": 0.056,
+   "fight_pct": 0.329,
+   "meta": 0.55,
+   "meta_label": "Community rating (Phione Crest) | W: +50% defences and Aqua Ring | F4: \"whoever designed Phione Crest has my respect\"",
+   "general": 0.54,
+   "blend": 0.257,
+   "game_pct": 0.127,
+   "n_all": 35,
+   "ability": "HYDRATION",
+   "abilities": [
+    "HYDRATION"
+   ],
+   "nature": "Adamant",
+   "evs": {
+    "Atk": 252,
+    "HP": 252,
+    "SpD": 4
+   },
+   "cat": "Physical",
+   "attacks": [
+    "Signal Beam",
+    "Surf",
+    "Facade"
+   ],
+   "legal": [
+    "ACIDARMOR",
+    "AQUARING",
+    "BOUNCE",
+    "BUBBLE",
+    "BUBBLEBEAM",
+    "CHARM",
+    "CHILLINGWATER",
+    "CONFIDE",
+    "DELUGE",
+    "DIVE",
+    "DOUBLETEAM",
+    "FACADE",
+    "FALSESWIPE",
+    "FLING",
+    "GRASSKNOT",
+    "HAZE",
+    "HELPINGHAND",
+    "HIDDENPOWER",
+    "MUDBARRAGE",
+    "PROTECT",
+    "REST",
+    "ROUND",
+    "SAFEGUARD",
+    "SECRETPOWER",
+    "SIGNALBEAM",
+    "SLEEPTALK",
+    "SNORE",
+    "SUPERSONIC",
+    "SURF",
+    "SWAGGER",
+    "UPROAR",
+    "WATERGUN",
+    "WATERPULSE",
+    "WATERSPORT",
+    "WHIRLPOOL"
+   ],
+   "where": "Overflow",
+   "dump": 304,
+   "owned_as": "Phione",
+   "evo": "",
+   "per_fight": {
+    "clown": 0.056
+   },
+   "counters": [],
+   "stats": {
+    "HP": 240,
+    "Atk": 187,
+    "Def": 193,
+    "SpA": 116,
+    "SpD": 193,
+    "Spe": 129
+   },
+   "tags": [
+    "helping"
+   ],
+   "ctr_share": 0.037,
+   "ctr_pct": 0.151,
+   "kit": [],
+   "team": 0.091,
    "tier": "D"
   },
   {
@@ -38348,111 +38453,6 @@
    "tier": "D"
   },
   {
-   "name": "Phione",
-   "kind": "crest",
-   "crest": "Phione Crest",
-   "zoro_partner": null,
-   "sid": "PHIONE",
-   "form": "0",
-   "types": [
-    "WATER"
-   ],
-   "base": {
-    "HP": 80,
-    "Atk": 80,
-    "Def": 80,
-    "SpA": 80,
-    "SpD": 80,
-    "Spe": 80
-   },
-   "bst": 480,
-   "fight": 0.056,
-   "fight_pct": 0.329,
-   "meta": 0.55,
-   "meta_label": "Community rating (Phione Crest) | W: +50% defences and Aqua Ring | F4: \"whoever designed Phione Crest has my respect\"",
-   "general": 0.54,
-   "blend": 0.251,
-   "game_pct": 0.085,
-   "n_all": 35,
-   "ability": "HYDRATION",
-   "abilities": [
-    "HYDRATION"
-   ],
-   "nature": "Adamant",
-   "evs": {
-    "Atk": 252,
-    "HP": 252,
-    "SpD": 4
-   },
-   "cat": "Physical",
-   "attacks": [
-    "Signal Beam",
-    "Surf",
-    "Facade"
-   ],
-   "legal": [
-    "ACIDARMOR",
-    "AQUARING",
-    "BOUNCE",
-    "BUBBLE",
-    "BUBBLEBEAM",
-    "CHARM",
-    "CHILLINGWATER",
-    "CONFIDE",
-    "DELUGE",
-    "DIVE",
-    "DOUBLETEAM",
-    "FACADE",
-    "FALSESWIPE",
-    "FLING",
-    "GRASSKNOT",
-    "HAZE",
-    "HELPINGHAND",
-    "HIDDENPOWER",
-    "MUDBARRAGE",
-    "PROTECT",
-    "REST",
-    "ROUND",
-    "SAFEGUARD",
-    "SECRETPOWER",
-    "SIGNALBEAM",
-    "SLEEPTALK",
-    "SNORE",
-    "SUPERSONIC",
-    "SURF",
-    "SWAGGER",
-    "UPROAR",
-    "WATERGUN",
-    "WATERPULSE",
-    "WATERSPORT",
-    "WHIRLPOOL"
-   ],
-   "where": "Overflow",
-   "dump": 304,
-   "owned_as": "Phione",
-   "evo": "",
-   "per_fight": {
-    "clown": 0.056
-   },
-   "counters": [],
-   "stats": {
-    "HP": 240,
-    "Atk": 187,
-    "Def": 193,
-    "SpA": 116,
-    "SpD": 193,
-    "Spe": 129
-   },
-   "tags": [
-    "helping"
-   ],
-   "ctr_share": 0.039,
-   "ctr_pct": 0.167,
-   "kit": [],
-   "team": 0.1,
-   "tier": "D"
-  },
-  {
    "name": "Exploud",
    "kind": "regular",
    "crest": "",
@@ -38993,8 +38993,8 @@
    "meta": 0.15,
    "meta_label": "unranked",
    "general": 0.171,
-   "blend": 0.247,
-   "game_pct": 0.223,
+   "blend": 0.246,
+   "game_pct": 0.222,
    "n_all": 35,
    "ability": "MOLDBREAKER",
    "abilities": [
@@ -40617,134 +40617,6 @@
    "tier": "D"
   },
   {
-   "name": "Graveler",
-   "kind": "regular",
-   "crest": "",
-   "zoro_partner": null,
-   "sid": "GRAVELER",
-   "form": "0",
-   "types": [
-    "ROCK",
-    "GROUND"
-   ],
-   "base": {
-    "HP": 55,
-    "Atk": 95,
-    "Def": 115,
-    "SpA": 45,
-    "SpD": 45,
-    "Spe": 35
-   },
-   "bst": 390,
-   "fight": 0.032,
-   "fight_pct": 0.269,
-   "meta": 0.15,
-   "meta_label": "unranked",
-   "general": 0.14,
-   "blend": 0.233,
-   "game_pct": 0.201,
-   "n_all": 35,
-   "ability": "STURDY",
-   "abilities": [
-    "ROCKHEAD",
-    "STURDY",
-    "SANDVEIL"
-   ],
-   "nature": "Adamant",
-   "evs": {
-    "Atk": 252,
-    "HP": 252,
-    "SpD": 4
-   },
-   "cat": "Physical",
-   "attacks": [
-    "Stone Edge",
-    "Earthquake",
-    "Hammer Arm"
-   ],
-   "legal": [
-    "ATTRACT",
-    "AUTOTOMIZE",
-    "BLOCK",
-    "BULLDOZE",
-    "CONFIDE",
-    "CURSE",
-    "DEFENSECURL",
-    "DIG",
-    "DOUBLEEDGE",
-    "DOUBLETEAM",
-    "DYNAMICPUNCH",
-    "EARTHQUAKE",
-    "EXPLOSION",
-    "FACADE",
-    "FALSESWIPE",
-    "FLAIL",
-    "FLING",
-    "HAMMERARM",
-    "HARDEN",
-    "HIDDENPOWER",
-    "INCINERATE",
-    "MAGMADRIFT",
-    "MAGNITUDE",
-    "MEGAPUNCH",
-    "MUDBARRAGE",
-    "MUDSHOT",
-    "MUDSPORT",
-    "NATUREPOWER",
-    "POWERUPPUNCH",
-    "PROTECT",
-    "REST",
-    "ROCKBLAST",
-    "ROCKCLIMB",
-    "ROCKPOLISH",
-    "ROCKSMASH",
-    "ROCKTHROW",
-    "ROCKTOMB",
-    "ROLLOUT",
-    "ROUND",
-    "SCARYFACE",
-    "SECRETPOWER",
-    "SELFDESTRUCT",
-    "SLEEPTALK",
-    "SMACKDOWN",
-    "SNORE",
-    "STACKINGSHOT",
-    "STEALTHROCK",
-    "STONEEDGE",
-    "SWAGGER",
-    "TACKLE",
-    "TAKEDOWN",
-    "WIDEGUARD"
-   ],
-   "where": "Overflow",
-   "dump": 152,
-   "owned_as": "Geodude",
-   "evo": "Graveler (Level 25)",
-   "per_fight": {
-    "clown": 0.032
-   },
-   "counters": [],
-   "stats": {
-    "HP": 207,
-    "Atk": 207,
-    "Def": 174,
-    "SpA": 74,
-    "SpD": 84,
-    "Spe": 70
-   },
-   "tags": [
-    "guard",
-    "speed"
-   ],
-   "ctr_share": 0.097,
-   "ctr_pct": 0.446,
-   "kit": [
-    "Immunity"
-   ],
-   "team": 0.335,
-   "tier": "D"
-  },
-  {
    "name": "Wormadam (Sandy Cloak)",
    "kind": "regular",
    "crest": "",
@@ -40861,6 +40733,134 @@
     "Immunity"
    ],
    "team": 0.307,
+   "tier": "D"
+  },
+  {
+   "name": "Graveler",
+   "kind": "regular",
+   "crest": "",
+   "zoro_partner": null,
+   "sid": "GRAVELER",
+   "form": "0",
+   "types": [
+    "ROCK",
+    "GROUND"
+   ],
+   "base": {
+    "HP": 55,
+    "Atk": 95,
+    "Def": 115,
+    "SpA": 45,
+    "SpD": 45,
+    "Spe": 35
+   },
+   "bst": 390,
+   "fight": 0.032,
+   "fight_pct": 0.269,
+   "meta": 0.15,
+   "meta_label": "unranked",
+   "general": 0.14,
+   "blend": 0.232,
+   "game_pct": 0.199,
+   "n_all": 35,
+   "ability": "STURDY",
+   "abilities": [
+    "ROCKHEAD",
+    "STURDY",
+    "SANDVEIL"
+   ],
+   "nature": "Adamant",
+   "evs": {
+    "Atk": 252,
+    "HP": 252,
+    "SpD": 4
+   },
+   "cat": "Physical",
+   "attacks": [
+    "Stone Edge",
+    "Earthquake",
+    "Hammer Arm"
+   ],
+   "legal": [
+    "ATTRACT",
+    "AUTOTOMIZE",
+    "BLOCK",
+    "BULLDOZE",
+    "CONFIDE",
+    "CURSE",
+    "DEFENSECURL",
+    "DIG",
+    "DOUBLEEDGE",
+    "DOUBLETEAM",
+    "DYNAMICPUNCH",
+    "EARTHQUAKE",
+    "EXPLOSION",
+    "FACADE",
+    "FALSESWIPE",
+    "FLAIL",
+    "FLING",
+    "HAMMERARM",
+    "HARDEN",
+    "HIDDENPOWER",
+    "INCINERATE",
+    "MAGMADRIFT",
+    "MAGNITUDE",
+    "MEGAPUNCH",
+    "MUDBARRAGE",
+    "MUDSHOT",
+    "MUDSPORT",
+    "NATUREPOWER",
+    "POWERUPPUNCH",
+    "PROTECT",
+    "REST",
+    "ROCKBLAST",
+    "ROCKCLIMB",
+    "ROCKPOLISH",
+    "ROCKSMASH",
+    "ROCKTHROW",
+    "ROCKTOMB",
+    "ROLLOUT",
+    "ROUND",
+    "SCARYFACE",
+    "SECRETPOWER",
+    "SELFDESTRUCT",
+    "SLEEPTALK",
+    "SMACKDOWN",
+    "SNORE",
+    "STACKINGSHOT",
+    "STEALTHROCK",
+    "STONEEDGE",
+    "SWAGGER",
+    "TACKLE",
+    "TAKEDOWN",
+    "WIDEGUARD"
+   ],
+   "where": "Overflow",
+   "dump": 152,
+   "owned_as": "Geodude",
+   "evo": "Graveler (Level 25)",
+   "per_fight": {
+    "clown": 0.032
+   },
+   "counters": [],
+   "stats": {
+    "HP": 207,
+    "Atk": 207,
+    "Def": 174,
+    "SpA": 74,
+    "SpD": 84,
+    "Spe": 70
+   },
+   "tags": [
+    "guard",
+    "speed"
+   ],
+   "ctr_share": 0.097,
+   "ctr_pct": 0.446,
+   "kit": [
+    "Immunity"
+   ],
+   "team": 0.335,
    "tier": "D"
   },
   {
@@ -41530,7 +41530,7 @@
    "meta_label": "NatDex Doubles 0.1% | NatDex UU 0.2%",
    "general": 0.187,
    "blend": 0.225,
-   "game_pct": 0.183,
+   "game_pct": 0.181,
    "n_all": 35,
    "ability": "SWIFTSWIM",
    "abilities": [
@@ -41672,8 +41672,8 @@
    "meta": 0.15,
    "meta_label": "NatDex Doubles 0.1% | UU 0.0%",
    "general": 0.16,
-   "blend": 0.221,
-   "game_pct": 0.107,
+   "blend": 0.22,
+   "game_pct": 0.105,
    "n_all": 35,
    "ability": "HUNGERSWITCH",
    "abilities": [
@@ -41795,7 +41795,7 @@
    "meta_label": "Community rating (Dedenne Crest) | Game text: physical attacks use its Speed (base 101) instead of Attack (58) | Not discussed by the community",
    "general": 0.383,
    "blend": 0.22,
-   "game_pct": 0.089,
+   "game_pct": 0.087,
    "n_all": 35,
    "ability": "PLUS",
    "abilities": [
@@ -42268,7 +42268,7 @@
    "meta_label": "NatDex Doubles 0.0%",
    "general": 0.187,
    "blend": 0.216,
-   "game_pct": 0.204,
+   "game_pct": 0.203,
    "n_all": 35,
    "ability": "SOLIDROCK",
    "abilities": [
@@ -44112,8 +44112,8 @@
    "meta": 0.15,
    "meta_label": "NatDex Doubles 0.1% | NatDex OU 0.0%",
    "general": 0.19,
-   "blend": 0.201,
-   "game_pct": 0.106,
+   "blend": 0.2,
+   "game_pct": 0.104,
    "n_all": 35,
    "ability": "LEVITATE",
    "abilities": [
@@ -44241,7 +44241,7 @@
    "meta_label": "NatDex Doubles 0.1% | NatDex OU 0.0%",
    "general": 0.149,
    "blend": 0.198,
-   "game_pct": 0.103,
+   "game_pct": 0.101,
    "n_all": 35,
    "ability": "SIMPLE",
    "abilities": [
@@ -44342,13 +44342,13 @@
     "speed"
    ],
    "ctr_share": 0.039,
-   "ctr_pct": 0.167,
+   "ctr_pct": 0.17,
    "kit": [
     "STAB priority",
     "Immunity",
     "Win condition"
    ],
-   "team": 0.3,
+   "team": 0.302,
    "tier": "D"
   },
   {
@@ -44916,8 +44916,8 @@
    "meta": 0.15,
    "meta_label": "NatDex Doubles 0.1% | OU 0.0%",
    "general": 0.19,
-   "blend": 0.194,
-   "game_pct": 0.186,
+   "blend": 0.193,
+   "game_pct": 0.184,
    "n_all": 35,
    "ability": "DAMP",
    "abilities": [
@@ -45313,7 +45313,7 @@
    "meta_label": "NatDex Doubles 0.0% | NatDex OU 0.0%",
    "general": 0.176,
    "blend": 0.187,
-   "game_pct": 0.144,
+   "game_pct": 0.142,
    "n_all": 35,
    "ability": "LIMBER",
    "abilities": [
@@ -45968,7 +45968,7 @@
    "meta_label": "NatDex Doubles 0.1%",
    "general": 0.171,
    "blend": 0.174,
-   "game_pct": 0.109,
+   "game_pct": 0.107,
    "n_all": 35,
    "ability": "STORMDRAIN",
    "abilities": [
@@ -46926,7 +46926,7 @@
    "meta_label": "NatDex Doubles 0.1%",
    "general": 0.18,
    "blend": 0.157,
-   "game_pct": 0.157,
+   "game_pct": 0.155,
    "n_all": 35,
    "ability": "MOODY",
    "abilities": [
@@ -47182,7 +47182,7 @@
    "meta_label": "NatDex Doubles 0.0%",
    "general": 0.149,
    "blend": 0.156,
-   "game_pct": 0.138,
+   "game_pct": 0.136,
    "n_all": 35,
    "ability": "NATURALCURE",
    "abilities": [
@@ -47828,7 +47828,7 @@
    "meta_label": "NU 0.0%",
    "general": 0.155,
    "blend": 0.154,
-   "game_pct": 0.077,
+   "game_pct": 0.075,
    "n_all": 35,
    "ability": "SANDVEIL",
    "abilities": [
@@ -48110,135 +48110,6 @@
    "tier": "D"
   },
   {
-   "name": "Dugtrio",
-   "kind": "regular",
-   "crest": "",
-   "zoro_partner": null,
-   "sid": "DUGTRIO",
-   "form": "0",
-   "types": [
-    "GROUND"
-   ],
-   "base": {
-    "HP": 35,
-    "Atk": 100,
-    "Def": 50,
-    "SpA": 50,
-    "SpD": 70,
-    "Spe": 120
-   },
-   "bst": 425,
-   "fight": 0.133,
-   "fight_pct": 0.543,
-   "meta": 0.15,
-   "meta_label": "NatDex Doubles 0.1% | NatDex OU 0.0%",
-   "general": 0.155,
-   "blend": 0.148,
-   "game_pct": 0.072,
-   "n_all": 35,
-   "ability": "SANDFORCE",
-   "abilities": [
-    "SANDVEIL",
-    "ARENATRAP",
-    "SANDFORCE"
-   ],
-   "nature": "Adamant",
-   "evs": {
-    "Atk": 252,
-    "Spe": 252,
-    "Def": 4
-   },
-   "cat": "Physical",
-   "attacks": [
-    "Night Slash",
-    "Dig"
-   ],
-   "legal": [
-    "ANCIENTPOWER",
-    "ASSURANCE",
-    "ASTONISH",
-    "ATTRACT",
-    "BEATUP",
-    "BULLDOZE",
-    "CONFIDE",
-    "CUT",
-    "DIG",
-    "DOUBLETEAM",
-    "EARTHPOWER",
-    "EARTHQUAKE",
-    "ECHOEDVOICE",
-    "FACADE",
-    "FALSESWIPE",
-    "FEINTATTACK",
-    "FINALGAMBIT",
-    "FISSURE",
-    "GROWL",
-    "HEADBUTT",
-    "HIDDENPOWER",
-    "HONECLAWS",
-    "MAGMADRIFT",
-    "MAGNITUDE",
-    "MEMENTO",
-    "MUDBARRAGE",
-    "MUDBOMB",
-    "MUDSHOT",
-    "MUDSLAP",
-    "NIGHTSLASH",
-    "PROTECT",
-    "PURSUIT",
-    "REST",
-    "ROCKBLAST",
-    "ROCKSMASH",
-    "ROCKTOMB",
-    "ROTOTILLER",
-    "ROUND",
-    "SANDATTACK",
-    "SANDSTORM",
-    "SANDTOMB",
-    "SCRATCH",
-    "SCREECH",
-    "SECRETPOWER",
-    "SHADOWCLAW",
-    "SLASH",
-    "SLEEPTALK",
-    "SLUDGEBOMB",
-    "SNORE",
-    "SUCKERPUNCH",
-    "SWAGGER",
-    "TAKEDOWN",
-    "THIEF",
-    "TRIATTACK",
-    "UPROAR",
-    "WORKUP"
-   ],
-   "where": "Overflow",
-   "dump": 103,
-   "owned_as": "Diglett",
-   "evo": "Dugtrio (Level 26)",
-   "per_fight": {
-    "clown": 0.133
-   },
-   "counters": [],
-   "stats": {
-    "HP": 140,
-    "Atk": 215,
-    "Def": 90,
-    "SpA": 81,
-    "SpD": 116,
-    "Spe": 222
-   },
-   "tags": [
-    "speed"
-   ],
-   "ctr_share": 0.045,
-   "ctr_pct": 0.204,
-   "kit": [
-    "Immunity"
-   ],
-   "team": 0.189,
-   "tier": "D"
-  },
-  {
    "name": "Boldore",
    "kind": "regular",
    "crest": "",
@@ -48263,7 +48134,7 @@
    "meta_label": "unranked",
    "general": 0.14,
    "blend": 0.147,
-   "game_pct": 0.106,
+   "game_pct": 0.104,
    "n_all": 35,
    "ability": "STURDY",
    "abilities": [
@@ -48494,6 +48365,135 @@
    "tier": "D"
   },
   {
+   "name": "Dugtrio",
+   "kind": "regular",
+   "crest": "",
+   "zoro_partner": null,
+   "sid": "DUGTRIO",
+   "form": "0",
+   "types": [
+    "GROUND"
+   ],
+   "base": {
+    "HP": 35,
+    "Atk": 100,
+    "Def": 50,
+    "SpA": 50,
+    "SpD": 70,
+    "Spe": 120
+   },
+   "bst": 425,
+   "fight": 0.133,
+   "fight_pct": 0.543,
+   "meta": 0.15,
+   "meta_label": "NatDex Doubles 0.1% | NatDex OU 0.0%",
+   "general": 0.155,
+   "blend": 0.147,
+   "game_pct": 0.07,
+   "n_all": 35,
+   "ability": "SANDFORCE",
+   "abilities": [
+    "SANDVEIL",
+    "ARENATRAP",
+    "SANDFORCE"
+   ],
+   "nature": "Adamant",
+   "evs": {
+    "Atk": 252,
+    "Spe": 252,
+    "Def": 4
+   },
+   "cat": "Physical",
+   "attacks": [
+    "Night Slash",
+    "Dig"
+   ],
+   "legal": [
+    "ANCIENTPOWER",
+    "ASSURANCE",
+    "ASTONISH",
+    "ATTRACT",
+    "BEATUP",
+    "BULLDOZE",
+    "CONFIDE",
+    "CUT",
+    "DIG",
+    "DOUBLETEAM",
+    "EARTHPOWER",
+    "EARTHQUAKE",
+    "ECHOEDVOICE",
+    "FACADE",
+    "FALSESWIPE",
+    "FEINTATTACK",
+    "FINALGAMBIT",
+    "FISSURE",
+    "GROWL",
+    "HEADBUTT",
+    "HIDDENPOWER",
+    "HONECLAWS",
+    "MAGMADRIFT",
+    "MAGNITUDE",
+    "MEMENTO",
+    "MUDBARRAGE",
+    "MUDBOMB",
+    "MUDSHOT",
+    "MUDSLAP",
+    "NIGHTSLASH",
+    "PROTECT",
+    "PURSUIT",
+    "REST",
+    "ROCKBLAST",
+    "ROCKSMASH",
+    "ROCKTOMB",
+    "ROTOTILLER",
+    "ROUND",
+    "SANDATTACK",
+    "SANDSTORM",
+    "SANDTOMB",
+    "SCRATCH",
+    "SCREECH",
+    "SECRETPOWER",
+    "SHADOWCLAW",
+    "SLASH",
+    "SLEEPTALK",
+    "SLUDGEBOMB",
+    "SNORE",
+    "SUCKERPUNCH",
+    "SWAGGER",
+    "TAKEDOWN",
+    "THIEF",
+    "TRIATTACK",
+    "UPROAR",
+    "WORKUP"
+   ],
+   "where": "Overflow",
+   "dump": 103,
+   "owned_as": "Diglett",
+   "evo": "Dugtrio (Level 26)",
+   "per_fight": {
+    "clown": 0.133
+   },
+   "counters": [],
+   "stats": {
+    "HP": 140,
+    "Atk": 215,
+    "Def": 90,
+    "SpA": 81,
+    "SpD": 116,
+    "Spe": 222
+   },
+   "tags": [
+    "speed"
+   ],
+   "ctr_share": 0.045,
+   "ctr_pct": 0.204,
+   "kit": [
+    "Immunity"
+   ],
+   "team": 0.189,
+   "tier": "D"
+  },
+  {
    "name": "Castform",
    "kind": "regular",
    "crest": "",
@@ -48635,7 +48635,7 @@
    "meta_label": "NatDex Doubles 0.2%",
    "general": 0.146,
    "blend": 0.143,
-   "game_pct": 0.048,
+   "game_pct": 0.046,
    "n_all": 35,
    "ability": "PICKUP",
    "abilities": [
@@ -48888,8 +48888,8 @@
    "meta": 0.15,
    "meta_label": "VGC 0.1% | NatDex UU 0.1%",
    "general": 0.158,
-   "blend": 0.142,
-   "game_pct": 0.089,
+   "blend": 0.141,
+   "game_pct": 0.087,
    "n_all": 35,
    "ability": "PLUS",
    "abilities": [
@@ -49222,13 +49222,13 @@
     "Spe": 80
    },
    "bst": 480,
-   "fight": 0.056,
-   "fight_pct": 0.326,
+   "fight": 0.052,
+   "fight_pct": 0.321,
    "meta": 0.15,
    "meta_label": "RU 0.1%",
    "general": 0.18,
-   "blend": 0.125,
-   "game_pct": 0.085,
+   "blend": 0.131,
+   "game_pct": 0.127,
    "n_all": 35,
    "ability": "HYDRATION",
    "abilities": [
@@ -49242,9 +49242,9 @@
    },
    "cat": "Physical",
    "attacks": [
+    "Signal Beam",
     "Surf",
-    "Secret Power",
-    "Mud Barrage"
+    "Facade"
    ],
    "legal": [
     "ACIDARMOR",
@@ -49288,7 +49288,7 @@
    "owned_as": "Phione",
    "evo": "",
    "per_fight": {
-    "clown": 0.056
+    "clown": 0.052
    },
    "counters": [],
    "stats": {
@@ -49302,10 +49302,10 @@
    "tags": [
     "helping"
    ],
-   "ctr_share": 0.039,
-   "ctr_pct": 0.167,
+   "ctr_share": 0.037,
+   "ctr_pct": 0.151,
    "kit": [],
-   "team": 0.1,
+   "team": 0.091,
    "tier": "D"
   },
   {
@@ -49333,8 +49333,8 @@
    "meta": 0.15,
    "meta_label": "NatDex Doubles 0.2% | NatDex OU 0.1%",
    "general": 0.16,
-   "blend": 0.123,
-   "game_pct": 0.054,
+   "blend": 0.122,
+   "game_pct": 0.052,
    "n_all": 35,
    "ability": "STURDY",
    "abilities": [
@@ -50430,8 +50430,8 @@
    "meta": 0.15,
    "meta_label": "unranked",
    "general": 0.135,
-   "blend": 0.089,
-   "game_pct": 0.034,
+   "blend": 0.088,
+   "game_pct": 0.032,
    "n_all": 35,
    "ability": "HONEYGATHER",
    "abilities": [

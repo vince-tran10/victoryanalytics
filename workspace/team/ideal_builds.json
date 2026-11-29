@@ -6817,6 +6817,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Phione": {
+  "ability": "HYDRATION",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Phione Crest",
+  "moves": [
+   "Scald",
+   "Take Heart",
+   "Acid Armor",
+   "Aqua Ring"
+  ],
+  "move_ids": [
+   "SIGNALBEAM",
+   "SURF",
+   "FACADE"
+  ],
+  "role": "attacker",
+  "source": "your team"
+ },
  "Charcadet": {
   "ability": "FLASHFIRE",
   "nature": "Adamant",
@@ -6980,25 +6999,6 @@
    "FAKEOUT",
    "HELPINGHAND",
    "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Phione": {
-  "ability": "HYDRATION",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Phione Crest",
-  "moves": [
-   "Surf",
-   "Secret Power",
-   "Mud Barrage",
-   "Protect"
-  ],
-  "move_ids": [
-   "SURF",
-   "SECRETPOWER",
-   "MUDBARRAGE"
   ],
   "role": "attacker",
   "source": "game"

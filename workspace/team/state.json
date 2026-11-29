@@ -4,9 +4,9 @@
  "export_label": "24 Nov 20:54",
  "active_start": 475,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 414,
- "run": 428,
- "final": 432,
+ "roster": 420,
+ "run": 434,
+ "final": 438,
  "done": [
   "aelita",
   "amanda",
@@ -345,6 +345,12 @@
    "Flare Blitz",
    "Tailwind",
    "Protect"
+  ],
+  "Phione": [
+   "Scald",
+   "Take Heart",
+   "Acid Armor",
+   "Aqua Ring"
   ]
  },
  "promote": "team/promote_1108.json",
@@ -461,7 +467,8 @@
   "Frosmoth": "ICESCALES",
   "Furret": "FRISK",
   "Meowscarada": "PROTEAN",
-  "Talonflame": "GALEWINGS"
+  "Talonflame": "GALEWINGS",
+  "Phione": "HYDRATION"
  },
  "crests_owned": [
   "Ariados Crest",
@@ -757,7 +764,8 @@
   "Meowscarada": "Miracle Seed",
   "Arcanine (Hisuian Form)": "Hard Stone",
   "Talonflame": "Flying Gem",
-  "Ninetales (Alolan Form)": "Light Clay"
+  "Ninetales (Alolan Form)": "Light Clay",
+  "Phione": "Phione Crest"
  },
  "link_hearts": [
   "Slowking"
@@ -942,5 +950,41 @@
   "flora",
   "florin"
  ],
- "tr_tm_owned": true
+ "tr_tm_owned": true,
+ "active_keep": [
+  "Alomomola",
+  "Azumarill",
+  "Clodsire",
+  "Florges",
+  "Froslass (Aevian Form)",
+  "Gallade",
+  "Gastrodon",
+  "Glalie (Aevian Form)",
+  "Lapras (Aevian Form)",
+  "Mandibuzz",
+  "Mismagius (Aevian Form)",
+  "Muk (Alolan Form)",
+  "Musharna (Aevian Form)",
+  "Oranguru",
+  "Palossand (Fiery Aevian Form)",
+  "Paras (Aevian Form)",
+  "Phione",
+  "Rampardos",
+  "Rhydon",
+  "Roserade (Aevian Form)",
+  "Scrafty",
+  "Slowbro",
+  "Slowking",
+  "Slowking (Galarian Form)",
+  "Solrock (Solrock Dominant Fusion)",
+  "Swampert",
+  "Sylveon",
+  "Vaporeon",
+  "Whiscash",
+  "Zoroark (Hisuian Form)"
+ ],
+ "protect_active_kinds": [
+  "aevian",
+  "crest"
+ ]
 }

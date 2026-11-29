@@ -306,6 +306,21 @@ for k, c in enumerate(P.get('counters') or []):
                   + (f' (already countering {E(a["used_for"])})' if a.get('used_for') else '') + '</span></li>' for a in c['alts']) + '</ul></details>'
               + '</div></details></li>')
 nh = sum(1 for c in P.get('counters') or [] if c['hard'])
+# 29 Nov (Vincent): 'Team' tab = always show YOUR LOCKED 6 with build, even if they have no counter card for this fight
+_TEAM_H=''
+_lock = P.get('locked_core') or [m['name'] for m in P['six']]
+for k, n in enumerate(_lock):
+    m = _MEM.get(n) or {}; fb = _FB.get(n) or {}; ib = _IBJ.get(n) or {}
+    ab = fb.get('ability') or m.get('ability') or ib.get('ability') or ''
+    moves_ = fb.get('moves') or m.get('moves') or (ib.get('moves') or [])
+    ss = _six_st.get(n) or {}
+    _TEAM_H += (f'<li class="mu-six"><div class="mu-h">{SP.tag(m.get("sid") or "", m.get("form") or "0", size="m")}<b>{E(disp(n))}</b></div>'
+                '<div class="ctr-types">' + ''.join(pill(t) for t in (m.get('types') or [])) + '</div>'
+                f'<ul class="ctr-b"><li><b>Ability</b> {E(_abn(ab))}</li><li><b>Item</b> {E(fb.get("item") or ib.get("item") or "")}</li>'
+                f'<li><b>Nature</b> {E(fb.get("nature") or ib.get("nature") or "")}</li><li><b>EVs</b> {E(fb.get("evs") or ib.get("evs") or "")}</li></ul>'
+                + (_stats(ss.get('stats') or {}, ss.get('spe_field')) if ss else '')
+                + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in moves_) + '</div></li>')
+HB += f'<article class="plc"><h3>Your team</h3><ul class="ctrl">{_TEAM_H}</ul></article>'
 HB += (f'<article class="plc"><h3>Matchups</h3><div class="pmuted">{nh} of {len(P.get("counters") or [])} are hard counters · tap one to open it</div>'
        f'<ul class="ctrl">{rows_}</ul></article>')
 css += '''<style id="ctr-css">.ctrl { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px }
@@ -336,7 +351,7 @@ css += '''<style id="ctr-css">.ctrl { list-style: none; margin: 0; padding: 0; d
 .fn-stage { margin-left: 6px; font-size: 10.5px; padding: 1px 6px; border-radius: 99px; background: rgba(127,127,127,.18); font-weight: 600 }
 .fn-green { color: #1f8a4c } .fn-red { color: #b3261e } .fn-orange { color: #b45309 }
 </style>'''
-sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Builder</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
+sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # 25 Nov (Vincent): the old 'Checks' view (core / flex / mindset) is removed: the Builder's six is the one plan
 page = open(OUT, encoding='utf-8').read()
 page = re.sub(r'<section aria-labelledby="splan">.*?</section>\s*', '', page, flags=re.S)

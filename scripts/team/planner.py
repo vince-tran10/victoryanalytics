@@ -1415,6 +1415,7 @@ if FMT == 'Doubles' and len(leads) == 2:   # 24 Nov (focus fire): what each lead
         return out_
     out['lead_duo'] = {NAMES[a]: dict(pct=_dl(a, b), hits=_hits_l(a, b), rod_partner=bool(LROD[b] and not LROD[a])) for a, b in (leads, leads[::-1])}
 out['foe_rod'] = FOE_ROD
+out['locked_core'] = st.get('locked_core') or []
 out['speed_fix'] = SPEED_FIX
 out['hype_hi'] = HYPE_HI
 out['field_notes'] = [dict(n_, title_html=_FN.to_html(n_['title']), text_html=_FN.to_html(n_['text'])) for n_ in FNOTES]
