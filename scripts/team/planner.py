@@ -1310,6 +1310,23 @@ if COUNTER:
                 FAST[i][j] = bool(_my_s > spe_f)
         except Exception:
             pass
+        # v4 fix (29 Nov Vincent): multi-bar bosses — show damage per single bar, not vs total HP (fixes 'Deals 0% · 100 hits to KO')
+        try:
+            import json as _j_dmg
+            _sdm = _j_dmg.load(open('team/state.json'))
+            _bars = (_sdm.get('boss_bars') or {}).get(FK)
+            if _bars and BOSS:
+                _n_bars = max(1, len(_bars))
+                DEAL[i][j] = min(150, DEAL[i][j] * _n_bars)
+                hk = max(1, int(round(100 / max(DEAL[i][j], 1))))
+                # apply Aurora Veil x0.5 for the lead when the six carries Aurora Veil
+                _veil = any('AURORAVEIL' in {str(x).upper().replace(' ', '').replace('-', '') for x in ((FBUILD.get(nn) or {}).get('moves') or [])} for nn in NAMES)
+                if _veil:
+                    TAKE[i][j] = TAKE[i][j] * _sdm.get('aurora_veil_mult', 0.5)
+                    TAKE_B[i][j] = TAKE_B[i][j] * _sdm.get('aurora_veil_mult', 0.5)
+                    hd = max(1, int(round(100 / max(TAKE_B[i][j] + _recoil(i, j), 1))))
+        except Exception:
+            pass
         c.update(deal=int(DEAL[i][j]), take=int(TAKE[i][j]), take_b=int(TAKE_B[i][j]), faster=bool(FAST[i][j]), hard=_hard(i, j), hk=hk, hd=hd, move=mv_,
                  win=bool(hk < hd or (hk == hd and FAST[i][j]) or (FSTG[j] and not FAST[i][j] and hk <= hd)), duo=int(min(DUO[i][j], 999)),
                  deal_hi=int(min(150, DEAL[i][j] * HYPE_HI)), take_lo=int(TAKE_B[i][j] / HYPE_HI), hype=HYPE_HI > 1)

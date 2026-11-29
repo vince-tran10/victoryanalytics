@@ -76,14 +76,14 @@
   "source": "your team"
  },
  "Staraptor": {
-  "ability": "INTIMIDATE",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Black Belt",
+  "ability": "Intimidate",
+  "nature": "Adamant",
+  "evs": "252 Atk / 252 Spe / 4 HP",
+  "item": "Sharp Beak",
   "moves": [
    "Close Combat",
    "Brave Bird",
-   "Quick Attack",
+   "Double-Edge",
    "Protect"
   ],
   "move_ids": [
@@ -398,25 +398,6 @@
   "role": "attacker",
   "source": "your team"
  },
- "Flamigo": {
-  "ability": "SCRAPPY",
-  "nature": "Jolly",
-  "evs": "252 Atk / 252 Spe",
-  "item": "Sharp Beak",
-  "moves": [
-   "Brave Bird",
-   "U-turn",
-   "Roost",
-   "Protect"
-  ],
-  "move_ids": [
-   "BRAVEBIRD",
-   "UTURN",
-   "ROOST"
-  ],
-  "role": "attacker",
-  "source": "smogon"
- },
  "Heracross": {
   "ability": "MOXIE",
   "nature": "Jolly",
@@ -435,6 +416,25 @@
   ],
   "role": "attacker",
   "source": "game+smogon"
+ },
+ "Flamigo": {
+  "ability": "Scrappy",
+  "nature": "Jolly",
+  "evs": "252 Atk / 252 Spe / 4 HP",
+  "item": "Sharp Beak",
+  "moves": [
+   "Close Combat",
+   "Brave Bird",
+   "Roost",
+   "Protect"
+  ],
+  "move_ids": [
+   "BRAVEBIRD",
+   "UTURN",
+   "ROOST"
+  ],
+  "role": "attacker",
+  "source": "smogon"
  },
  "Arcanine (Hisuian Form)": {
   "ability": "ROCKHEAD",
@@ -792,9 +792,9 @@
   "source": "game+smogon"
  },
  "Noivern": {
-  "ability": "INFILTRATOR",
+  "ability": "Infiltrator",
   "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
+  "evs": "252 SpA / 252 Spe / 4 HP",
   "item": "Dragon Fang",
   "moves": [
    "Dragon Pulse",
@@ -901,6 +901,25 @@
    "SUCKERPUNCH",
    "ROOST",
    "DUALWINGBEAT"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Grimmsnarl": {
+  "ability": "Prankster",
+  "nature": "Adamant",
+  "evs": "252 Atk / 252 HP / 4 SpD",
+  "item": "Black Glasses",
+  "moves": [
+   "Play Rough",
+   "Spirit Break",
+   "Sucker Punch",
+   "Reflect"
+  ],
+  "move_ids": [
+   "SPIRITBREAK",
+   "THUNDERWAVE",
+   "SUCKERPUNCH"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -1019,25 +1038,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Malamar": {
-  "ability": "CONTRARY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psycho Cut",
-   "Superpower",
-   "Night Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHOCUT",
-   "SUPERPOWER",
-   "NIGHTSLASH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Sirfetch'd": {
   "ability": "STEADFAST",
   "nature": "Adamant",
@@ -1133,25 +1133,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Grimmsnarl": {
-  "ability": "PRANKSTER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Fairy Feather",
-  "moves": [
-   "Spirit Break",
-   "Thunder Wave",
-   "Sucker Punch",
-   "Protect"
-  ],
-  "move_ids": [
-   "SPIRITBREAK",
-   "THUNDERWAVE",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Overqwil": {
   "ability": "INTIMIDATE",
   "nature": "Jolly",
@@ -1208,25 +1189,6 @@
   ],
   "role": "attacker",
   "source": "game"
- },
- "Farigiraf": {
-  "ability": "ARMORTAIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psychic",
-   "Baton Pass",
-   "Magma Drift",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHIC",
-   "BATONPASS",
-   "MAGMADRIFT"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
  },
  "Torterra": {
   "ability": "OVERGROW",
@@ -2024,6 +1986,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Malamar": {
+  "ability": "Contrary",
+  "nature": "Adamant",
+  "evs": "252 Atk / 252 HP / 4 SpD",
+  "item": "Black Glasses",
+  "moves": [
+   "Superpower",
+   "Foul Play",
+   "Topsy-Turvy",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHOCUT",
+   "SUPERPOWER",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Glaceon": {
   "ability": "SNOWCLOAK",
   "nature": "Modest",
@@ -2327,6 +2308,25 @@
   ],
   "role": "attacker",
   "source": "engine"
+ },
+ "Clodsire": {
+  "ability": "Unaware",
+  "nature": "Careful",
+  "evs": "252 HP / 4 Def / 252 SpD",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Stomping Tantrum",
+   "Recover",
+   "Toxic",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "RECOVER",
+   "MEGAHORN"
+  ],
+  "role": "attacker",
+  "source": "your team"
  },
  "Bellossom": {
   "ability": "CHLOROPHYLL",
@@ -3232,6 +3232,25 @@
    "THUNDER"
   ],
   "role": "attacker",
+  "source": "game+smogon"
+ },
+ "Farigiraf": {
+  "ability": "Armor Tail",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA / 4 Def",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Hyper Voice",
+   "Twin Beam",
+   "Baton Pass",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHIC",
+   "BATONPASS",
+   "THUNDERWAVE"
+  ],
+  "role": "support",
   "source": "game+smogon"
  },
  "Palossand": {
@@ -4194,25 +4213,6 @@
   ],
   "role": "attacker",
   "source": "game"
- },
- "Clodsire": {
-  "ability": "Unaware",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Earthquake",
-   "Toxic",
-   "Recover",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "RECOVER",
-   "TOXIC"
-  ],
-  "role": "support",
-  "source": "your team"
  },
  "Donphan": {
   "ability": "STURDY",
@@ -6894,9 +6894,9 @@
   "source": "game"
  },
  "Phione": {
-  "ability": "HYDRATION",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
+  "ability": "Hydration",
+  "nature": "Bold",
+  "evs": "252 HP / 252 Def / 4 SpD",
   "item": "Phione Crest",
   "moves": [
    "Scald",

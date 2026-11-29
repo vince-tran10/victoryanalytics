@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 425,
- "run": 439,
- "final": 443,
+ "roster": 429,
+ "run": 443,
+ "final": 447,
  "done": [
   "aelita",
   "amanda",
@@ -1217,33 +1217,49 @@
  },
  "custom_cards": {
   "Farigiraf": {
+   "ability": "Armor Tail",
+   "nature": "Modest",
+   "evs": "252 HP / 252 SpA / 4 Def",
+   "item": "Twisted Spoon",
    "moves": [
     "Hyper Voice",
     "Twin Beam",
-    "Nasty Plot",
+    "Baton Pass",
     "Protect"
    ],
-   "note": "Remove illegal Magma Drift"
+   "note": "Replaces illegal Magma Drift with Hyper Voice (replaces Crunch)"
   },
   "Grimmsnarl": {
+   "ability": "Prankster",
+   "nature": "Adamant",
+   "evs": "252 Atk / 252 HP / 4 SpD",
+   "item": "Black Glasses",
    "moves": [
     "Play Rough",
     "Spirit Break",
     "Sucker Punch",
     "Reflect"
    ],
-   "note": "Keep Play Rough — do NOT overwrite"
+   "note": "Keep Play Rough; teach Reflect over Torment, Sucker Punch over Dark Pulse"
   },
   "Malamar": {
+   "ability": "Contrary",
+   "nature": "Adamant",
+   "evs": "252 Atk / 252 HP / 4 SpD",
+   "item": "Black Glasses",
    "moves": [
     "Superpower",
     "Foul Play",
     "Topsy-Turvy",
     "Protect"
    ],
-   "note": "Keep Topsy-Turvy + Foul Play (signature)"
+   "note": "Keep Topsy-Turvy + Foul Play; teach Superpower over Switcheroo, Protect over Psycho Cut / Night Slash"
   },
   "Staraptor": {
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": "252 Atk / 252 Spe / 4 HP",
+   "item": "Sharp Beak",
    "moves": [
     "Close Combat",
     "Brave Bird",
@@ -1253,51 +1269,36 @@
    "note": "Between chapters (Lv 5 low priority)"
   },
   "Flamigo": {
+   "ability": "Scrappy",
+   "nature": "Jolly",
+   "evs": "252 Atk / 252 Spe / 4 HP",
+   "item": "Sharp Beak",
    "moves": [
     "Close Combat",
     "Brave Bird",
-    "Throat Chop",
+    "Roost",
     "Protect"
    ],
-   "note": "Late pre-build; low priority"
+   "note": "Normal/Fighting pivot"
   },
   "Noivern": {
+   "ability": "Infiltrator",
+   "nature": "Timid",
+   "evs": "252 SpA / 252 Spe / 4 HP",
+   "item": "Dragon Fang",
    "moves": [
-    "Boomburst",
+    "Dragon Pulse",
     "Hurricane",
-    "Draco Meteor",
+    "Tailwind",
     "Protect"
    ],
-   "note": "Special sweeper; low priority"
-  },
-  "Starly": {
-   "moves": [
-    "Brave Bird",
-    "Close Combat",
-    "U-turn",
-    "Protect"
-   ],
-   "note": "Between chapters (Lv 5 low priority)"
-  },
-  "Impidimp": {
-   "moves": [
-    "Play Rough",
-    "Sucker Punch",
-    "Swagger",
-    "Protect"
-   ],
-   "note": "Evolve into Grimmsnarl"
-  },
-  "Girafarig": {
-   "moves": [
-    "Psychic",
-    "Hyper Voice",
-    "Nasty Plot",
-    "Protect"
-   ],
-   "note": "Evolve into Farigiraf"
+   "note": "Fast Dragon/Flying with Tailwind utility"
   },
   "Inkay": {
+   "ability": "Contrary",
+   "nature": "Adamant",
+   "evs": "252 Atk / 252 HP / 4 SpD",
+   "item": "Black Glasses",
    "moves": [
     "Superpower",
     "Foul Play",
@@ -1305,6 +1306,71 @@
     "Protect"
    ],
    "note": "Malamar prep; keep ONLY #479"
+  },
+  "Impidimp": {
+   "ability": "Frisk",
+   "nature": "Adamant",
+   "evs": "252 Atk / 252 HP / 4 SpD",
+   "item": "Black Glasses",
+   "moves": [
+    "Play Rough",
+    "Spirit Break",
+    "Sucker Punch",
+    "Reflect"
+   ],
+   "note": "Grimmsnarl prep"
+  },
+  "Girafarig": {
+   "ability": "Armor Tail",
+   "nature": "Modest",
+   "evs": "252 HP / 252 SpA / 4 Def",
+   "item": "Twisted Spoon",
+   "moves": [
+    "Hyper Voice",
+    "Twin Beam",
+    "Baton Pass",
+    "Protect"
+   ],
+   "note": "Farigiraf prep"
+  },
+  "Starly": {
+   "ability": "Intimidate",
+   "nature": "Adamant",
+   "evs": "252 Atk / 252 Spe / 4 HP",
+   "item": "Sharp Beak",
+   "moves": [
+    "Close Combat",
+    "Brave Bird",
+    "Double-Edge",
+    "Protect"
+   ],
+   "note": "Between chapters (Lv 5 low priority)"
+  },
+  "Clodsire": {
+   "ability": "Unaware",
+   "nature": "Careful",
+   "evs": "252 HP / 4 Def / 252 SpD",
+   "item": "Sitrus Berry",
+   "moves": [
+    "Stomping Tantrum",
+    "Recover",
+    "Toxic",
+    "Protect"
+   ],
+   "note": "Earthquake TM unavailable Ch10"
+  },
+  "Phione": {
+   "ability": "Hydration",
+   "nature": "Bold",
+   "evs": "252 HP / 252 Def / 4 SpD",
+   "item": "Phione Crest",
+   "moves": [
+    "Scald",
+    "Take Heart",
+    "Acid Armor",
+    "Aqua Ring"
+   ],
+   "note": "Take Heart legal via Rare Candy + Debug"
   }
  },
  "dedup_overflow_n": [
@@ -1328,5 +1394,23 @@
   "gen_offense": 9.3,
   "gen_defense": 6.2,
   "gen_defense_with_swap": 8.1
- }
+ },
+ "boss_single_bar_hp": {
+  "clown": 299
+ },
+ "aurora_veil_mult": 0.5,
+ "custom_no_protect_inject": [
+  "Farigiraf",
+  "Grimmsnarl",
+  "Malamar",
+  "Staraptor",
+  "Flamigo",
+  "Noivern",
+  "Inkay",
+  "Impidimp",
+  "Girafarig",
+  "Starly",
+  "Clodsire",
+  "Phione"
+ ]
 }

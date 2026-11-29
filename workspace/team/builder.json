@@ -118,29 +118,9 @@
    "slot": 2,
    "title": "Core 2 · Doubles lead",
    "pick": "Amoonguss",
-   "rec": "Grimmsnarl",
+   "rec": "Leavanny (Aevian Form)",
    "why": [],
    "cands": [
-    {
-     "name": "Grimmsnarl",
-     "tier": "S",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Status: Thunder Wave",
-      "Priority: Sucker Punch"
-     ],
-     "sid": "GRIMMSNARL",
-     "form": "0",
-     "pick": false,
-     "rec": true,
-     "teach": [
-      "Fake Out"
-     ]
-    },
     {
      "name": "Leavanny (Aevian Form)",
      "tier": "A",
@@ -156,7 +136,7 @@
      "sid": "LEAVANNY",
      "form": "1",
      "pick": false,
-     "rec": false,
+     "rec": true,
      "teach": [
       "Rage Powder"
      ]
@@ -256,7 +236,7 @@
      ]
     },
     {
-     "name": "Staraptor",
+     "name": "Grimmsnarl",
      "tier": "A",
      "stats": [
       "Resists 4 types",
@@ -264,14 +244,16 @@
       "Single target only"
      ],
      "tools": [
-      "Intimidate",
-      "Priority: Quick Attack"
+      "Screens: Reflect",
+      "Priority: Sucker Punch"
      ],
-     "sid": "STARAPTOR",
+     "sid": "GRIMMSNARL",
      "form": "0",
      "pick": false,
      "rec": false,
-     "teach": []
+     "teach": [
+      "Fake Out"
+     ]
     },
     {
      "name": "Talonflame",
@@ -286,6 +268,23 @@
       "Tailwind"
      ],
      "sid": "TALONFLAME",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": []
+    },
+    {
+     "name": "Staraptor",
+     "tier": "A",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Intimidate"
+     ],
+     "sid": "STARAPTOR",
      "form": "0",
      "pick": false,
      "rec": false,
@@ -484,23 +483,6 @@
      "teach": []
     },
     {
-     "name": "Farigiraf",
-     "tier": "S",
-     "stats": [
-      "Resists 2 types",
-      "Weak to 2 types",
-      "Single target only"
-     ],
-     "tools": [],
-     "sid": "FARIGIRAF",
-     "form": "0",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Nasty Plot"
-     ]
-    },
-    {
      "name": "Zoroark",
      "tier": "S",
      "stats": [
@@ -532,26 +514,6 @@
      "rec": false,
      "teach": [
       "Curse"
-     ]
-    },
-    {
-     "name": "Grimmsnarl",
-     "tier": "S",
-     "stats": [
-      "Resists 4 types",
-      "Weak to 3 types",
-      "Single target only"
-     ],
-     "tools": [
-      "Priority: Sucker Punch (+0.8)",
-      "Status: Thunder Wave"
-     ],
-     "sid": "GRIMMSNARL",
-     "form": "0",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Bulk Up"
      ]
     },
     {
@@ -663,6 +625,24 @@
      "teach": []
     },
     {
+     "name": "Farigiraf",
+     "tier": "A",
+     "stats": [
+      "Resists 2 types",
+      "Weak to 2 types"
+     ],
+     "tools": [
+      "Spread: Hyper Voice"
+     ],
+     "sid": "FARIGIRAF",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Nasty Plot"
+     ]
+    },
+    {
      "name": "Revavroom",
      "tier": "A",
      "stats": [
@@ -716,6 +696,26 @@
      "pick": false,
      "rec": false,
      "teach": []
+    },
+    {
+     "name": "Grimmsnarl",
+     "tier": "A",
+     "stats": [
+      "Resists 4 types",
+      "Weak to 3 types",
+      "Single target only"
+     ],
+     "tools": [
+      "Priority: Sucker Punch (+0.8)",
+      "Screens: Reflect"
+     ],
+     "sid": "GRIMMSNARL",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Bulk Up"
+     ]
     },
     {
      "name": "Muk (Alolan Form)",
@@ -799,7 +799,7 @@
   ],
   "Grimmsnarl": [
    "Support",
-   "Thunder Wave"
+   "Reflect"
   ],
   "Leavanny-Aevian": [
    "Doubles lead",
@@ -1109,11 +1109,11 @@
    "Attacker",
    ""
   ],
-  "Malamar": [
+  "Alcremie": [
    "Attacker",
    ""
   ],
-  "Alcremie": [
+  "Malamar": [
    "Attacker",
    ""
   ],
@@ -1185,13 +1185,13 @@
    "Attacker",
    ""
   ],
-  "Beartic": [
-   "Attacker",
-   ""
-  ],
   "Oranguru": [
    "Support",
    "Trick Room"
+  ],
+  "Beartic": [
+   "Attacker",
+   ""
   ],
   "Exeggutor": [
    "Attacker",
@@ -1205,13 +1205,13 @@
    "Mid game",
    "Recover"
   ],
-  "Nidoking": [
-   "Lead",
-   "outspeeds 83%"
-  ],
   "Arboliva": [
    "Mid game",
    "Strength Sap"
+  ],
+  "Nidoking": [
+   "Lead",
+   "outspeeds 83%"
   ],
   "Zoroark-Hisui": [
    "Lead",
@@ -1221,13 +1221,13 @@
    "Support",
    "Reflect"
   ],
-  "Clawitzer": [
-   "Attacker",
-   ""
-  ],
   "Pinsir": [
    "Closer",
    "Swords Dance"
+  ],
+  "Clawitzer": [
+   "Attacker",
+   ""
   ],
   "Mamoswine": [
    "Attacker",
@@ -1249,17 +1249,17 @@
    "Mid game",
    "Regenerator"
   ],
-  "Slowbro": [
-   "Mid game",
-   "Regenerator"
+  "Scolipede": [
+   "Attacker",
+   ""
   ],
   "Appletun": [
    "Mid game",
    "Recover"
   ],
-  "Scolipede": [
-   "Attacker",
-   ""
+  "Slowbro": [
+   "Mid game",
+   "Regenerator"
   ],
   "Sceptile": [
    "Lead",
@@ -1441,10 +1441,6 @@
    "Attacker",
    ""
   ],
-  "Rampardos": [
-   "Attacker",
-   ""
-  ],
   "Breloom": [
    "Support",
    "Spore"
@@ -1453,17 +1449,21 @@
    "Attacker",
    ""
   ],
+  "Rampardos": [
+   "Attacker",
+   ""
+  ],
   "Toxicroak": [
    "Lead",
    "outspeeds 83%"
   ],
-  "Slowbro-Galar": [
-   "Attacker",
-   ""
-  ],
   "Arbok": [
    "Doubles lead",
    "Intimidate"
+  ],
+  "Slowbro-Galar": [
+   "Attacker",
+   ""
   ],
   "Volbeat": [
    "Attacker",
@@ -1617,13 +1617,13 @@
    "Support",
    "Helping Hand"
   ],
-  "Primeape": [
-   "Lead",
-   "outspeeds 88%"
-  ],
   "Spritzee": [
    "Attacker",
    ""
+  ],
+  "Primeape": [
+   "Lead",
+   "outspeeds 88%"
   ],
   "Cradily": [
    "Mid game",
@@ -1677,13 +1677,13 @@
    "Support",
    "Sticky Web"
   ],
-  "Jumpluff": [
-   "Support",
-   "Sleep Powder"
-  ],
   "Electabuzz": [
    "Lead",
    "outspeeds 91%"
+  ],
+  "Jumpluff": [
+   "Support",
+   "Sleep Powder"
   ],
   "Mr. Mime": [
    "Lead",
@@ -1929,13 +1929,13 @@
    "Attacker",
    ""
   ],
-  "Toucannon": [
-   "Attacker",
-   ""
-  ],
   "Pincurchin": [
    "Support",
    "Electric Surge setter"
+  ],
+  "Toucannon": [
+   "Attacker",
+   ""
   ],
   "Phione": [
    "Attacker",
@@ -2377,7 +2377,7 @@
    "d": [
     [
      "A",
-     "Spread attacker (Magma Drift)"
+     "Spread attacker (Hyper Voice)"
     ],
     [
      "B",
@@ -2521,7 +2521,7 @@
     ],
     [
      "B",
-     "Thunder Wave"
+     "Reflect"
     ],
     [
      "C",
@@ -2539,7 +2539,7 @@
     ],
     [
      "B",
-     "Thunder Wave"
+     "Reflect"
     ],
     [
      "C",
@@ -2691,18 +2691,8 @@
    ]
   },
   "Flamigo": {
-   "s": [
-    [
-     "D",
-     "U-turn / Roost"
-    ]
-   ],
-   "d": [
-    [
-     "D",
-     "U-turn / Roost"
-    ]
-   ]
+   "s": [],
+   "d": []
   },
   "Noivern": {
    "s": [
@@ -3785,10 +3775,6 @@
     ]
    ]
   },
-  "Malamar": {
-   "s": [],
-   "d": []
-  },
   "Alcremie": {
    "s": [
     [
@@ -3804,6 +3790,20 @@
     [
      "B",
      "Decorate"
+    ]
+   ]
+  },
+  "Malamar": {
+   "s": [
+    [
+     "E",
+     "Topsy-Turvy"
+    ]
+   ],
+   "d": [
+    [
+     "E",
+     "Topsy-Turvy"
     ]
    ]
   },
@@ -4093,28 +4093,6 @@
     ]
    ]
   },
-  "Beartic": {
-   "s": [
-    [
-     "A",
-     "Priority cleaner (Aqua Jet)"
-    ],
-    [
-     "C",
-     "Attack 130"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Priority cleaner (Aqua Jet)"
-    ],
-    [
-     "C",
-     "Attack 130"
-    ]
-   ]
-  },
   "Oranguru": {
    "s": [
     [
@@ -4134,6 +4112,28 @@
     [
      "E",
      "Safeguard"
+    ]
+   ]
+  },
+  "Beartic": {
+   "s": [
+    [
+     "A",
+     "Priority cleaner (Aqua Jet)"
+    ],
+    [
+     "C",
+     "Attack 130"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Priority cleaner (Aqua Jet)"
+    ],
+    [
+     "C",
+     "Attack 130"
     ]
    ]
   },
@@ -4215,20 +4215,6 @@
     ]
    ]
   },
-  "Nidoking": {
-   "s": [
-    [
-     "C",
-     "Sheer Force"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Sheer Force"
-    ]
-   ]
-  },
   "Arboliva": {
    "s": [
     [
@@ -4248,6 +4234,20 @@
     [
      "D",
      "Strength Sap"
+    ]
+   ]
+  },
+  "Nidoking": {
+   "s": [
+    [
+     "C",
+     "Sheer Force"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Sheer Force"
     ]
    ]
   },
@@ -4295,20 +4295,6 @@
     ]
    ]
   },
-  "Clawitzer": {
-   "s": [
-    [
-     "C",
-     "Mega Launcher"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Mega Launcher"
-    ]
-   ]
-  },
   "Pinsir": {
    "s": [
     [
@@ -4328,6 +4314,20 @@
     [
      "C",
      "Attack 125"
+    ]
+   ]
+  },
+  "Clawitzer": {
+   "s": [
+    [
+     "C",
+     "Mega Launcher"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Mega Launcher"
     ]
    ]
   },
@@ -4413,17 +4413,21 @@
     ]
    ]
   },
-  "Slowbro": {
+  "Scolipede": {
    "s": [
     [
-     "D",
-     "Regenerator / Slack Off"
+     "A",
+     "Speed Boost cleaner"
     ]
    ],
    "d": [
     [
-     "D",
-     "Regenerator / Slack Off"
+     "A",
+     "Speed Boost cleaner"
+    ],
+    [
+     "B",
+     "Bulldoze"
     ]
    ]
   },
@@ -4441,21 +4445,17 @@
     ]
    ]
   },
-  "Scolipede": {
+  "Slowbro": {
    "s": [
     [
-     "A",
-     "Speed Boost cleaner"
+     "D",
+     "Regenerator / Slack Off"
     ]
    ],
    "d": [
     [
-     "A",
-     "Speed Boost cleaner"
-    ],
-    [
-     "B",
-     "Bulldoze"
+     "D",
+     "Regenerator / Slack Off"
     ]
    ]
   },
@@ -5161,6 +5161,32 @@
    "s": [],
    "d": []
   },
+  "Breloom": {
+   "s": [
+    [
+     "B",
+     "Spore"
+    ],
+    [
+     "C",
+     "Technician"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Spore"
+    ],
+    [
+     "C",
+     "Technician"
+    ]
+   ]
+  },
+  "Floette": {
+   "s": [],
+   "d": []
+  },
   "Rampardos": {
    "s": [
     [
@@ -5191,32 +5217,6 @@
     ]
    ]
   },
-  "Breloom": {
-   "s": [
-    [
-     "B",
-     "Spore"
-    ],
-    [
-     "C",
-     "Technician"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Spore"
-    ],
-    [
-     "C",
-     "Technician"
-    ]
-   ]
-  },
-  "Floette": {
-   "s": [],
-   "d": []
-  },
   "Toxicroak": {
    "s": [
     [
@@ -5230,10 +5230,6 @@
      "Priority cleaner (Sucker Punch)"
     ]
    ]
-  },
-  "Slowbro-Galar": {
-   "s": [],
-   "d": []
   },
   "Arbok": {
    "s": [
@@ -5256,6 +5252,10 @@
      "Intimidate"
     ]
    ]
+  },
+  "Slowbro-Galar": {
+   "s": [],
+   "d": []
   },
   "Volbeat": {
    "s": [
@@ -5822,11 +5822,11 @@
     ]
    ]
   },
-  "Primeape": {
+  "Spritzee": {
    "s": [],
    "d": []
   },
-  "Spritzee": {
+  "Primeape": {
    "s": [],
    "d": []
   },
@@ -5999,6 +5999,20 @@
     ]
    ]
   },
+  "Electabuzz": {
+   "s": [
+    [
+     "B",
+     "Thunder Wave"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Thunder Wave"
+    ]
+   ]
+  },
   "Jumpluff": {
    "s": [
     [
@@ -6014,20 +6028,6 @@
     [
      "B",
      "Sleep Powder"
-    ]
-   ]
-  },
-  "Electabuzz": {
-   "s": [
-    [
-     "B",
-     "Thunder Wave"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Thunder Wave"
     ]
    ]
   },
@@ -6899,20 +6899,6 @@
     ]
    ]
   },
-  "Toucannon": {
-   "s": [
-    [
-     "C",
-     "Skill Link"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Skill Link"
-    ]
-   ]
-  },
   "Pincurchin": {
    "s": [
     [
@@ -6932,6 +6918,20 @@
     [
      "B",
      "Electric Surge setter"
+    ]
+   ]
+  },
+  "Toucannon": {
+   "s": [
+    [
+     "C",
+     "Skill Link"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Skill Link"
     ]
    ]
   },
@@ -8297,7 +8297,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 2.0,
     "why": [
      "You resist its weaknesses: Bug, Dark",
@@ -8361,7 +8361,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 2.0,
     "why": [
      "You resist its weaknesses: Bug, Dark",
@@ -8470,7 +8470,7 @@
    },
    {
     "name": "Grimmsnarl",
-    "tier": "S",
+    "tier": "A",
     "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8492,7 +8492,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 2.0,
     "why": [
      "Speed split: Staraptor moves first, Farigiraf is the bulky one",
@@ -8535,7 +8535,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 1.5,
     "why": [
      "Speed split: Drapion-Aevian moves first, Farigiraf is the bulky one",
@@ -8592,7 +8592,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 1.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8602,7 +8602,7 @@
    },
    {
     "name": "Grimmsnarl",
-    "tier": "S",
+    "tier": "A",
     "score": 1.5,
     "why": [
      "You resist its weaknesses: Poison",
@@ -8635,7 +8635,7 @@
    },
    {
     "name": "Grimmsnarl",
-    "tier": "S",
+    "tier": "A",
     "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8823,7 +8823,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 1.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",
@@ -8893,7 +8893,7 @@
    },
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 2.25,
     "why": [
      "Speed split: Ninetales-Alola moves first, Farigiraf is the bulky one",
@@ -8984,7 +8984,7 @@
   "Hariyama": [
    {
     "name": "Farigiraf",
-    "tier": "S",
+    "tier": "A",
     "score": 2.75,
     "why": [
      "Physical + special: Intimidate or one screen can't stop both",

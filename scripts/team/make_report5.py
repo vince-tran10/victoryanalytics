@@ -103,6 +103,8 @@ _OVF_FORCE = set(_ST.get('overflow_force') or [])
 _BUILD_FOR = set(_ST.get('build_cards_for') or [])
 _LOCKED = set(_ST.get('locked_core') or _ST.get('party_order') or [])
 _BD = set(_ST.get('build_done') or [])
+_CUSTOM_CARDS = (_ST.get('custom_cards') or {})
+_CUSTOM_NP = set(_ST.get('custom_no_protect_inject') or [])
 try:
     _ROWS = {r['owned_as']: r for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[3])), 'tier_all.json')))['rows'] if r.get('owned_as')}
 except Exception:
@@ -572,7 +574,9 @@ for d in sorted((d for d in cur if d['box'] == 'Active' and d.get('score') is no
         fx.append(f"Nature: {d.get('nature')} → {want_nat} (mint)")
     if d.get('capsule') and d['capsule'][0].replace(' ', '').lower() != (d.get('ability') or '').replace(' ', '').lower() and not _locked_here:
         fx.append(f"Ability: {d.get('ability')} → {d['capsule'][0]} (Ability Capsule)")
-    if not (PROTECT_LIKE & set(d['moves'])) and d['species'] not in up_names and d['species'] not in NO_PROTECT:
+    _cc_species = _CUSTOM_CARDS.get(d['species'])
+    _skip_protect = d['species'] in _CUSTOM_NP or (_cc_species and 'Protect' not in (_cc_species.get('moves') or []))
+    if not (PROTECT_LIKE & set(d['moves'])) and d['species'] not in up_names and d['species'] not in NO_PROTECT and not _skip_protect:
         KEEP = {'Swords Dance', 'Dragon Dance', 'Nasty Plot', 'Calm Mind', 'Bulk Up', 'Quiver Dance', 'Shell Smash', 'Glare', 'Spore',
                 'Sleep Powder', 'Sing', 'Belly Drum', 'Yawn', 'Fake Out', 'Leech Seed', 'Trick Room', 'Tailwind', 'Recover', 'Roost', 'Slack Off', 'Rage Powder', 'Follow Me'}
         rec = set(d.get('attacks') or [])
@@ -683,6 +687,33 @@ try:
     promo = [p for p in promo if _LT.get(p.get('owned'), _LT.get(p.get('final'), 'S')) in ('S', 'A')]
 except Exception:
     pass
+_SKIP_PN = set(_ST.get('skip_promote_n') or [])
+_CUSTOM_CARDS = (_ST.get('custom_cards') or {})
+# v2.1 (29 Nov Vincent): filter out any promo entry whose export # is on the skip list (e.g. #229 Magnemite)
+promo = [p for p in promo if p.get('n') not in _SKIP_PN]
+# v4 (29 Nov Vincent): state.custom_cards OVERRIDES moves/ability/nature/evs/item on any matching promo entry (final or owned),
+# preserving the promo slot (so no duplicate cards)
+for _p in promo:
+    _cc = _CUSTOM_CARDS.get(_p.get('final')) or _CUSTOM_CARDS.get(_p.get('owned'))
+    if not _cc: continue
+    if _cc.get('moves'): _p['moves'] = list(_cc['moves'])
+    if _cc.get('ability'): _p['ability'] = _cc['ability']
+    if _cc.get('nature'): _p['nature'] = _cc['nature']
+    if _cc.get('evs'): _p['evs_txt'] = _cc['evs']
+    if _cc.get('item'): _p['item'] = _cc['item']
+    if _cc.get('note'): _p['why'] = _cc['note']
+# v2.1: inject explicit promos for state.custom_cards entries that are not already present
+_promo_species = {p.get('owned') for p in promo} | {p.get('final') for p in promo}
+for _sp, _cc in _CUSTOM_CARDS.items():
+    if _sp in _promo_species: continue
+    _dmatch = next((d for d in cur if d['species'] == _sp and d['box'] in ('Overflow', 'Staging', 'Active')), None)
+    if not _dmatch: continue
+    _mv = _cc.get('moves') or []
+    _nat = _cc.get('nature') or 'Jolly'
+    _item = _cc.get('item') or ''
+    _ability = _cc.get('ability') or _dmatch.get('ability') or ''
+    _evs = _cc.get('evs') or '252 Atk / 252 Spe / 4 HP'
+    promo.append(dict(n=_dmatch['n'], owned=_sp, final=_sp, ability=_ability, nature=_nat, evs_txt=_evs, moves=_mv, tier='A', why=_cc.get('note') or '', capsule=False, level_note=f"Lv {_dmatch.get('level') or ''} → {CAP}"))
 for p in promo:
     nat = p['nature'].split(' ')[0]
     mv = [_re.sub(r' \(Lv \d+\)$', '', m) for m in p['moves']]

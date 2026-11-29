@@ -358,8 +358,11 @@ if _BARS:
                 '<div class="ctr-types">' + ''.join(pill(t) for t in (b.get("types") or [])) + '</div>'
                 f'<div class="psub">How to handle</div><div class="pans">{E(b.get("note",""))}</div></li>')
     HB += f'<article class="plc"><h3>Boss bars (by form)</h3><div class="pmuted">Each shield break swaps in a new form with its own stats and item — plan per bar.</div><ul class="ctrl">{_bh}</ul></article>'
-HB += (f'<article class="plc"><h3>Matchups</h3><div class="pmuted">{nh} of {len(P.get("counters") or [])} are hard counters · tap one to open it</div>'
-       f'<ul class="ctrl">{rows_}</ul></article>')
+# v4 (29 Nov Vincent): for multi-bar bosses (boss_bars defined) the Bars card above is the matchup view;
+# the lumped single-mon matchup falsely reports 'Deals 0% / 100 hits to KO' because engine HP sums 4 bars. Hide it.
+if not _BARS:
+    HB += (f'<article class="plc"><h3>Matchups</h3><div class="pmuted">{nh} of {len(P.get("counters") or [])} are hard counters · tap one to open it</div>'
+           f'<ul class="ctrl">{rows_}</ul></article>')
 css += '''<style id="ctr-css">.ctrl { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px }
 .ctr { display: grid; gap: 6px; padding: 8px; border-radius: 12px; background: var(--panel-2) } .ctr-lead { box-shadow: inset 0 0 0 2px var(--accent) }
 .ctr-foe { display: flex; align-items: center; gap: 6px; font-weight: 700 } .ctr-arrow { margin-left: auto; color: var(--muted) }
@@ -439,8 +442,8 @@ sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div
 _BENCH_PROFILES = {
   'Phione': dict(evo='Phione (crest)', ability='Hydration', capsule=False, nature='Bold', evs='252 HP / 252 Def / 4 SpD', item='Phione Crest',
                  moves=['Scald','Take Heart','Acid Armor','Aqua Ring'], note='Boss stall: Take Heart cures status while clearing drops; Acid Armor to +6 Def; Aqua Ring sustain.'),
-  'Clodsire': dict(evo='Paldean Wooper → Clodsire', ability='Unaware', capsule=True, nature='Careful', evs='252 HP / 4 Def / 252 SpD', item='Leftovers (none owned) → Sitrus Berry',
-                   moves=['Earthquake','Recover','Toxic','Protect'], note='Ignores every stat boost; recovers through chip.'),
+  'Clodsire': dict(evo='Paldean Wooper → Clodsire', ability='Unaware', capsule=True, nature='Careful', evs='252 HP / 4 Def / 252 SpD', item='Sitrus Berry',
+                   moves=['Stomping Tantrum','Recover','Toxic','Protect'], note='Ignores every stat boost; recovers through chip. Stomping Tantrum is the legal Ground option (ground-move TM is not unlocked in Ch 10).'),
   'Alomomola': dict(evo='Alomomola', ability='Regenerator', capsule=False, nature='Bold', evs='252 HP / 252 Def / 4 SpD', item='Sitrus Berry',
                     moves=['Scald','Wish','Wide Guard','Protect'], note='Doubles pivot: Wish-pass bulk; Wide Guard shuts spread turns.'),
   'Mandibuzz': dict(evo='Mandibuzz', ability='Overcoat', capsule=False, nature='Bold', evs='252 HP / 252 Def / 4 SpD', item='Black Glasses',

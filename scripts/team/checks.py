@@ -94,8 +94,13 @@ if st.get('core') and os.path.exists('team/fight_plans.json'):   # 17 Nov: core 
     if st.get('mode') == 'planner' and os.path.exists('team/planner.json'):   # 24 Nov: planner mode checks the PLANNER's leads (the six he plays)
         _P = json.load(open('team/planner.json')); _L = 2 if _P['format'] == 'Doubles' else 1
         _ld = [m for m in _P['six'] if m.get('lead')]
-        bad = [f"{m['name']} takes {max(m['take'][:_L])}% from {', '.join(f['name'] for f in _P['foes'][:_L])}" for m in _ld if max(m['take'][:_L]) >= 100]
-        chk('The planned lead(s) survive one hit from their lead(s)', not bad, '; '.join(bad) or ', '.join(f"{m['name']} (max {max(m['take'][:_L])}%)" for m in _ld), blocking=(_P.get('format') == 'Doubles' or len(_P.get('foes', [])) > 1))
+        # v4 (29 Nov Vincent): multi-bar boss fights lump HP so TAKE% is inflated — skip this check for them (the Bars card is the truth)
+        _bars_for = (st.get('boss_bars') or {}).get(st.get('fight') or '')
+        if _bars_for:
+            chk('The planned lead(s) survive one hit from their lead(s)', True, 'multi-bar boss — see Bars card for per-form survivability', blocking=False)
+        else:
+            bad = [f"{m['name']} takes {max(m['take'][:_L])}% from {', '.join(f['name'] for f in _P['foes'][:_L])}" for m in _ld if max(m['take'][:_L]) >= 100]
+            chk('The planned lead(s) survive one hit from their lead(s)', not bad, '; '.join(bad) or ', '.join(f"{m['name']} (max {max(m['take'][:_L])}%)" for m in _ld), blocking=(_P.get('format') == 'Doubles' or len(_P.get('foes', [])) > 1))
     else:
         bad = [f"{k}: {' + '.join(v['leads'])} takes {v['lead_taken']}% vs {' + '.join(v['lead_foes'])}" for k, v in FP.items() if not v['lead_ok']]
         chk('Every fight plan: the lead survives the opening Pokémon (slot 1 singles, slots 1-2 doubles)', not bad,

@@ -186,7 +186,18 @@ def main():
 
     # 5b) ideal builds (game trainer sets + Smogon, legal only) -> every fight scored with them -> fight plans -> next fight's six
     sh(['../scripts/team/ideal_builds.py'], dict(env, RUN=f'r{run}'))
-    IDEAL = json.load(open(os.path.join(TEAMD, 'ideal_builds.json')))
+    # v4 (29 Nov Vincent): state.custom_cards overrides ideal_builds moves/ability/nature/evs/item (persists across the whole page)
+    _ib = json.load(open(os.path.join(TEAMD, 'ideal_builds.json')))
+    _cc_all = (st.get('custom_cards') or {})
+    for _nm, _cc in _cc_all.items():
+        if _nm not in _ib: continue
+        if _cc.get('moves'): _ib[_nm]['moves'] = list(_cc['moves'])
+        if _cc.get('ability'): _ib[_nm]['ability'] = _cc['ability']
+        if _cc.get('nature'): _ib[_nm]['nature'] = _cc['nature']
+        if _cc.get('evs'): _ib[_nm]['evs'] = _cc['evs']
+        if _cc.get('item'): _ib[_nm]['item'] = _cc['item']
+    json.dump(_ib, open(os.path.join(TEAMD, 'ideal_builds.json'), 'w'), indent=2)
+    IDEAL = _ib
     FIX = {n: b['moves'] for n, b in IDEAL.items()}; FIX.update(st['moves'])
     FIXAB = {n: re.sub(r'[^A-Z]', '', (b['ability'] or '').upper()) for n, b in IDEAL.items()}
     FIXAB.update({n: re.sub(r'[^A-Z]', '', a_.upper()) for n, a_ in (st.get('abilities') or {}).items()})

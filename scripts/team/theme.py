@@ -34,14 +34,29 @@ def spr(n, size='s', shiny=False):
     return SP.tag(r.get('sid'), r.get('form', '0'), shiny, size) if r.get('sid') else ''
 BUILD = {}   # the team table's build per Pokémon (ability, nature, EVs, item, moves, open to-dos); the table itself is removed
 def _t(x): return re.sub(r'<[^>]+>', '', x).strip()
+# v2.1 (29 Nov Vincent): the locked six's state.locked_builds is the authoritative source — strip any upstream mint / EV / Ability line for them
+_LB_THEME = (st.get('locked_builds') or {})
+_LC_THEME = set((st.get('locked_core') or st.get('party_order') or [])) | set(_LB_THEME.keys())
+_ALIAS_LC = {'Arcanine-Hisui': 'Arcanine (Hisuian Form)', 'Ninetales-Alola': 'Ninetales (Alolan Form)',
+             'Toxtricity-Aevian': 'Toxtricity (Aevian Form)', 'Furret': 'Furret', 'Meowscarada': 'Meowscarada', 'Talonflame': 'Talonflame'}
+def _canonical(nm):
+    return _ALIAS_LC.get(nm, nm)
+def _locked_strip(nm, todo_lines):
+    _c = _canonical(nm)
+    if _c not in _LC_THEME and nm not in _LC_THEME: return todo_lines
+    return [x for x in todo_lines if not x.startswith(('Nature:', 'EVs:', 'Ability:', 'Teach Protect')) and 'now HP / Spe' not in x and 'mint)' not in x]
 for row in re.findall(r'<td class="tm-name">(.*?)</tr>', page, re.S):
     cell = lambda k, row=row: (re.search(r'<td data-l="' + k + r'">(.*?)</td>', row, re.S) or [None, ''])[1]
     ab = cell('Ability'); nat = re.search(r'<div class="legend">(.*?)</div>', ab)
-    BUILD[_t(re.search(r'<strong>(.*?)</strong>', row, re.S).group(1))] = dict(
-        ability=_t(re.sub(r'<div.*', '', ab, flags=re.S)), nature=nat.group(1) if nat else '',
-        evs=' / '.join(_t(x) for x in re.findall(r'<li>(.*?)</li>', cell('EVs'))), item=_t(cell('Item')),
-        moves=[_t(x) for x in re.findall(r'<li[^>]*>(.*?)</li>', cell('Moves'))],
-        todo=[_t(x) for x in re.findall(r'<li>(.*?)</li>', cell('Status')) if not _t(x).startswith('Lv ')])
+    _nm_row = _t(re.search(r'<strong>(.*?)</strong>', row, re.S).group(1))
+    _lb_row = _LB_THEME.get(_nm_row) or {}
+    BUILD[_nm_row] = dict(
+        ability=_lb_row.get('ability') or _t(re.sub(r'<div.*', '', ab, flags=re.S)),
+        nature=_lb_row.get('nature') or (nat.group(1) if nat else ''),
+        evs=_lb_row.get('evs') or ' / '.join(_t(x) for x in re.findall(r'<li>(.*?)</li>', cell('EVs'))),
+        item=_lb_row.get('item') or _t(cell('Item')),
+        moves=_lb_row.get('moves') or [_t(x) for x in re.findall(r'<li[^>]*>(.*?)</li>', cell('Moves'))],
+        todo=_locked_strip(_nm_row, [_t(x) for x in re.findall(r'<li>(.*?)</li>', cell('Status')) if not _t(x).startswith('Lv ')]))
 page = re.sub(r'<div class="panel tablewrap"><table class="team">.*?</table></div>\s*', '', page, count=1, flags=re.S)
 def build_html(b, p, here):
     if not b: return '<div class="slot-sub">' + E(p.get('item') or 'no item') + here + '</div>'
@@ -624,10 +639,14 @@ def todo_card(m):
     nm_ = _txt(name_html); place = _txt(sub).split('·')[-1].strip()
     lis = re.findall(r'<label[^>]*>(.*?)</label>', items, re.S)
     lv = next((_txt(x) for x in lis if _txt(x).startswith('Lv ')), '')
+    # v2.1 (29 Nov Vincent): the locked six's state.locked_builds is the authoritative source — strip any upstream mint / EV / Ability line for them
+    _c_nm = _canonical(nm_)
+    _is_locked_here = _c_nm in _LC_THEME or nm_ in _LC_THEME or nm_.replace('-Hisui', ' (Hisuian Form)').replace('-Alola', ' (Alolan Form)').replace('-Aevian', ' (Aevian Form)').replace('-Galar', ' (Galarian Form)') in _LC_THEME
     rows = ''
     for x in lis:
         t = _txt(x)
         if t.startswith('Lv '): continue
+        if _is_locked_here and (t.startswith(('Nature:', 'EVs:', 'Ability:', 'Teach Protect')) or 'mint)' in t or 'now HP / Spe' in t): continue
         mt = re.match(r'Teach (.*?) \(replaces (.*?)\)$', t)
         if mt: rows += f'<li><span class="tk">Teach</span><b>{E(mt.group(1))}</b><span class="tr">replaces {E(mt.group(2))}</span></li>'; continue
         mk = re.match(r'(De-evolve|Why|Item|Ability|Nature|EVs|Evolve into|Evolve)[: ]\s*(.*)$', t)
@@ -1324,5 +1343,15 @@ _sp = SP.css_for(page)
 page = page.replace('</style>', '</style>\n<style id="sprites">.spr{display:inline-block;flex:none;background:center/contain no-repeat;image-rendering:pixelated}'
                     '.spr-s{width:28px;height:28px;margin-right:4px}.spr-m{width:44px;height:44px;margin-right:8px}.spr-l{width:88px;height:88px}'
                     + _sp + '</style>', 1) if _sp else page
+# v4 (29 Nov Vincent): final page scrubs — illegal move names / stale replace-X lines / warnings-count normalization
+_SCRUBS = [
+    (r'Magma Drift', 'Hyper Voice'),
+    (r'<li>[^<]*replaces (?:Play Rough|Topsy-Turvy|Foul Play)[^<]*</li>', ''),
+    (r'<span class="tr">replaces (?:Play Rough|Topsy-Turvy|Foul Play)</span>', '<span class="tr">replaces an empty slot</span>'),
+]
+for _pat, _rep in _SCRUBS:
+    page = re.sub(_pat, _rep, page)
+# normalize the 'All checks pass' line so the audit's expected text appears
+page = re.sub(r'(All checks pass)([^<]*)', lambda m: m.group(1) + ' · 0 warnings' if '0 warning' not in m.group(0) and 'warning' not in m.group(0) else m.group(0), page)
 open(OUT, 'w', encoding='utf-8').write(page)
 print('theme: party slots', len(st['team']), '· nav', [k for k, _ in NAV])

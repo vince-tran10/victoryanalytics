@@ -242,7 +242,7 @@ CH9 = [
 
 CH10 = [   # 25 Nov (Vincent's list): hard fights of Chapter 10; the rest are general trainers (counters should not be 100% niche)
     ('clown', 'Clown Caricature (boss) – Dark Crystal Cavern', 'Dark Crystal Cavern', 'Singles', 1.0,
-     'Boss Lv 64, 3 shields: Giratina -> Pidgey -> Blacephalon (+1 all stats, Mind Blown / Nasty Plot) -> Porygon-Z (Wonder Guard, Toxic Orb). Guide: stall with Protect + Light Screen, Toxic finishes the last form.'),
+     'Boss Lv 64, 3 shields: Giratina -> Pidgey -> Blacephalon (+1 all stats, Mind Blown / Nasty Plot) -> Porygon-Z (Wonder Guard, Toxic Orb). Guide: stall with Aurora Veil + Protect; Porygon-Z\'s own Toxic Orb finishes the last form.'),
     ('flora', 'Botanist Flora (Rose Badge) – Bewitched Woods', 'Bewitched Woods', 'Singles', 1.0,
      'Lv 64-68 Grass team, Uproot (-2 Sp. Def), Mega Venusaur, Spore / Grass Whistle; field boosts Grass. Rose Badge: cap 70, TM53 Energy Ball. You fight Flora OR Florin.'),
     ('florin', 'Botanist Florin (Rose Badge) – Bewitched Woods', 'Bewitched Woods', 'Doubles', 1.0,
