@@ -1276,13 +1276,13 @@
    "Attacker",
    ""
   ],
-  "Venomoth": [
-   "Lead",
-   "outspeeds 85%"
-  ],
   "Reuniclus": [
    "Mid game",
    "Recover"
+  ],
+  "Venomoth": [
+   "Lead",
+   "outspeeds 85%"
   ],
   "Arboliva": [
    "Mid game",
@@ -1300,13 +1300,13 @@
    "Support",
    "Reflect"
   ],
-  "Pinsir": [
-   "Closer",
-   "Swords Dance"
-  ],
   "Clawitzer": [
    "Attacker",
    ""
+  ],
+  "Pinsir": [
+   "Closer",
+   "Swords Dance"
   ],
   "Mamoswine": [
    "Attacker",
@@ -1328,21 +1328,21 @@
    "Mid game",
    "Regenerator"
   ],
-  "Scolipede": [
-   "Attacker",
-   ""
-  ],
   "Appletun": [
    "Mid game",
    "Recover"
   ],
-  "Slowbro": [
-   "Mid game",
-   "Regenerator"
-  ],
   "Sceptile": [
    "Lead",
    "outspeeds 95%"
+  ],
+  "Scolipede": [
+   "Attacker",
+   ""
+  ],
+  "Slowbro": [
+   "Mid game",
+   "Regenerator"
   ],
   "Espeon": [
    "Lead",
@@ -1696,13 +1696,13 @@
    "Support",
    "Helping Hand"
   ],
-  "Spritzee": [
-   "Attacker",
-   ""
-  ],
   "Primeape": [
    "Lead",
    "outspeeds 88%"
+  ],
+  "Spritzee": [
+   "Attacker",
+   ""
   ],
   "Cradily": [
    "Mid game",
@@ -1841,16 +1841,16 @@
    "Coil"
   ],
   "Kadabra": [
-   "Closer",
-   "Calm Mind"
-  ],
-  "Beautifly": [
-   "Closer",
-   "Quiver Dance"
+   "Attacker",
+   ""
   ],
   "Runerigus": [
    "Attacker",
    ""
+  ],
+  "Beautifly": [
+   "Closer",
+   "Quiver Dance"
   ],
   "Meowstic": [
    "Attacker",
@@ -1904,13 +1904,13 @@
    "Attacker",
    ""
   ],
+  "Manectric": [
+   "Lead",
+   "outspeeds 91%"
+  ],
   "Sandslash": [
    "Closer",
    "Swords Dance"
-  ],
-  "Manectric": [
-   "Support",
-   "Thunder Wave"
   ],
   "Kricketune": [
    "Attacker",
@@ -2008,13 +2008,13 @@
    "Attacker",
    ""
   ],
-  "Pincurchin": [
-   "Support",
-   "Electric Surge setter"
-  ],
   "Toucannon": [
    "Attacker",
    ""
+  ],
+  "Pincurchin": [
+   "Support",
+   "Electric Surge setter"
   ],
   "Phione": [
    "Attacker",
@@ -2237,8 +2237,8 @@
    "Helping Hand"
   ],
   "Cacturne": [
-   "Attacker",
-   ""
+   "Doubles lead",
+   "Fake Out"
   ],
   "Lumineon": [
    "Attacker",
@@ -4242,28 +4242,6 @@
     ]
    ]
   },
-  "Venomoth": {
-   "s": [
-    [
-     "B",
-     "Sleep Powder"
-    ],
-    [
-     "C",
-     "Tinted Lens"
-    ]
-   ],
-   "d": [
-    [
-     "B",
-     "Sleep Powder"
-    ],
-    [
-     "C",
-     "Tinted Lens"
-    ]
-   ]
-  },
   "Reuniclus": {
    "s": [
     [
@@ -4291,6 +4269,28 @@
     [
      "E",
      "Magic Guard"
+    ]
+   ]
+  },
+  "Venomoth": {
+   "s": [
+    [
+     "B",
+     "Sleep Powder"
+    ],
+    [
+     "C",
+     "Tinted Lens"
+    ]
+   ],
+   "d": [
+    [
+     "B",
+     "Sleep Powder"
+    ],
+    [
+     "C",
+     "Tinted Lens"
     ]
    ]
   },
@@ -4374,6 +4374,20 @@
     ]
    ]
   },
+  "Clawitzer": {
+   "s": [
+    [
+     "C",
+     "Mega Launcher"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Mega Launcher"
+    ]
+   ]
+  },
   "Pinsir": {
    "s": [
     [
@@ -4393,20 +4407,6 @@
     [
      "C",
      "Attack 125"
-    ]
-   ]
-  },
-  "Clawitzer": {
-   "s": [
-    [
-     "C",
-     "Mega Launcher"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Mega Launcher"
     ]
    ]
   },
@@ -4492,6 +4492,34 @@
     ]
    ]
   },
+  "Appletun": {
+   "s": [
+    [
+     "D",
+     "Recover"
+    ]
+   ],
+   "d": [
+    [
+     "D",
+     "Recover"
+    ]
+   ]
+  },
+  "Sceptile": {
+   "s": [
+    [
+     "A",
+     "Unburden cleaner"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Unburden cleaner"
+    ]
+   ]
+  },
   "Scolipede": {
    "s": [
     [
@@ -4510,20 +4538,6 @@
     ]
    ]
   },
-  "Appletun": {
-   "s": [
-    [
-     "D",
-     "Recover"
-    ]
-   ],
-   "d": [
-    [
-     "D",
-     "Recover"
-    ]
-   ]
-  },
   "Slowbro": {
    "s": [
     [
@@ -4535,20 +4549,6 @@
     [
      "D",
      "Regenerator / Slack Off"
-    ]
-   ]
-  },
-  "Sceptile": {
-   "s": [
-    [
-     "A",
-     "Unburden cleaner"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Unburden cleaner"
     ]
    ]
   },
@@ -5901,11 +5901,11 @@
     ]
    ]
   },
-  "Spritzee": {
+  "Primeape": {
    "s": [],
    "d": []
   },
-  "Primeape": {
+  "Spritzee": {
    "s": [],
    "d": []
   },
@@ -6436,23 +6436,35 @@
    "s": [
     [
      "A",
-     "Calm Mind sweeper"
+     "Fast cleaner (Speed 105)"
     ],
     [
      "C",
      "Sp. Atk 120"
+    ],
+    [
+     "E",
+     "Magic Guard"
     ]
    ],
    "d": [
     [
      "A",
-     "Calm Mind sweeper"
+     "Fast cleaner (Speed 105)"
     ],
     [
      "C",
      "Sp. Atk 120"
+    ],
+    [
+     "E",
+     "Magic Guard"
     ]
    ]
+  },
+  "Runerigus": {
+   "s": [],
+   "d": []
   },
   "Beautifly": {
    "s": [
@@ -6467,10 +6479,6 @@
      "Quiver Dance sweeper"
     ]
    ]
-  },
-  "Runerigus": {
-   "s": [],
-   "d": []
   },
   "Meowstic": {
    "s": [
@@ -6661,6 +6669,28 @@
    "s": [],
    "d": []
   },
+  "Manectric": {
+   "s": [
+    [
+     "A",
+     "Fast cleaner (Speed 105)"
+    ],
+    [
+     "D",
+     "Volt Switch"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Fast cleaner (Speed 105)"
+    ],
+    [
+     "D",
+     "Volt Switch"
+    ]
+   ]
+  },
   "Sandslash": {
    "s": [
     [
@@ -6672,28 +6702,6 @@
     [
      "A",
      "Swords Dance sweeper"
-    ]
-   ]
-  },
-  "Manectric": {
-   "s": [
-    [
-     "A",
-     "Fast cleaner (Speed 105)"
-    ],
-    [
-     "B",
-     "Thunder Wave"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Fast cleaner (Speed 105)"
-    ],
-    [
-     "B",
-     "Thunder Wave"
     ]
    ]
   },
@@ -6978,6 +6986,20 @@
     ]
    ]
   },
+  "Toucannon": {
+   "s": [
+    [
+     "C",
+     "Skill Link"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Skill Link"
+    ]
+   ]
+  },
   "Pincurchin": {
    "s": [
     [
@@ -6997,20 +7019,6 @@
     [
      "B",
      "Electric Surge setter"
-    ]
-   ]
-  },
-  "Toucannon": {
-   "s": [
-    [
-     "C",
-     "Skill Link"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Skill Link"
     ]
    ]
   },
@@ -7741,8 +7749,22 @@
    ]
   },
   "Cacturne": {
-   "s": [],
-   "d": []
+   "s": [
+    [
+     "A",
+     "Priority cleaner (Sucker Punch)"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Priority cleaner (Sucker Punch)"
+    ],
+    [
+     "D",
+     "Fake Out"
+    ]
+   ]
   },
   "Lumineon": {
    "s": [

@@ -4,9 +4,9 @@
  "export_label": "28 Nov 20:35",
  "active_start": 469,
  "base_export": "party_and_boxes_2026-11-05.txt",
- "roster": 430,
- "run": 444,
- "final": 448,
+ "roster": 434,
+ "run": 448,
+ "final": 452,
  "done": [
   "aelita",
   "amanda",
@@ -987,8 +987,10 @@
  ],
  "tr_tm_owned": true,
  "active_keep": [
+  "Alakazam",
   "Alomomola",
   "Azumarill",
+  "Cacturne",
   "Clodsire",
   "Crawdaunt",
   "Florges",
@@ -999,13 +1001,14 @@
   "Golurk",
   "Lapras (Aevian Form)",
   "Mandibuzz",
+  "Manectric",
   "Mismagius (Aevian Form)",
   "Muk (Alolan Form)",
   "Musharna (Aevian Form)",
   "Paras (Aevian Form)",
   "Phione",
   "Rampardos",
-  "Rhydon",
+  "Reuniclus",
   "Roserade (Aevian Form)",
   "Scrafty",
   "Slowbro",
@@ -1015,6 +1018,7 @@
   "Swampert",
   "Sylveon",
   "Torterra",
+  "Typhlosion",
   "Whiscash",
   "Zoroark (Hisuian Form)"
  ],
@@ -1151,7 +1155,6 @@
   "Clodsire",
   "Alomomola",
   "Mandibuzz",
-  "Rhydon",
   "Paras (Aevian Form)"
  ],
  "tier_weights": {
@@ -1315,6 +1318,71 @@
     "Aqua Ring"
    ],
    "note": "Take Heart legal via Rare Candy + Debug"
+  },
+  "Alakazam": {
+   "ability": "Magic Guard",
+   "nature": "Timid",
+   "evs": "4 HP / 252 SpA / 252 Spe",
+   "item": "Focus Sash",
+   "moves": [
+    "Psychic",
+    "Shadow Ball",
+    "Dazzling Gleam",
+    "Protect"
+   ],
+   "note": "Use Link Heart → Alakazam (A Tier — the only Link Heart evolution worth spending now). Magic Guard (Ability Capsule)."
+  },
+  "Cacturne": {
+   "ability": "Water Absorb",
+   "nature": "Adamant",
+   "evs": "252 HP / 252 Atk / 4 Def",
+   "item": "Focus Sash",
+   "moves": [
+    "Fake Out",
+    "Obstruct",
+    "Sucker Punch",
+    "Bullet Seed"
+   ],
+   "note": "Purified Shadow tech — already knows the purified moveset, no Move Relearner needed."
+  },
+  "Manectric": {
+   "ability": "Lightning Rod",
+   "nature": "Timid",
+   "evs": "4 HP / 252 SpA / 252 Spe",
+   "item": "Focus Sash",
+   "moves": [
+    "Mat Block",
+    "Volt Switch",
+    "Frost Breath",
+    "Flame Burst"
+   ],
+   "note": "Purified Shadow tech — already knows the purified moveset, no Move Relearner needed."
+  },
+  "Reuniclus": {
+   "ability": "Magic Guard",
+   "nature": "Modest",
+   "evs": "252 HP / 252 SpA / 4 Def",
+   "item": "Sitrus Berry",
+   "moves": [
+    "Psychic",
+    "Shadow Ball",
+    "Recover",
+    "Protect"
+   ],
+   "note": "Optional Heart Scale: Volt Switch / Instruct for Doubles."
+  },
+  "Kadabra": {
+   "ability": "Magic Guard",
+   "nature": "Timid",
+   "evs": "4 HP / 252 SpA / 252 Spe",
+   "item": "Focus Sash",
+   "moves": [
+    "Psychic",
+    "Shadow Ball",
+    "Dazzling Gleam",
+    "Protect"
+   ],
+   "note": "Use Link Heart → Alakazam (A Tier — the only Link Heart evolution worth spending now). Magic Guard (Ability Capsule)."
   }
  },
  "dedup_overflow_n": [
@@ -1361,7 +1429,8 @@
   "Starly": "Staraptor",
   "Impidimp": "Grimmsnarl",
   "Girafarig": "Farigiraf",
-  "Inkay": "Malamar"
+  "Inkay": "Malamar",
+  "Kadabra": "Alakazam"
  },
  "tier_overrides_ch10": {
   "S_pokemon": [
@@ -1432,5 +1501,15 @@
     "Talonflame +1 Gale Wings · Arcanine-H +2 Extreme Speed — picks off Focus Sash / Sturdy / weakened foes cleanly"
    ]
   ]
- }
+ },
+ "coming_soon_remove": [
+  "Rhyperior Protector",
+  "Rhydon",
+  "Rhyperior"
+ ],
+ "coming_soon_add": [
+  "Porygon2 / Porygon-Z (Hold until Eviolite Ch. 13+ or Dubious Disc)"
+ ],
+ "link_heart_note": "Link Heart & Purified Shadow Audit: Spend ONLY 1 Link Heart right now on #193 Kadabra → Alakazam (A Tier). Skip #330 Rhydon → Rhyperior (C/D Tier in Ch. 10) and hold #314 Porygon until Eviolite (Ch. 13+) or Dubious Disc. Purified Shadow tech specialists (#55 Cacturne, #233 Manectric, #328 Reuniclus, #531 Typhlosion, #511 Muk-Alola) are in Active Box with their exclusive moves intact.",
+ "community_clean": true
 }

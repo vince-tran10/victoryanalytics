@@ -684,7 +684,14 @@ try:
     _LT = {}
     for _r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(F9N)), 'tier_all.json')))['rows']:
         if _r.get('owned_as'): _LT[_r['owned_as']] = max(_LT.get(_r['owned_as'], 'D'), _r['tier'], key=lambda t: 'DCBAS'.index(t))
-    promo = [p for p in promo if _LT.get(p.get('owned'), _LT.get(p.get('final'), 'S')) in ('S', 'A')]
+    # v7: never filter out a promo whose evolved form has a custom_card (Alakazam, Farigiraf, Grimmsnarl, Malamar, Staraptor…)
+    _EM_PREVIEW = (_ST.get('evo_merge') or {})
+    _CC_PREVIEW = set((_ST.get('custom_cards') or {}).keys())
+    def _keep(p):
+        if _EM_PREVIEW.get(p.get('owned')) in _CC_PREVIEW: return True
+        if p.get('final') in _CC_PREVIEW or p.get('owned') in _CC_PREVIEW: return True
+        return _LT.get(p.get('owned'), _LT.get(p.get('final'), 'S')) in ('S', 'A')
+    promo = [p for p in promo if _keep(p)]
 except Exception:
     pass
 _SKIP_PN = set(_ST.get('skip_promote_n') or [])
@@ -718,9 +725,15 @@ for _p in promo:
     if _cc.get('note'): _p['why'] = _cc['note']
 # v2.1: inject explicit promos for state.custom_cards entries that are not already present
 _promo_species = {p.get('owned') for p in promo} | {p.get('final') for p in promo}
+# v7 (29 Nov Vincent): also check EVO_MERGE pre-evos in cur so Alakazam / Farigiraf custom_cards promote their Kadabra / Girafarig
+_PRE_FOR = {v: k for k, v in _EVO_MERGE.items()}  # evo → pre-evo (e.g. Alakazam → Kadabra)
 for _sp, _cc in _CUSTOM_CARDS.items():
     if _sp in _promo_species: continue
     _dmatch = next((d for d in cur if d['species'] == _sp and d['box'] in ('Overflow', 'Staging', 'Active')), None)
+    if not _dmatch:
+        _pre = _PRE_FOR.get(_sp)
+        if _pre:
+            _dmatch = next((d for d in cur if d['species'] == _pre and d['box'] in ('Overflow', 'Staging', 'Active')), None)
     if not _dmatch: continue
     _mv = _cc.get('moves') or []
     _nat = _cc.get('nature') or 'Jolly'

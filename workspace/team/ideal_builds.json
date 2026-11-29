@@ -1304,6 +1304,25 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Reuniclus": {
+  "ability": "Magic Guard",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA / 4 Def",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Psychic",
+   "Shadow Ball",
+   "Recover",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "SHADOWBALL",
+   "PSYSHOCK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Silvally": {
   "ability": "RKSSYSTEM",
   "nature": "Jolly",
@@ -2058,25 +2077,6 @@
    "THUNDERWAVE",
    "PSYCHIC",
    "SHADOWBALL"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
- "Reuniclus": {
-  "ability": "MAGICGUARD",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Recover",
-   "Shadow Ball",
-   "Psyshock",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "SHADOWBALL",
-   "PSYSHOCK"
   ],
   "role": "attacker",
   "source": "game+smogon"
@@ -3119,6 +3119,25 @@
   ],
   "role": "attacker",
   "source": "your rules"
+ },
+ "Cacturne": {
+  "ability": "Water Absorb",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk / 4 Def",
+  "item": "Focus Sash",
+  "moves": [
+   "Fake Out",
+   "Obstruct",
+   "Sucker Punch",
+   "Bullet Seed"
+  ],
+  "move_ids": [
+   "NEEDLEARM",
+   "PINMISSILE",
+   "SANDATTACK"
+  ],
+  "role": "attacker",
+  "source": "game"
  },
  "Eelektross": {
   "ability": "LEVITATE",
@@ -4892,6 +4911,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Manectric": {
+  "ability": "Lightning Rod",
+  "nature": "Timid",
+  "evs": "4 HP / 252 SpA / 252 Spe",
+  "item": "Focus Sash",
+  "moves": [
+   "Mat Block",
+   "Volt Switch",
+   "Frost Breath",
+   "Flame Burst"
+  ],
+  "move_ids": [
+   "DISCHARGE",
+   "THUNDERWAVE",
+   "FROSTBREATH"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
  "Avalugg": {
   "ability": "STURDY",
   "nature": "Adamant",
@@ -5290,25 +5328,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Cacturne": {
-  "ability": "SANDVEIL",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
-  "moves": [
-   "Needle Arm",
-   "Pin Missile",
-   "Sand Attack",
-   "Protect"
-  ],
-  "move_ids": [
-   "NEEDLEARM",
-   "PINMISSILE",
-   "SANDATTACK"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Sudowoodo": {
   "ability": "STURDY",
   "nature": "Adamant",
@@ -5628,25 +5647,6 @@
    "PSYCHIC",
    "AIRSLASH",
    "CALMMIND"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
- "Manectric": {
-  "ability": "STATIC",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Magnet",
-  "moves": [
-   "Discharge",
-   "Thunder Wave",
-   "Frost Breath",
-   "Protect"
-  ],
-  "move_ids": [
-   "DISCHARGE",
-   "THUNDERWAVE",
-   "FROSTBREATH"
   ],
   "role": "attacker",
   "source": "game"
@@ -6465,14 +6465,14 @@
   "source": "game"
  },
  "Kadabra": {
-  "ability": "INNERFOCUS",
+  "ability": "Magic Guard",
   "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Twisted Spoon",
+  "evs": "4 HP / 252 SpA / 252 Spe",
+  "item": "Focus Sash",
   "moves": [
    "Psychic",
    "Shadow Ball",
-   "Calm Mind",
+   "Dazzling Gleam",
    "Protect"
   ],
   "move_ids": [
@@ -6907,7 +6907,7 @@
   "move_ids": [
    "SIGNALBEAM",
    "SURF",
-   "SECRETPOWER"
+   "FACADE"
   ],
   "role": "attacker",
   "source": "your team"

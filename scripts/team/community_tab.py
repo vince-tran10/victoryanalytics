@@ -31,7 +31,7 @@ for i in D['inputs']:
     li += f'<li><b>{i["id"]}</b> <a href="{E(i["url"])}" target="_blank" rel="noopener">{E(i["title"])}</a>'
     li += ''.join(f'<div class="cnote">{E(x)}</div>' for x in [i.get('source'), i.get('decoded'), i.get('ignored')] if x)
     li += '</li>'
-cards += f'<article class="ccard"><h3>Inputs</h3><ol class="cin">{li}</ol><div class="cnote">{E(D.get("dropped", ""))}</div></article>'
+# v7 (29 Nov Vincent): the raw Inputs section is dropped; only the structured playbook cards remain
 # 23 Nov (Vincent): format MINDSETS (how a format is won); the planner scores the checks for that format
 for fmt_, m_ in (D.get('mindset') or {}).items():
     li_ = ''.join(f'<li><b>{E(x["rule"])}</b><div class="cnote">{E(x["how"])}</div></li>' for x in m_['points'])

@@ -339,11 +339,11 @@ for k, n in enumerate(_lock):
     ab = fb.get('ability') or m.get('ability') or ib.get('ability') or ''
     moves_ = fb.get('moves') or m.get('moves') or (ib.get('moves') or [])
     ss = _six_st.get(n) or {}
-    _TEAM_H += (f'<li class="mu-six"><div class="mu-h">{SP.tag(m.get("sid") or "", m.get("form") or "0", size="m")}<b>{E(disp(n))}</b></div>'
+    # v7 (29 Nov Vincent): Team cards show Slot # · icon · name · types · ability · item · nature · EVs · 4 moves only — no raw stat lines
+    _TEAM_H += (f'<li class="mu-six"><div class="mu-h"><span class="slot-n">{k+1}</span>{SP.tag(m.get("sid") or "", m.get("form") or "0", size="m")}<b>{E(disp(n))}</b></div>'
                 '<div class="ctr-types">' + ''.join(pill(t) for t in (m.get('types') or [])) + '</div>'
                 f'<ul class="ctr-b"><li><b>Ability</b> {E(_abn(ab))}</li><li><b>Item</b> {E(fb.get("item") or ib.get("item") or "")}</li>'
                 f'<li><b>Nature</b> {E(fb.get("nature") or ib.get("nature") or "")}</li><li><b>EVs</b> {E(fb.get("evs") or ib.get("evs") or "")}</li></ul>'
-                + (_stats(ss.get('stats') or {}, ss.get('spe_field')) if ss else '')
                 + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in moves_) + '</div></li>')
 HB += f'<article class="plc"><h3>Your team</h3><ul class="ctrl">{_TEAM_H}</ul></article>'
 # 28 Nov v2.1: multi-form bosses (Clown) render ONE card per form/bar instead of a lumped single-foe
@@ -397,7 +397,8 @@ _FK = P.get('fight') or ''
 _WCS = (_ST2.get('win_con_script') or {}).get(_FK, [])
 _wh = ''.join(f'<li>{E(x)}</li>' for x in _WCS)
 if _wh:
-    HB = f'<article class="plc"><h3>Win-condition script</h3><ol class="ctr-plan">{_wh}</ol></article>' + HB
+    # v7: collapsed by default
+    HB = f'<details class="plc"><summary><h3 style="display:inline">Win-condition script</h3></summary><ol class="ctr-plan">{_wh}</ol></details>' + HB
 # Party-order callout + Rating badge + Remote PC card
 _PO = _ST2.get('party_order') or []
 _ROLES = {
@@ -422,22 +423,30 @@ if _R:
           f'<span class="rchip">Overall <b>{_R.get("ch_overall")}/10</b></span></div>'
           f'<div class="pmuted">General (all chapters): Offense <b>{_R.get("gen_offense")}/10</b> · Defense <b>{_R.get("gen_defense")}/10</b> '
           f'(jumps to <b>{_R.get("gen_defense_with_swap")}/10</b> with a Gastrodon/Swampert Remote-PC swap)</div></article>') + HB
-# Remote PC Defensive Swap Card
-HB += ('<article class="plc"><h3>Remote PC Defensive Swap</h3>'
+# v7: Remote PC Defensive Swap — collapsed, directly beneath Party 6 cards, with ⇄ swap arrows and icons
+_RPC = [
+  ('Gastrodon',   '502', 'gastrodon-1',  'Slot 6 Arcanine-Hisui ⇄ Gastrodon #502',
+     'Storm Drain', 'Mystic Water', 'Modest', '252 HP / 252 SpA', ['Scald','Earth Power','Ice Beam','Recover'],
+     'Complete Water immunity + Rock resist + recovery.'),
+  ('Swampert',    '526', 'swampert-0',   'Slot 6 Arcanine-Hisui ⇄ Swampert #526',
+     'Torrent', 'Mystic Water', 'Adamant', '252 HP / 252 Atk', ['Helping Hand','Rock Slide','Deluge','Protect'],
+     'Rock resist + Electric immunity + Doubles Helping Hand / Rock Slide spread.'),
+  ('Whiscash',    '536', 'whiscash-0',   'Slot 6 Arcanine-Hisui ⇄ Whiscash #536',
+     'Oblivious (Whiscash Crest)', 'Whiscash Crest', 'Adamant', '252 HP / 252 Atk', ['Waterfall','Earthquake','Ice Fang','Protect'],
+     'Grass immunity + Whiscash Crest Atk boost.'),
+  ('Golurk',      '505', 'golurk-0',     'Slot 6 Arcanine-Hisui ⇄ Golurk #505',
+     'No Guard', 'Expert Belt', 'Adamant', '252 HP / 252 Atk', ['Dynamic Punch','Earthquake','Shadow Punch','Protect'],
+     'Ghost / Ground coverage + No Guard-accurate Dynamic Punch.'),
+]
+_rpc_html = ''
+for _name, _n, _sid, _title, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
+    _rpc_html += (f'<li class="mu-six"><div class="mu-h"><i class="spr spr-m sp-{_sid}" aria-hidden="true"></i><b>{E(_title)}</b></div>'
+                  f'<ul class="ctr-b"><li><b>Ability</b> {E(_ab)}</li><li><b>Item</b> {E(_it)}</li><li><b>Nature</b> {E(_nat)}</li><li><b>EVs</b> {E(_evs)}</li></ul>'
+                  + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in _mvs) + '</div>'
+                  f'<div class="pans">{E(_why)}</div></li>')
+HB += ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
        '<div class="pmuted">Keep the 6 above as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
-       '<ul class="ctrl">'
-       '<li class="mu-six"><div class="mu-h"><b>Swap Out</b></div><div class="pans">Slot 6 Arcanine-Hisui (or Slot 5 Talonflame vs 4× Rock)</div></li>'
-       '<li class="mu-six"><div class="mu-h"><b>Swap In #1 — Gastrodon (#502, Lv 60)</b></div>'
-       '<ul class="ctr-b"><li><b>Ability</b> Storm Drain</li><li><b>Item</b> Mystic Water</li><li><b>Nature</b> Modest</li><li><b>EVs</b> 252 HP / 252 SpA</li></ul>'
-       '<div class="ctr-mv"><span>Scald</span><span>Earth Power</span><span>Ice Beam</span><span>Recover</span></div>'
-       '<div class="pans">Complete Water immunity + Rock resist + recovery.</div></li>'
-       '<li class="mu-six"><div class="mu-h"><b>Swap In #2 — Swampert (#526, Lv 60)</b></div>'
-       '<ul class="ctr-b"><li><b>Ability</b> Torrent</li><li><b>Item</b> Mystic Water</li><li><b>Nature</b> Adamant</li><li><b>EVs</b> 252 HP / 252 Atk</li></ul>'
-       '<div class="ctr-mv"><span>Helping Hand</span><span>Rock Slide</span><span>Deluge</span><span>Protect</span></div>'
-       '<div class="pans">Rock resist + Electric immunity + Doubles Helping Hand / Rock Slide spread.</div></li>'
-       '<li class="mu-six"><div class="mu-h"><b>Backup #3 — Whiscash (#536)</b></div>'
-       '<div class="pans">Whiscash Crest: Grass immunity + Water/Ground coverage.</div></li>'
-       '</ul></article>')
+       f'<ul class="ctrl">{_rpc_html}</ul></details>')
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
 _BENCH_PROFILES = {
@@ -467,12 +476,13 @@ for n in _bench:
              f'<li><b>Item</b> {E(p["item"])}</li></ul>'
              f'<div class="ctr-mv">' + ''.join(f'<span>{E(m)}</span>' for m in p['moves']) + '</div>'
              f'<div class="pans">{E(p["note"])}</div></article>')
-if _bh2:
-    bench_sec = (f'<section aria-labelledby="sbench">\n  <h2 id="sbench">Bench prep</h2>'
-                 f'<div class="pmuted">Build these at your own pace between chapters — never on the pre-boss To do.</div>'
-                 f'<div class="pgrid">{_bh2}</div>\n</section>\n')
-else:
-    bench_sec = ''
+# v7 (29 Nov Vincent): the Bench cards live inside the To do tab as section 2) Non-Active / Box Prep (tabs.py folds sbench under To do).
+# No standalone 'Bench prep' tab or header exists elsewhere.
+_lh_note = _ST2.get('link_heart_note') or ''
+_note_h = f'<article class="plc"><h3>Link Heart &amp; Purified Shadow audit</h3><div class="pans">{E(_lh_note)}</div></article>' if _lh_note else ''
+bench_sec = (f'<section aria-labelledby="sbench">\n  <h2 id="sbench">2) Non-Active / Box Prep (optional between chapters)</h2>'
+             f'<div class="pmuted">Build these at your own pace between chapters — never on the pre-boss To do.</div>'
+             f'<div class="pgrid">{_bh2}{_note_h}</div>\n</section>\n') if (_bh2 or _note_h) else ''
 # 25 Nov (Vincent): the old 'Checks' view (core / flex / mindset) is removed: the Builder's six is the one plan
 page = open(OUT, encoding='utf-8').read()
 page = re.sub(r'<section aria-labelledby="splan">.*?</section>\s*', '', page, flags=re.S)
