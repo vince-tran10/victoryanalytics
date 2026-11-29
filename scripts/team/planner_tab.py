@@ -358,7 +358,7 @@ if _BARS:
         _bh += (f'<li class="mu-six mu-bar"><div class="mu-h"><b>Bar {b.get("bar","?")}: {E(b.get("name",""))}</b></div>'
                 '<div class="ctr-types">' + ''.join(pill(t) for t in (b.get("types") or [])) + '</div>'
                 f'<div class="psub">How to handle</div><div class="pans">{E(b.get("note",""))}</div></li>')
-    HB += f'<article class="plc"><h3>Boss bars (by form)</h3><div class="pmuted">Each shield break swaps in a new form with its own stats and item — plan per bar.</div><ul class="ctrl">{_bh}</ul></article>'
+    HB += f'<details class="plc"><summary><h3 style="display:inline">Boss bars (by form)</h3></summary><div class="pmuted">Each shield break swaps in a new form with its own stats and item — plan per bar.</div><ul class="ctrl">{_bh}</ul></details>'
 # v4 (29 Nov Vincent): for multi-bar bosses (boss_bars defined) the Bars card above is the matchup view;
 # the lumped single-mon matchup falsely reports 'Deals 0% / 100 hits to KO' because engine HP sums 4 bars. Hide it.
 if not _BARS:
@@ -412,8 +412,9 @@ _ROLES = {
 _po_h = ''.join(f'<li class="mu-six"><div class="mu-h"><b>{i+1}. {E(disp(n))}</b></div><div class="pans">{E(_ROLES.get(n, ""))}</div></li>' for i, n in enumerate(_PO))
 _doubles_note = '<div class="pans">Situational: swap Furret into Slot 2 before Doubles fights ONLY if the opponent leads fast Fire/Steel attackers that threaten Ninetales + Meowscarada turn 1.</div>'
 if _po_h:
-    HB = (f'<article class="plc"><h3>Party order (locked)</h3><div class="pmuted">All 6 are Build done ✓ — level to 65, no mints, no EV changes.</div>'
-          f'<ul class="ctrl">{_po_h}</ul>{_doubles_note}</article>') + HB
+    HB = (f'<details class="plc"><summary><h3 style="display:inline">Party order (locked)</h3></summary>'
+          f'<div class="pmuted">All 6 are Build done ✓ — level to 65, no mints, no EV changes.</div>'
+          f'<ul class="ctrl">{_po_h}</ul>{_doubles_note}</details>') + HB
 # Rating badge
 _R = _ST2.get('rating') or {}
 if _R:
@@ -444,9 +445,10 @@ for _name, _n, _sid, _title, _ab, _it, _nat, _evs, _mvs, _why in _RPC:
                   f'<ul class="ctr-b"><li><b>Ability</b> {E(_ab)}</li><li><b>Item</b> {E(_it)}</li><li><b>Nature</b> {E(_nat)}</li><li><b>EVs</b> {E(_evs)}</li></ul>'
                   + '<div class="ctr-mv">' + ''.join(f'<span>{E(x)}</span>' for x in _mvs) + '</div>'
                   f'<div class="pans">{E(_why)}</div></li>')
-HB += ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
-       '<div class="pmuted">Keep the 6 above as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
-       f'<ul class="ctrl">{_rpc_html}</ul></details>')
+# v7.1 (29 Nov Vincent): Remote PC moves BEFORE the Party order card (right above the 6)
+HB = ('<details class="plc"><summary><h3 style="display:inline">Remote PC Defensive Swap (Swap Out Slot 6 Arcanine-Hisui or Slot 5 Talonflame ⇄)</h3></summary>'
+      '<div class="pmuted">Keep the 6 below as the permanent everyday squad. Use the Remote PC ONLY before Rock-, Ground-, or Water-heavy bosses (e.g. Florin Cradily / Glalie-A, or upcoming Rock/Ground/Water gyms).</div>'
+      f'<ul class="ctrl">{_rpc_html}</ul></details>') + HB
 sec = f'<section aria-labelledby="splan">\n  <h2 id="splan">Team</h2>\n{css}<div class="pgrid">{HB}</div>\n</section>\n'
 # v2.1 Bench tab: full ideal profiles for Pokémon on the pre-built bench pipeline
 _BENCH_PROFILES = {
