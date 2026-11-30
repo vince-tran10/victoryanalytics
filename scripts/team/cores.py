@@ -63,7 +63,7 @@ class Mon:
         s.sd = SM.sd_name(s.name)
 
 
-rows = T['rows']
+rows = [r for r in T['rows'] if not r.get('synthetic')]  # v8.2: synthetic Dex-only rows don't feed the cores engine
 # 22 Nov (Vincent): the Cores tab must not churn as fights get beaten. Tier scores are partly measured on the REMAINING fights,
 # so cores use a strength snapshot frozen for the chapter (team/core_strength.json): first value seen per name, never overwritten.
 _CSF = 'team/core_strength.json'

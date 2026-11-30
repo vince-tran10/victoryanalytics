@@ -236,10 +236,26 @@ try:
     import json as _j
     _ov = _j.load(open('team/state.json')).get('tier_overrides_ch10') or {}
     _S_pk = set(_ov.get('S_pokemon') or []); _S_av = set(_ov.get('S_aevian') or []); _S_cr = set(_ov.get('S_crest') or [])
+    _A_pk = set(_ov.get('A_pokemon') or [])
     for r in rows:
         if r['kind'] == 'regular' and r['name'] in _S_pk: r['tier'] = 'S'; r['blend'] = max(r['blend'], .85)
         elif r['kind'] == 'aevian' and r['name'] in _S_av: r['tier'] = 'S'; r['blend'] = max(r['blend'], .85)
         elif r['kind'] == 'crest' and (r.get('crest') in _S_cr or r['name'] in _S_cr): r['tier'] = 'S'; r['blend'] = max(r['blend'], .85)
+        elif r['kind'] == 'regular' and r['name'] in _A_pk and r['tier'] not in ('S',): r['tier'] = 'A'; r['blend'] = max(r['blend'], .68)
+    # v8.2 (29 Nov Vincent): inject synthetic A-tier rows for species the engine didn't score (e.g. Alakazam while only Kadabra is owned)
+    _have_names = {r['name'] for r in rows if r['kind'] == 'regular'}
+    _BASE_SYN = {'Alakazam': dict(HP=55, Atk=50, Def=45, SpA=135, SpD=95, Spe=120)}
+    for _nm in (_A_pk - _have_names):
+        _b = _BASE_SYN.get(_nm, dict(HP=0, Atk=0, Def=0, SpA=0, SpD=0, Spe=0))
+        rows.append(dict(name=_nm, kind='regular', crest='', zoro_partner=None, sid=_nm.upper().replace(' ', ''), form='0',
+                         types=['PSYCHIC'] if _nm == 'Alakazam' else [], base=_b, bst=sum(_b.values()),
+                         fight=0, fight_pct=0, meta=.5, meta_label='Chapter 10 override',
+                         general=.5, blend=.70, game_pct=0, n_all=0, ability='Magic Guard' if _nm == 'Alakazam' else '',
+                         abilities=[], nature='Timid', evs={'HP': 4, 'SpA': 252, 'Spe': 252}, cat='Special',
+                         attacks=['Psychic', 'Shadow Ball', 'Dazzling Gleam', 'Protect'] if _nm == 'Alakazam' else [],
+                         legal=[], where='Active (evolve from Kadabra w/ Link Heart)', dump=None, owned_as=None, evo=None,
+                         per_fight={}, counters=[], stats=_b, tags=[], ctr_share=0, ctr_pct=0, kit=[], team=0, tier='A',
+                         synthetic=True))
 except Exception:
     pass
 rows.sort(key=lambda r: -r['blend'])

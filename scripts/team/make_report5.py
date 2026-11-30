@@ -1031,7 +1031,8 @@ for c in _cards:
     _keep_cards.append(c)
 _cards = _keep_cards
 # 22 Nov (Vincent): Pokémon he can't have yet at his story point -> de-evolve card (scripts/team/legality.py)
-_LEG = json.load(open('team/legality.json')).get('devolve', []) if os.path.exists('team/legality.json') else []
+# v8.2 (29 Nov Vincent): with freeze_active_builds, the save export is authoritative — skip de-evolve cards entirely
+_LEG = [] if _FREEZE_ACTIVE else (json.load(open('team/legality.json')).get('devolve', []) if os.path.exists('team/legality.json') else [])
 _devn = {d['dump'] for d in _LEG}
 _cards = [c for c in _cards if not any(('#' + str(n)) == c[2].split(' ')[-1] for n in _devn)]
 _dv = {}
@@ -1041,7 +1042,7 @@ for d in _LEG:   # one card per species (two Golem -> one card, both box numbers
 for nm_, (d, locs) in _dv.items():
     to = d['to_name'].replace(' (Aevian Form)', '-Aevian')
     _cards.append((-2, nm_, ', '.join(locs), [f"De-evolve: into {to}" + (f" (all {len(locs)})" if len(locs) > 1 else ''), f"Why: {d['why']}"]))
-for d in (json.load(open('team/legality.json')).get('bad_items', []) if os.path.exists('team/legality.json') else []):
+for d in ([] if _FREEZE_ACTIVE else (json.load(open('team/legality.json')).get('bad_items', []) if os.path.exists('team/legality.json') else [])):
     bx = next((x['box'] for x in cur if x['n'] == d['dump']), '')
     _cards.append((-2, d['name'], f"{bx} #{d['dump']}", [f"Item: remove {d['item']}", f"Why: {d['why']}, not obtainable yet"]))
 _cards.sort(key=lambda c: (c[0], c[1]))
@@ -1052,6 +1053,8 @@ def _is_party(nm_):
     return nm_ in _PARTY_SET or nm_ in _PARTY_ALIASES or disp(nm_) in _PARTY_SET
 _grp_party, _grp_box = [], []
 for item in _cards:
+    # v8.2 (29 Nov Vincent): skip cards with no actionable change lines so Step 1 shows '0 cards' when every party member is Build done ✓
+    if not (item[3] or []): continue
     (_grp_party if _is_party(item[1]) else _grp_box).append(item)
 def _render_todo(items):
     out = ''

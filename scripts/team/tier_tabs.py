@@ -52,7 +52,33 @@ def table(rs, head3, extra_fn, compact_from='C'):
     return body
 
 
-rows = T['rows']
+rows = list(T['rows'])
+# v8.2 (29 Nov Vincent): inject Chapter-10 A-tier synthetic rows (e.g. Alakazam while only Kadabra is owned) into the Dex display
+import json as _json_v82
+try:
+    _ov = _json_v82.load(open('team/state.json')).get('tier_overrides_ch10') or {}
+    _A_pk = set(_ov.get('A_pokemon') or [])
+    _have = {r['name'] for r in rows if r['kind'] == 'regular'}
+    _BASE_SYN = {'Alakazam': dict(HP=55, Atk=50, Def=45, SpA=135, SpD=95, Spe=120)}
+    _SYN_TYPES = {'Alakazam': ['PSYCHIC']}
+    _SYN_ABILITY = {'Alakazam': 'Magic Guard'}
+    _SYN_ATTACKS = {'Alakazam': ['Psychic', 'Shadow Ball', 'Dazzling Gleam', 'Protect']}
+    _SYN_NAT = {'Alakazam': 'Timid'}
+    _SYN_EVS = {'Alakazam': '4 HP / 252 SpA / 252 Spe'}
+    for _nm in _A_pk - _have:
+        _b = _BASE_SYN.get(_nm, {'HP':0,'Atk':0,'Def':0,'SpA':0,'SpD':0,'Spe':0})
+        rows.append(dict(name=_nm, kind='regular', crest='', sid=_nm.upper().replace(' ', ''), form='0',
+                         types=_SYN_TYPES.get(_nm, []), base=_b, bst=sum(_b.values()),
+                         fight=0, fight_pct=0, meta=.5, meta_label='Chapter 10 override',
+                         general=.5, blend=.70, game_pct=0, n_all=0, ability=_SYN_ABILITY.get(_nm, ''),
+                         abilities=[], nature=_SYN_NAT.get(_nm, ''), evs=_SYN_EVS.get(_nm, ''), cat='',
+                         attacks=_SYN_ATTACKS.get(_nm, []), legal=[], where='Active', dump=None, owned_as=None, evo=None, per_fight={},
+                         counters=[], stats=_b, tags=[], ctr_share=0, ctr_pct=0, kit=[], team=0, tier='A',
+                         why=[f'Evolve Kadabra → {_nm} with a Link Heart (A-tier Ch 10 pick).',
+                              'Magic Guard + Focus Sash: immune to passive chip and Life Orb; Sash guarantees the setup / revenge move.',
+                              'Psychic / Shadow Ball / Dazzling Gleam / Protect covers Psychic / Ghost / Fairy / Dark offensively.']))
+except Exception:
+    pass
 cuts = ' · '.join(f"{t} ≥ {v:.2f}" for t, v in T['cut'][:-1])
 import json as _j   # 25 Nov (Vincent): ranked lists, no letter grades; how the ranking is made, one point per line
 _cap = (_j.load(open('team/state.json')).get('cap') if os.path.exists('team/state.json') else 65)

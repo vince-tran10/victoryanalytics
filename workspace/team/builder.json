@@ -746,6 +746,24 @@
      ]
     },
     {
+     "name": "Farigiraf",
+     "tier": "A",
+     "stats": [
+      "Resists 2 types",
+      "Weak to 2 types"
+     ],
+     "tools": [
+      "Spread: Hyper Voice"
+     ],
+     "sid": "FARIGIRAF",
+     "form": "0",
+     "pick": false,
+     "rec": false,
+     "teach": [
+      "Nasty Plot"
+     ]
+    },
+    {
      "name": "Gallade",
      "tier": "A",
      "stats": [
@@ -778,24 +796,6 @@
      "rec": false,
      "teach": [
       "Fillet Away"
-     ]
-    },
-    {
-     "name": "Farigiraf",
-     "tier": "A",
-     "stats": [
-      "Resists 2 types",
-      "Weak to 2 types"
-     ],
-     "tools": [
-      "Spread: Hyper Voice"
-     ],
-     "sid": "FARIGIRAF",
-     "form": "0",
-     "pick": false,
-     "rec": false,
-     "teach": [
-      "Nasty Plot"
      ]
     },
     {
@@ -1221,15 +1221,15 @@
    "Lead",
    "outspeeds 85%"
   ],
+  "Malamar": [
+   "Attacker",
+   ""
+  ],
   "Grapploct": [
    "Attacker",
    ""
   ],
   "Alcremie": [
-   "Attacker",
-   ""
-  ],
-  "Malamar": [
    "Attacker",
    ""
   ],
@@ -1337,13 +1337,13 @@
    "Support",
    "Reflect"
   ],
-  "Pinsir": [
-   "Closer",
-   "Swords Dance"
-  ],
   "Clawitzer": [
    "Attacker",
    ""
+  ],
+  "Pinsir": [
+   "Closer",
+   "Swords Dance"
   ],
   "Mamoswine": [
    "Attacker",
@@ -1365,6 +1365,10 @@
    "Mid game",
    "Regenerator"
   ],
+  "Slowbro": [
+   "Mid game",
+   "Regenerator"
+  ],
   "Appletun": [
    "Mid game",
    "Recover"
@@ -1372,10 +1376,6 @@
   "Scolipede": [
    "Attacker",
    ""
-  ],
-  "Slowbro": [
-   "Mid game",
-   "Regenerator"
   ],
   "Sceptile": [
    "Lead",
@@ -1557,6 +1557,10 @@
    "Support",
    "Spore"
   ],
+  "Rampardos": [
+   "Attacker",
+   ""
+  ],
   "Solrock (Solrock Dominant Fusion)": [
    "Attacker",
    ""
@@ -1565,21 +1569,17 @@
    "Attacker",
    ""
   ],
-  "Rampardos": [
-   "Attacker",
-   ""
-  ],
   "Toxicroak": [
    "Lead",
    "outspeeds 83%"
   ],
-  "Slowbro-Galar": [
-   "Attacker",
-   ""
-  ],
   "Arbok": [
    "Doubles lead",
    "Intimidate"
+  ],
+  "Slowbro-Galar": [
+   "Attacker",
+   ""
   ],
   "Volbeat": [
    "Attacker",
@@ -1685,13 +1685,13 @@
    "Attacker",
    ""
   ],
-  "Tentacruel": [
-   "Attacker",
-   ""
-  ],
   "Ledian": [
    "Doubles lead",
    "Tailwind"
+  ],
+  "Tentacruel": [
+   "Attacker",
+   ""
   ],
   "Tyrantrum": [
    "Attacker",
@@ -1833,13 +1833,13 @@
    "Attacker",
    ""
   ],
-  "Avalugg-Hisui": [
-   "Mid game",
-   "Recover"
-  ],
   "Hitmontop": [
    "Attacker",
    ""
+  ],
+  "Avalugg-Hisui": [
+   "Mid game",
+   "Recover"
   ],
   "Feraligatr": [
    "Attacker",
@@ -1941,13 +1941,13 @@
    "Attacker",
    ""
   ],
-  "Manectric": [
-   "Lead",
-   "outspeeds 91%"
-  ],
   "Sandslash": [
    "Closer",
    "Swords Dance"
+  ],
+  "Manectric": [
+   "Support",
+   "Thunder Wave"
   ],
   "Kricketune": [
    "Attacker",
@@ -2045,13 +2045,13 @@
    "Attacker",
    ""
   ],
-  "Toucannon": [
-   "Attacker",
-   ""
-  ],
   "Pincurchin": [
    "Support",
    "Electric Surge setter"
+  ],
+  "Toucannon": [
+   "Attacker",
+   ""
   ],
   "Phione": [
    "Attacker",
@@ -2173,13 +2173,13 @@
    "Attacker",
    ""
   ],
-  "Coalossal": [
-   "Attacker",
-   ""
-  ],
   "Carbink": [
    "Support",
    "Light Screen"
+  ],
+  "Coalossal": [
+   "Attacker",
+   ""
   ],
   "Mothim": [
    "Attacker",
@@ -3877,6 +3877,10 @@
     ]
    ]
   },
+  "Malamar": {
+   "s": [],
+   "d": []
+  },
   "Grapploct": {
    "s": [
     [
@@ -3908,10 +3912,6 @@
      "Decorate"
     ]
    ]
-  },
-  "Malamar": {
-   "s": [],
-   "d": []
   },
   "Squawkabilly (White Plumage)": {
    "s": [],
@@ -4401,6 +4401,20 @@
     ]
    ]
   },
+  "Clawitzer": {
+   "s": [
+    [
+     "C",
+     "Mega Launcher"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Mega Launcher"
+    ]
+   ]
+  },
   "Pinsir": {
    "s": [
     [
@@ -4420,20 +4434,6 @@
     [
      "C",
      "Attack 125"
-    ]
-   ]
-  },
-  "Clawitzer": {
-   "s": [
-    [
-     "C",
-     "Mega Launcher"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Mega Launcher"
     ]
    ]
   },
@@ -4519,6 +4519,20 @@
     ]
    ]
   },
+  "Slowbro": {
+   "s": [
+    [
+     "D",
+     "Regenerator / Slack Off"
+    ]
+   ],
+   "d": [
+    [
+     "D",
+     "Regenerator / Slack Off"
+    ]
+   ]
+  },
   "Appletun": {
    "s": [
     [
@@ -4548,20 +4562,6 @@
     [
      "B",
      "Bulldoze"
-    ]
-   ]
-  },
-  "Slowbro": {
-   "s": [
-    [
-     "D",
-     "Regenerator / Slack Off"
-    ]
-   ],
-   "d": [
-    [
-     "D",
-     "Regenerator / Slack Off"
     ]
    ]
   },
@@ -5285,14 +5285,6 @@
     ]
    ]
   },
-  "Solrock (Solrock Dominant Fusion)": {
-   "s": [],
-   "d": []
-  },
-  "Floette": {
-   "s": [],
-   "d": []
-  },
   "Rampardos": {
    "s": [
     [
@@ -5323,6 +5315,14 @@
     ]
    ]
   },
+  "Solrock (Solrock Dominant Fusion)": {
+   "s": [],
+   "d": []
+  },
+  "Floette": {
+   "s": [],
+   "d": []
+  },
   "Toxicroak": {
    "s": [
     [
@@ -5336,10 +5336,6 @@
      "Priority cleaner (Sucker Punch)"
     ]
    ]
-  },
-  "Slowbro-Galar": {
-   "s": [],
-   "d": []
   },
   "Arbok": {
    "s": [
@@ -5362,6 +5358,10 @@
      "Intimidate"
     ]
    ]
+  },
+  "Slowbro-Galar": {
+   "s": [],
+   "d": []
   },
   "Volbeat": {
    "s": [
@@ -5729,20 +5729,6 @@
     ]
    ]
   },
-  "Tentacruel": {
-   "s": [
-    [
-     "E",
-     "Haze"
-    ]
-   ],
-   "d": [
-    [
-     "E",
-     "Haze"
-    ]
-   ]
-  },
   "Ledian": {
    "s": [
     [
@@ -5762,6 +5748,20 @@
     [
      "C",
      "Iron Fist"
+    ]
+   ]
+  },
+  "Tentacruel": {
+   "s": [
+    [
+     "E",
+     "Haze"
+    ]
+   ],
+   "d": [
+    [
+     "E",
+     "Haze"
     ]
    ]
   },
@@ -6271,6 +6271,28 @@
     ]
    ]
   },
+  "Hitmontop": {
+   "s": [
+    [
+     "A",
+     "Priority cleaner (Mach Punch)"
+    ],
+    [
+     "C",
+     "Technician"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Priority cleaner (Mach Punch)"
+    ],
+    [
+     "C",
+     "Technician"
+    ]
+   ]
+  },
   "Avalugg-Hisui": {
    "s": [
     [
@@ -6298,28 +6320,6 @@
     [
      "E",
      "Sturdy"
-    ]
-   ]
-  },
-  "Hitmontop": {
-   "s": [
-    [
-     "A",
-     "Priority cleaner (Mach Punch)"
-    ],
-    [
-     "C",
-     "Technician"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Priority cleaner (Mach Punch)"
-    ],
-    [
-     "C",
-     "Technician"
     ]
    ]
   },
@@ -6688,6 +6688,20 @@
    "s": [],
    "d": []
   },
+  "Sandslash": {
+   "s": [
+    [
+     "A",
+     "Swords Dance sweeper"
+    ]
+   ],
+   "d": [
+    [
+     "A",
+     "Swords Dance sweeper"
+    ]
+   ]
+  },
   "Manectric": {
    "s": [
     [
@@ -6707,20 +6721,6 @@
     [
      "B",
      "Thunder Wave"
-    ]
-   ]
-  },
-  "Sandslash": {
-   "s": [
-    [
-     "A",
-     "Swords Dance sweeper"
-    ]
-   ],
-   "d": [
-    [
-     "A",
-     "Swords Dance sweeper"
     ]
    ]
   },
@@ -7005,20 +7005,6 @@
     ]
    ]
   },
-  "Toucannon": {
-   "s": [
-    [
-     "C",
-     "Skill Link"
-    ]
-   ],
-   "d": [
-    [
-     "C",
-     "Skill Link"
-    ]
-   ]
-  },
   "Pincurchin": {
    "s": [
     [
@@ -7038,6 +7024,20 @@
     [
      "B",
      "Electric Surge setter"
+    ]
+   ]
+  },
+  "Toucannon": {
+   "s": [
+    [
+     "C",
+     "Skill Link"
+    ]
+   ],
+   "d": [
+    [
+     "C",
+     "Skill Link"
     ]
    ]
   },
@@ -7449,10 +7449,6 @@
    "s": [],
    "d": []
   },
-  "Coalossal": {
-   "s": [],
-   "d": []
-  },
   "Carbink": {
    "s": [
     [
@@ -7466,6 +7462,10 @@
      "Light Screen"
     ]
    ]
+  },
+  "Coalossal": {
+   "s": [],
+   "d": []
   },
   "Mothim": {
    "s": [

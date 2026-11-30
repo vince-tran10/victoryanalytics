@@ -658,6 +658,9 @@ def todo_card(m):
         mk = re.match(r'(De-evolve|Why|Item|Ability|Nature|EVs|Evolve into|Evolve)[: ]\s*(.*)$', t)
         if mk: rows += f'<li><span class="tk">{E(mk.group(1))}</span><span>{E(mk.group(2))}</span></li>'; continue
         rows += f'<li><span>{E(t)}</span></li>'
+    # v8.2 (29 Nov Vincent): render nothing when there's no actionable change — Build done ✓ cards disappear instead of cluttering Step 1
+    if not rows and not lv:
+        return ''
     done = '' if rows else '<p class="tdone">Build done ✓</p>'
     return (f'<div class="tcard"><div class="thead">{spr_species(nm_, "m")}<div><b>{E(nm_)}</b><span class="tplace">{E(place)}</span></div>'
             + (f'<span class="tlv">{E(lv)}</span>' if lv else '') + f'</div>' + (f'<ul class="tfix">{rows}</ul>' if rows else done) + '</div>')

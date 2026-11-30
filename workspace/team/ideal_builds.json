@@ -474,25 +474,6 @@
   "role": "attacker",
   "source": "game+smogon"
  },
- "Grimmsnarl": {
-  "ability": "PRANKSTER",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Fairy Feather",
-  "moves": [
-   "Spirit Break",
-   "Thunder Wave",
-   "Sucker Punch",
-   "Protect"
-  ],
-  "move_ids": [
-   "SPIRITBREAK",
-   "THUNDERWAVE",
-   "SUCKERPUNCH"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Scovillain": {
   "ability": "CHLOROPHYLL",
   "nature": "Adamant",
@@ -643,6 +624,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Grimmsnarl": {
+  "ability": "PRANKSTER",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Fairy Feather",
+  "moves": [
+   "Spirit Break",
+   "Thunder Wave",
+   "Sucker Punch",
+   "Protect"
+  ],
+  "move_ids": [
+   "SPIRITBREAK",
+   "THUNDERWAVE",
+   "SUCKERPUNCH"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Vikavolt": {
   "ability": "LEVITATE",
   "nature": "Modest",
@@ -772,25 +772,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Reuniclus": {
-  "ability": "MAGICGUARD",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Spell Tag",
-  "moves": [
-   "Recover",
-   "Shadow Ball",
-   "Psyshock",
-   "Protect"
-  ],
-  "move_ids": [
-   "RECOVER",
-   "SHADOWBALL",
-   "PSYSHOCK"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Azumarill": {
   "ability": "HUGEPOWER",
   "nature": "Adamant",
@@ -809,6 +790,25 @@
   ],
   "role": "attacker",
   "source": "your team"
+ },
+ "Malamar": {
+  "ability": "CONTRARY",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Twisted Spoon",
+  "moves": [
+   "Psycho Cut",
+   "Superpower",
+   "Night Slash",
+   "Protect"
+  ],
+  "move_ids": [
+   "PSYCHOCUT",
+   "SUPERPOWER",
+   "NIGHTSLASH"
+  ],
+  "role": "attacker",
+  "source": "game"
  },
  "Drampa": {
   "ability": "BERSERK",
@@ -1323,6 +1323,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Reuniclus": {
+  "ability": "MAGICGUARD",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Spell Tag",
+  "moves": [
+   "Recover",
+   "Shadow Ball",
+   "Psyshock",
+   "Protect"
+  ],
+  "move_ids": [
+   "RECOVER",
+   "SHADOWBALL",
+   "PSYSHOCK"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Slowking (Galarian Form)": {
   "ability": "Regenerator",
   "nature": "Modest",
@@ -1360,25 +1379,6 @@
   ],
   "role": "attacker",
   "source": "your team"
- },
- "Malamar": {
-  "ability": "CONTRARY",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Twisted Spoon",
-  "moves": [
-   "Psycho Cut",
-   "Superpower",
-   "Night Slash",
-   "Protect"
-  ],
-  "move_ids": [
-   "PSYCHOCUT",
-   "SUPERPOWER",
-   "NIGHTSLASH"
-  ],
-  "role": "attacker",
-  "source": "game"
  },
  "Veluza (Aevian Form)": {
   "ability": "RECKLESS",
@@ -2157,6 +2157,25 @@
   "role": "attacker",
   "source": "your team"
  },
+ "Farigiraf": {
+  "ability": "ARMORTAIL",
+  "nature": "Modest",
+  "evs": "252 HP / 252 SpA",
+  "item": "Silk Scarf",
+  "moves": [
+   "Hyper Voice",
+   "Psychic",
+   "Baton Pass",
+   "Protect"
+  ],
+  "move_ids": [
+   "HYPERVOICE",
+   "PSYCHIC",
+   "BATONPASS"
+  ],
+  "role": "attacker",
+  "source": "game+smogon"
+ },
  "Noctowl": {
   "ability": "INSOMNIA",
   "nature": "Modest",
@@ -2704,25 +2723,6 @@
   "role": "attacker",
   "source": "your team"
  },
- "Farigiraf": {
-  "ability": "ARMORTAIL",
-  "nature": "Modest",
-  "evs": "252 HP / 252 SpA",
-  "item": "Silk Scarf",
-  "moves": [
-   "Hyper Voice",
-   "Psychic",
-   "Baton Pass",
-   "Protect"
-  ],
-  "move_ids": [
-   "HYPERVOICE",
-   "PSYCHIC",
-   "BATONPASS"
-  ],
-  "role": "attacker",
-  "source": "game+smogon"
- },
  "Medicham": {
   "ability": "PUREPOWER",
   "nature": "Adamant",
@@ -3138,25 +3138,6 @@
   ],
   "role": "attacker",
   "source": "your rules"
- },
- "Cacturne": {
-  "ability": "SANDVEIL",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Miracle Seed",
-  "moves": [
-   "Needle Arm",
-   "Pin Missile",
-   "Sand Attack",
-   "Protect"
-  ],
-  "move_ids": [
-   "NEEDLEARM",
-   "PINMISSILE",
-   "SANDATTACK"
-  ],
-  "role": "attacker",
-  "source": "game"
  },
  "Eelektross": {
   "ability": "LEVITATE",
@@ -4214,6 +4195,25 @@
   "role": "attacker",
   "source": "game"
  },
+ "Clodsire": {
+  "ability": "Unaware",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Sitrus Berry",
+  "moves": [
+   "Earthquake",
+   "Toxic",
+   "Recover",
+   "Protect"
+  ],
+  "move_ids": [
+   "EARTHQUAKE",
+   "RECOVER",
+   "TOXIC"
+  ],
+  "role": "support",
+  "source": "your team"
+ },
  "Donphan": {
   "ability": "STURDY",
   "nature": "Adamant",
@@ -4892,25 +4892,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Manectric": {
-  "ability": "STATIC",
-  "nature": "Timid",
-  "evs": "252 SpA / 252 Spe",
-  "item": "Magnet",
-  "moves": [
-   "Discharge",
-   "Thunder Wave",
-   "Frost Breath",
-   "Protect"
-  ],
-  "move_ids": [
-   "DISCHARGE",
-   "THUNDERWAVE",
-   "FROSTBREATH"
-  ],
-  "role": "attacker",
-  "source": "game"
- },
  "Avalugg": {
   "ability": "STURDY",
   "nature": "Adamant",
@@ -5252,25 +5233,6 @@
   "role": "attacker",
   "source": "game"
  },
- "Clodsire": {
-  "ability": "Unaware",
-  "nature": "Adamant",
-  "evs": "252 HP / 252 Atk",
-  "item": "Sitrus Berry",
-  "moves": [
-   "Earthquake",
-   "Toxic",
-   "Recover",
-   "Protect"
-  ],
-  "move_ids": [
-   "EARTHQUAKE",
-   "RECOVER",
-   "TOXIC"
-  ],
-  "role": "support",
-  "source": "your team"
- },
  "Starmie": {
   "ability": "ANALYTIC",
   "nature": "Timid",
@@ -5324,6 +5286,25 @@
    "SUCKERPUNCH",
    "IRONHEAD",
    "EARTHQUAKE"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Cacturne": {
+  "ability": "SANDVEIL",
+  "nature": "Adamant",
+  "evs": "252 HP / 252 Atk",
+  "item": "Miracle Seed",
+  "moves": [
+   "Needle Arm",
+   "Pin Missile",
+   "Sand Attack",
+   "Protect"
+  ],
+  "move_ids": [
+   "NEEDLEARM",
+   "PINMISSILE",
+   "SANDATTACK"
   ],
   "role": "attacker",
   "source": "game"
@@ -5647,6 +5628,25 @@
    "PSYCHIC",
    "AIRSLASH",
    "CALMMIND"
+  ],
+  "role": "attacker",
+  "source": "game"
+ },
+ "Manectric": {
+  "ability": "STATIC",
+  "nature": "Timid",
+  "evs": "252 SpA / 252 Spe",
+  "item": "Magnet",
+  "moves": [
+   "Discharge",
+   "Thunder Wave",
+   "Frost Breath",
+   "Protect"
+  ],
+  "move_ids": [
+   "DISCHARGE",
+   "THUNDERWAVE",
+   "FROSTBREATH"
   ],
   "role": "attacker",
   "source": "game"

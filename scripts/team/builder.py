@@ -21,7 +21,9 @@ MT = json.load(open('gamedata/movetext.json')) if os.path.exists('gamedata/movet
 def mname(k): return (MT.get(k) or {}).get('name', k.title())
 # 22 Nov: the Builder shows the SAME tier as the Dex (live tier_all), not the chapter-frozen core snapshot
 _LIVE = {}
-for _r in json.load(open('team/tier_all.json'))['rows']: _LIVE.setdefault(_r['name'], _r)
+for _r in json.load(open('team/tier_all.json'))['rows']:
+    if _r.get('synthetic'): continue  # v8.2: synthetic Dex-only rows (Alakazam) don't feed the builder/engine
+    _LIVE.setdefault(_r['name'], _r)
 rows_all = [dict(r, tier=_LIVE[r['name']]['tier'], blend=_LIVE[r['name']]['blend']) if r['name'] in _LIVE else r for r in rows_all]
 ALLM = {}
 for r in rows_all:

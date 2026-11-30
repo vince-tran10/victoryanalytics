@@ -82,7 +82,8 @@ esc = html.escape
 
 
 def li(d):
-    name = esc(d['species']) + (f' <span class="nick">“{esc(d["nick"])}”</span>' if d['nick'] else '')
+    # v8.2 (29 Nov Vincent): render clean species names, no nickname — avoids save-file typos surfacing in the guide
+    name = esc(d['species'])
     act = ACTIONS.get(d['n'])
     cls = (' class="act in"' if act.startswith(('Move to Active', 'Move into the party', 'Promote')) else ' class="act"') if act else ''
     why = f'<span class="why">{esc(act)}</span>' if act else ''

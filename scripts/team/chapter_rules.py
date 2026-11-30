@@ -91,8 +91,9 @@ nm = lambda c: c['name'].replace(' (Aevian Form)', '-A').replace(' (Aevian Form 
 def prep(P):
     out = {}
     for c in P['cands']:
-        out[key(c)] = ({b['key']: [r['q'] for r in c['matchups'][b['key']]] for b in HARD},
-                       {b['key']: sum(1 for r in c['matchups'][b['key']] if r['deff'] >= 100) / len(b['foes']) for b in HARD})
+        # v8.2 (29 Nov Vincent): tolerate missing matchup keys (e.g. 'aelita' when the engine run skipped that fight for Ch 10)
+        out[key(c)] = ({b['key']: [r['q'] for r in c['matchups'].get(b['key'], [])] for b in HARD},
+                       {b['key']: (sum(1 for r in c['matchups'].get(b['key'], []) if r['deff'] >= 100) / max(1, len(b['foes']))) for b in HARD})
     return out
 I1, I2 = prep(RUN), prep(RUNN)
 TW = sum(bw(b) for b in HARD)
