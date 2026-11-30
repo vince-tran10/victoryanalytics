@@ -105,7 +105,22 @@ _LOCKED = set(_ST.get('locked_core') or _ST.get('party_order') or [])
 _BD = set(_ST.get('build_done') or [])
 _CUSTOM_CARDS = (_ST.get('custom_cards') or {})
 _CUSTOM_NP = set(_ST.get('custom_no_protect_inject') or [])
-_FREEZE_ACTIVE = bool(_ST.get('freeze_active_builds'))
+# v8.3 (30 Nov 2026 Vincent): Build done ✓ auto-detection replaces the freeze_active_builds flag.
+# A mon is 'Build done' when: total EVs >= 504 with two stats >= 248; non-neutral nature; 4 moves; any non-empty held item (excl. Everstone / Berry Juice).
+_NEUTRAL_NATS = {'Hardy', 'Docile', 'Serious', 'Bashful', 'Quirky'}
+_BAD_ITEMS = {'Everstone', 'Berry Juice'}
+def _is_build_done(d):
+    _ev = d.get('evs') or {}
+    if not isinstance(_ev, dict): return False
+    _tot = sum(_ev.values())
+    _two = sum(1 for v in _ev.values() if v >= 248)
+    if _tot < 504 or _two < 2: return False
+    if (d.get('nature') or '') in _NEUTRAL_NATS or not d.get('nature'): return False
+    if len(d.get('moves') or []) != 4: return False
+    _it = (d.get('item') or '').strip()
+    if not _it or _it in _BAD_ITEMS: return False
+    return True
+_FREEZE_ACTIVE = True  # v8.3: the save export is authoritative — box-move auto-evict / auto-promote stays permanently off
 try:
     _ROWS = {r['owned_as']: r for r in json.load(open(os.path.join(os.path.dirname(os.path.abspath(sys.argv[3])), 'tier_all.json')))['rows'] if r.get('owned_as')}
 except Exception:
@@ -545,7 +560,8 @@ for d in sorted((d for d in cur if d['box'] != 'Overflow' and d['species'] in UP
     # v2.1 (29 Nov Vincent): locked-build party members get only level / evolve / teach-locked-move lines; no mints or EV changes
     # v8 (29 Nov Vincent): with freeze_active_builds, Party + Active mons also drop nitpick lines (keep only strictly-broken signals)
     _lb_moves = set(((_LOCKED_BUILDS.get((_ROWS.get(d['species']) or {}).get('name') or d['species']) or {}).get('moves') or []))
-    if _is_locked_species(d['species']) or (_FREEZE_ACTIVE and d.get('box') in ('Party', 'Active')):
+    # v8.3 (30 Nov Vincent): party / Active mons that pass _is_build_done auto-lock; new catches with 0 EVs still get fx lines
+    if _is_locked_species(d['species']) or (d.get('box') in ('Party', 'Active') and _is_build_done(d)):
         _has_protect = any(m in (d.get('moves') or []) for m in ('Protect', 'Detect', 'Obstruct', 'King\'s Shield', 'Spiky Shield', 'Baneful Bunker', 'Silk Trap'))
         _zero_ev = sum((d.get('evs') or {}).values()) == 0
         _fx = [x for x in _fx if x.startswith(('Lv ', 'Evolve', 'De-evolve'))
@@ -562,8 +578,7 @@ up_same = sorted(set(up_same))
 # ---------------------------------------------------------------- 1c) build fixes (Active): EVs, nature, ability, Protect
 PHYS_NAT, SPEC_NAT = {'Adamant', 'Jolly', 'Brave'}, {'Modest', 'Timid', 'Quiet'}
 fix_cards = []
-# v8 (29 Nov Vincent): freeze Active + Party builds — no mint/EV/Ability nitpicks; only break-glass checks (0 EVs, missing Protect, illegal)
-_FREEZE_ACTIVE = bool(_ST.get('freeze_active_builds'))
+# v8.3 (30 Nov Vincent): the top-level _FREEZE_ACTIVE / _is_build_done gates apply here too — this duplicate line is removed
 for d in sorted((d for d in cur if d['box'] == 'Active' and d.get('score') is not None), key=lambda d: d['species']):
     _own = [SX.MV.get(m) for m in d['moves']]
     _p, _s = (sum(1 for v in _own if v and v['Category'] == c) for c in ('Physical', 'Special'))
@@ -576,7 +591,8 @@ for d in sorted((d for d in cur if d['box'] == 'Active' and d.get('score') is no
     fx = []
     # v2.1 (29 Nov Vincent): locked-build party members: skip all mint/EV/Ability lines (handled by state.locked_builds)
     # v8 (29 Nov Vincent): also skip nitpicks for everyone in Active when freeze_active_builds is on — only flag strictly-broken builds
-    _locked_here = _is_locked_species(d['species']) or _FREEZE_ACTIVE
+    # v8.3 (30 Nov Vincent): a mon is 'locked' when it passes _is_build_done — only strictly-broken signals fire on it
+    _locked_here = _is_locked_species(d['species']) or _is_build_done(d)
     _evs_now_total = sum((d.get('evs') or {}).values())
     _zero_ev = _evs_now_total == 0
     if (d.get('evs') or {}).get(key, 0) < 100 and (not _locked_here or _zero_ev):
