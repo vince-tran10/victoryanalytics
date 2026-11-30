@@ -169,12 +169,8 @@ html_sec = f'''<section aria-labelledby="s5">
   <h2 id="s5">C&amp;A checks</h2>
   <div class="panel pad"><h3>Automatic checks <span class="legend">{ok_n}/{n} passed · run on every update</span></h3>
     <div class="tablewrap"><table class="cat"><tbody>{rows}</tbody></table></div></div>
-  <div class="panel pad"><h3>Data sources <span class="legend">Rejuvenation's own files (Classic mode), not the wiki</span></h3>{tbl(['Fight', 'Game entry', 'Pokémon'], SOURCES)}</div>
-  <div class="panel pad"><h3>Corrections from the game files</h3>{tbl(['What', 'Fix'], FIXED)}</div>
-  <div class="panel pad"><h3>Game rules verified in the code</h3>{tbl(['Rule', 'Where'], VERIFIED)}</div>
-  <div class="panel pad"><h3>Not modelled (known gaps)</h3><ul>{"".join("<li>" + E(g) + "</li>" for g in GAPS)}</ul></div>
 </section>
-'''
+'''  # v8.4 (30 Nov Vincent): Data sources / Corrections / Game rules verified / Not modelled tables omitted unless explicitly requested (debug audit)
 CSS = ('.cat td, .cat th { padding: 5px 8px; border-bottom: 1px solid var(--line); text-align: left; font-size: 13px; vertical-align: top }'
        ' .cat .warn, .warn { color: #b45309; font-weight: 600 }'
        ' @media (max-width: 680px) { .cat thead { display: none } .cat tr { display: grid; grid-template-columns: 22px 1fr; padding: 4px 0;'

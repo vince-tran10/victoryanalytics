@@ -141,7 +141,8 @@ if st.get('mode') == 'planner' and _PLJ:
                + f'<ul class="fxl">{"".join(_li)}</ul>' + ''.join(f'<div class="fxn">{E(x)}</div>' for x in _notes)
                + (f'<details class="fxd"><summary>Guide tips ({len(_tips)})</summary>' + ''.join(f'<div class="fxi">{E(t["tip"])}</div>' for t in _tips) + '</details>'
                   if _tips else '<div class="fxi">No guide tips yet: paste them in chat</div>') + '</details>')
-hero = f'<div class="hero"><div class="hero-head"><h3>Your party</h3></div>{zoro_box}<ol class="party">{slots}</ol>{flexbox}{nxt}</div>'
+# v8.4 (30 Nov Vincent): hero 'Your party' slot cards removed — Team tab .pcm cards are the single source for party display
+hero = f'<div class="hero">{zoro_box}{flexbox}{nxt}</div>'
 page = re.sub(r'(<section aria-labelledby="s1">\s*<h2 id="s1">.*?</h2>)', lambda m: m.group(1) + hero, page, count=1, flags=re.S)
 
 page = re.sub(r'<div class="panel pad lvl">.*?</div>\s*', '', page, count=1, flags=re.S)   # the party slots show levels now

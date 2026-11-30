@@ -70,10 +70,14 @@ def _zmove(f):   # a species Z-Crystal: the AI uses its Z-move (Battle_AI checkZ
     return f'<li><b>Z-move</b> {E(", ".join(z))}</li>' if z else ''
 
 
+_FIELD_SEEN = {}  # v8.4 (30 Nov Vincent): dedup field-effect blocks when two fights share a field (e.g. Flora + Florin on Bewitched Woods)
 def _field_html(field):
     fe = GUIDE_TO_FE.get(field)
     if not fe: return '<div class="pmuted">No field effect</div>'
+    if field in _FIELD_SEEN:
+        return f'<div class="pmuted">Same field as {E(_FIELD_SEEN[field])} — see above</div>'
     ns = FN.notes(fe)
+    _FIELD_SEEN[field] = field  # mark as rendered
     return (f'<ul class="fnl">' + ''.join(
         f'<li><div class="fn-t">{FN.to_html(n["title"])}' + (f'<span class="fn-stage">{E(n["stage"])}</span>' if n.get('stage') else '') + '</div>'
         + (f'<div class="fn-x">{FN.to_html(n["text"])}</div>' if n.get('text') else '') + '</li>' for n in ns) + '</ul>')

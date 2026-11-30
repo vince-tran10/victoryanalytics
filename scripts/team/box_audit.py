@@ -95,6 +95,10 @@ def group(title, b, opened, note):
     items = [d for d in N if d['box'] == b]
     n_act = sum(1 for d in items if d['n'] in ACTIONS)
     note = (f'<span class="actn">{n_act} to move</span>' if n_act else '') + (f' · {note}' if note and n_act else note)
+    # v8.4 (30 Nov Vincent): Overflow renders only a one-line summary — the full roster is parsed in Python but never emitted to HTML
+    if b == 'Overflow':
+        return (f'<div class="bx panel bx-overflow-summary"><b>{title}</b> '
+                f'<span class="num">{len(items)}</span><span class="legend"> Pokémon scanned{(f" · {note}" if note else "")}</span></div>')
     opened = opened or bool(n_act)
     return (f'<details class="bx panel"{" open" if opened else ""}><summary><b>{title}</b> '
             f'<span class="num">{len(items)}</span><span class="legend">{note}</span></summary>'

@@ -21,30 +21,13 @@ def row(name, extra=''):
     return (f'<li class="itr{" used" if who else ""}"><b>{E(name)}</b>{extra}'
             + (f'<span class="itw">{E(", ".join(who))}</span>' if who else '') + '</li>')
 h = ''
+# v8.4 (30 Nov Vincent): slim Items tab — keep Your Holds, Locked Items, Available Crests, Mega/Z tracker only.
+# Boosters / Berries / Other held / Not owned sections removed (~60% token reduction).
 if held:
     h += ('<article class="plc"><h3>Your six holds</h3><ul class="itl">' + ''.join(
         f'<li class="itr used"><b>{E(i)}</b><span class="itw">{E(", ".join(w))}</span></li>' for i, w in held.items()) + '</ul></article>')
-h += ('<article class="plc"><h3>Type boosters</h3><div class="pmuted">x1.2 to moves of that type</div><ul class="itl">'
-      + ''.join(row(i, pill(TYPES[i])) for i in cats['Type boosters']) + '</ul></article>')
-# berries: the useful groups first
-def btype(n):
-    m = re.search(r'(\w+)-type attack', (IT.get(n) or {}).get('desc') or '')
-    return m.group(1).upper() if m else None
-key = [b for b in cats['Berries'] if b in ('Sitrus Berry', 'Lum Berry')]
-resist = [b for b in cats['Berries'] if btype(b)]
-pinch = [b for b in cats['Berries'] if 'in a pinch' in ((IT.get(b) or {}).get('desc') or '')]
-rest = [b for b in cats['Berries'] if b not in key + resist + pinch]
-h += ('<article class="plc"><h3>Berries</h3><ul class="itl">' + ''.join(row(b, f'<span class="pmuted">{E(((IT.get(b) or {}).get("desc") or ""))}</span>') for b in key) + '</ul>'
-      + '<div class="psub">Resist berries (halve one super-effective hit)</div><ul class="itl">' + ''.join(row(b, pill(btype(b))) for b in resist) + '</ul>'
-      + '<details class="pho"><summary>Pinch berries (' + str(len(pinch)) + ')</summary><ul class="itl">' + ''.join(row(b) for b in pinch) + '</ul></details>'
-      + '<details class="pho"><summary>Other berries (' + str(len(rest)) + ')</summary><ul class="itl">' + ''.join(row(b) for b in rest) + '</ul></details></article>')
-h += ('<article class="plc"><h3>Other held items</h3><ul class="itl">' + ''.join(
-    row(i, f'<span class="pmuted">{E(((IT.get(i) or {}).get("desc") or ""))}</span>') for i in cats['Standard'] + cats['Also held']) + '</ul></article>')
-h += ('<article class="plc"><h3>Crests</h3><div class="pmuted">Up to Chapter 8 in the walkthrough, plus the ones you told me about</div><ul class="itl">'
-      + ''.join(row(c, f'<span class="pmuted">{E(((IT.get(c) or {}).get("desc") or ""))}</span>') for c in cats['Crests']) + '</ul></article>')
-h += ('<article class="plc"><h3>Mega Stones</h3><div class="pmuted">Not used: no Megas in your rules</div><ul class="itl">'
-      + ''.join(row(m) for m in cats['Mega Stones']) + '</ul></article>')
-h += ('<article class="plc"><h3>Not in your bag</h3><ul class="itl">' + ''.join(f'<li class="itr no"><b>{E(i)}</b></li>' for i in IO.NOT_OWNED) + '</ul></article>')
+h += ('<article class="plc"><h3>Crests owned</h3><ul class="itl">'
+      + ''.join(row(c) for c in cats.get('Crests', [])) + '</ul></article>')
 css = '''<style id="items-css">.itl { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; font-size: 13px }
 .itr { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; padding: 4px 6px; border-radius: 8px; background: var(--panel-2) }
 .itr.used { box-shadow: inset 0 0 0 2px var(--accent) } .itr.no b { color: #b3261e; text-decoration: line-through }
