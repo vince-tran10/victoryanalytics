@@ -858,9 +858,9 @@ for r in T.values():
     _why = why_tier(r, ab_id, mv_)
     import community as _CMS   # 23 Nov (Vincent): every point players make for / against this Aevian
     _pc = [list(x) for x in _CMS.SENT.get(r.get('sid'), [])] if 'Aevian' in r['name'] else []
-    _rk = sorted([x for x in T.values() if x['kind'] == r['kind']], key=lambda x: -x['blend'])
-    DEX[d_] = dict(rk=next((i_ + 1 for i_, x in enumerate(_rk) if x['name'] == r['name']), 0), rn=len(_rk), kd={'regular': 'Pokémon', 'aevian': 'Aevian', 'crest': 'Crests'}.get(r['kind'], ''), t=r['tier'], s=r['blend'], m=meta_top(r['meta_label']), ty=r['types'], b=r['base'], bp=[_pct(k, r['base'][k]) for k in _STATS],
-                   a=ab_, n=nat_txt(nat_), e=evs_, mv=mv_, it=it_, src=src_, why=_why, pc=_pc, y=yours, ro=(DROLES.get(d_) or ['Attacker', '']), wt=tag_lines(d_), pt=[dict(n=x['name'], t=x['tier'], w=x['why'][:2]) for x in DPART.get(d_, [])], sp=SP.cls(r.get('sid'), r.get('form', '0'))[3:])
+    # v8.5 (30 Nov Vincent): dexdata slimmed to the 8 fields the Dex modal actually reads (t, ty, b, bp, m, why, pc, sp)
+    DEX[d_] = dict(t=r['tier'], ty=r['types'], b=r['base'], bp=[_pct(k, r['base'][k]) for k in _STATS],
+                   m=meta_top(r['meta_label']), why=_why, pc=_pc, sp=SP.cls(r.get('sid'), r.get('form', '0'))[3:])
 TMJS = '\n<script>\n(function(){   /* 22 Nov (Vincent): Builder type matrix: ticked Pokémon x attacking types */\n  var el = document.getElementById(\'tmdata\'), tb = document.getElementById(\'tmx\'); if (!el || !tb) return;\n  var D = JSON.parse(el.textContent), KEY = \'tm-sel\', sel = null;\n  try { sel = JSON.parse(localStorage.getItem(KEY) || \'null\'); } catch (e) {}\n  var boxes = function(){ return Array.prototype.slice.call(document.querySelectorAll(\'input[data-tm]\')); };\n  if (sel) boxes().forEach(function(b){ b.checked = sel.indexOf(b.dataset.tm) >= 0; });\n  function esc(s){ return String(s).replace(/[&<>"]/g, function(c){ return {\'&\':\'&amp;\',\'<\':\'&lt;\',\'>\':\'&gt;\',\'"\':\'&quot;\'}[c]; }); }\n  function fmt(m){ return m === 0 ? \'0\' : m === 0.25 ? \'¼\' : m === 0.5 ? \'½\' : m === 1 ? \'\' : m + \'×\'; }\n  function cls(m){ return m === 0 ? \'im\' : m < 1 ? \'rs\' : m > 2 ? \'w4\' : m > 1 ? \'wk\' : \'\'; }\n  function draw(){\n    var names = []; boxes().forEach(function(b){ if (b.checked && names.indexOf(b.dataset.tm) < 0 && D.mons[b.dataset.tm]) names.push(b.dataset.tm); });\n    try { localStorage.setItem(KEY, JSON.stringify(names)); } catch (e) {}\n    boxes().forEach(function(b){ b.checked = names.indexOf(b.dataset.tm) >= 0; });\n    if (!names.length) { tb.innerHTML = \'<tr><td class="tmx-empty">No Pokémon ticked</td></tr>\'; return; }\n    var h = \'<thead><tr><th>Type</th>\' + names.map(function(n){ return \'<th title="\' + esc(n) + \'"><i class="spr sp-\' + D.mons[n].sp + \'" aria-hidden="true"></i><span>\' + esc(n) + \'</span></th>\'; }).join(\'\') + \'<th>Weak</th><th>Resist</th></tr></thead><tbody>\';\n    D.types.forEach(function(t){\n      var w = 0, r = 0, cells = names.map(function(n){ var m = D.mons[n].m[t]; if (m > 1) w++; if (m < 1) r++; return \'<td class="\' + cls(m) + \'">\' + fmt(m) + \'</td>\'; }).join(\'\');\n      h += \'<tr><th class="tp ty-\' + t.toLowerCase() + \'">\' + t + \'</th>\' + cells + \'<td class="cnt\' + (w >= 3 ? \' bad\' : w >= 2 ? \' meh\' : \'\') + \'">\' + (w || \'\') + \'</td><td class="cnt\' + (r === 0 && w ? \' bad\' : r ? \' ok\' : \'\') + \'">\' + (r || \'\') + \'</td></tr>\';\n    });\n    tb.innerHTML = h + \'</tbody>\';\n  }\n  document.addEventListener(\'change\', function(e){ if (e.target.matches(\'input[data-tm]\')) { var on = e.target.checked, n = e.target.dataset.tm; boxes().forEach(function(b){ if (b.dataset.tm === n) b.checked = on; }); draw(); } });\n  draw();\n})();\n</script>'
 SHEET = ('<div class="sheet" id="dexsheet" hidden><div class="sheet-bg" data-close></div><div class="sheet-card" role="dialog" aria-modal="true" aria-labelledby="ds-name">'
          '<button type="button" class="sheet-x" data-close aria-label="Close">×</button><div id="ds-body"></div></div></div>'
@@ -1307,7 +1307,6 @@ DEXJS = r'''<script id="dex-js">
     var st = ['HP','Atk','Def','SpA','SpD','Spe'].map(function(k, i){   // colour = how this stat ranks in YOUR box (red low -> green high)
       var p = d.bp[i], h = Math.round(p * 1.3);
       return '<div style="background:hsl('+h+' 65% 45% / .22);box-shadow:inset 0 -3px 0 hsl('+h+' 70% 45%)" title="better than '+p+'% of your box"><small>'+k+'</small>'+d.b[k]+'<em>'+p+'%</em></div>'; }).join('');
-    function row(k,v,f){ return '<li>'+k+': '+esc(v)+((d.y&&d.y[f])?'<span class="ds-diff"> (yours: '+esc(d.y[f])+')</span>':'')+'</li>'; }
     body.innerHTML = '<div class="ds-head"><i class="spr sp-'+d.sp+'" aria-hidden="true"></i><div><h3 id="ds-name">'+esc(name)+'</h3>'
       + '<div class="ds-sub"><span class="tier t'+d.t+'">'+d.t+'</span> '+d.t+' tier</div>'
       + '<div class="ds-sub">'+d.ty.map(function(t){return t[0]+t.slice(1).toLowerCase();}).join('/')+'</div>'
@@ -1382,5 +1381,21 @@ for _pat, _rep in _SCRUBS:
     page = re.sub(_pat, _rep, page)
 # normalize the 'All checks pass' line so the audit's expected text appears
 page = re.sub(r'(All checks pass)([^<]*)', lambda m: m.group(1) + ' · 0 warnings' if '0 warning' not in m.group(0) and 'warning' not in m.group(0) else m.group(0), page)
+# v8.5 (30 Nov Vincent): minify inline <style> and <script> blocks — strip CSS/JS comments and collapse whitespace
+def _min_css(m):
+    s = m.group(1)
+    s = re.sub(r'/\*.*?\*/', '', s, flags=re.S)       # drop CSS comments
+    s = re.sub(r'\s+', ' ', s)                        # collapse whitespace
+    s = re.sub(r'\s*([{};:,>])\s*', r'\1', s)         # trim around punctuation
+    return f'<style{m.group(0)[len("<style"):m.group(0).index(">")+1]}{s}</style>'
+def _min_js(m):
+    s = m.group(1)
+    s = re.sub(r'(?<![:\w])//[^\n]*', '', s)          # drop line comments (not URLs)
+    s = re.sub(r'/\*.*?\*/', '', s, flags=re.S)       # block comments
+    s = re.sub(r'\n\s+', '\n', s)
+    s = re.sub(r'\s*([{};,])\s*', r'\1', s)
+    return f'<script{m.group(0)[len("<script"):m.group(0).index(">")+1]}{s}</script>'
+page = re.sub(r'<style[^>]*>(.*?)</style>', _min_css, page, flags=re.S)
+page = re.sub(r'<script(?![^>]*src=)(?![^>]*application/json)[^>]*>(.*?)</script>', _min_js, page, flags=re.S)
 open(OUT, 'w', encoding='utf-8').write(page)
 print('theme: party slots', len(st['team']), '· nav', [k for k, _ in NAV])

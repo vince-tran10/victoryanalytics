@@ -2,5 +2,16 @@ build/
 __pycache__/
 *.pyc
 workspace/team/*.pkl
+workspace/team/r*_native.json
+workspace/team/r*_Singles.json
+workspace/team/r*_Doubles.json
+workspace/team/r*all_native.json
+workspace/team/rc*_native.json
+workspace/team/rc*.json
+workspace/team/f*_*.json
+workspace/team/f*_*.log
+workspace/team/roster*.json
+workspace/team/roster*_lv55.json
+workspace/team/promote_*.json
 workspace/smogon/chaos_*.json
 workspace/gamedata/
